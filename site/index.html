@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission M2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap">
+<style>
+  :root {
+    --bg:#fffaf2; --card:#ffffff; --ink:#2b2220; --muted:#7d6d66; --line:#f3e3d3;
+    --accent:#ff6b35; --soft:#fff0e4; --gold:#e9a800; --gold-soft:#fff5d1;
+    --blue:#6f9fd8; --blue-soft:#e8f1fc; --green:#1f9d6b; --green-soft:#e2f6ec;
+    --orange:#d98a2b; --orange-soft:#fdf1e0; --red:#d0566a; --red-soft:#fde6ea;
+    --grey-soft:#f5f0ee; --purple:#8a6bc4;
+  }
+  * { box-sizing:border-box; min-width:0; }
+  body { margin:0; overflow-x:clip; font-family:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); line-height:1.5; background-color:var(--bg); }
+  a { color:var(--accent); }
+  header { background:linear-gradient(120deg,#ff8a4c 0%,#ffb547 45%,#ffd95e 100%); border-bottom:1px solid var(--line); color:var(--ink); padding:16px 24px 12px; display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+  header h1 { margin:0; font-family:"Nunito",sans-serif; font-size:2.3rem; font-weight:900; letter-spacing:-.02em; line-height:1; color:#2b2220; }
+  header .sub { color:#5a3a24; font-size:.95rem; margin-top:4px; }
+  .mute { margin-left:auto; align-self:center; border:0; background:rgba(255,255,255,.6); border-radius:99px; padding:2px 10px; font:inherit; font-size:.78rem; cursor:pointer; color:var(--ink); }
+  header { position:relative; }
+  #today { width:100%; color:#6b4a30; font-size:.8rem; }
+  .brand { display:flex; gap:14px; align-items:center; flex:0 1 auto; }
+  .cat-tile { width:64px; height:64px; border-radius:50%; background:#fff; box-shadow:0 2px 10px rgba(255,107,53,.18); display:flex; align-items:center; justify-content:center; flex:none; cursor:pointer; }
+  .cat { width:56px; height:56px; animation:bob 3s ease-in-out infinite; }
+  @keyframes bob { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-3px) } }
+  .cat .tail { transform-origin:46px 54px; animation:wag 1.8s ease-in-out infinite; }
+  @keyframes wag { 0%,100% { transform:rotate(0) } 50% { transform:rotate(12deg) } }
+  .cat .eyes { transform-box:fill-box; transform-origin:center; animation:blink 5s infinite; }
+  @keyframes blink { 0%,93%,100% { transform:scaleY(1) } 96% { transform:scaleY(.1) } }
+  .bubble { flex:1 1 auto; background:#fff; color:var(--ink); border:1px solid var(--line); box-shadow:0 2px 8px rgba(255,107,53,.12); border-radius:14px; padding:9px 16px; font-size:.93rem; position:relative; white-space:nowrap; }
+  .bubble::before { content:""; position:absolute; left:-7px; top:50%; margin-top:-7px; border:7px solid transparent; border-right-color:#fff; border-left:0; }
+  @media (max-width:1000px) { .bubble { white-space:normal; flex-basis:100%; } .bubble::before { display:none; } }
+  .progress { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 16px; margin-bottom:14px; }
+  .bar { height:12px; background:var(--grey-soft); border-radius:99px; overflow:hidden; margin-top:8px; }
+  .bar > div { height:100%; background:linear-gradient(90deg,#ffc93c,#ff8a4c,#ff6b35); border-radius:99px; transition:width .6s; }
+  .float { position:fixed; pointer-events:none; font-size:26px; z-index:3000; animation:up 1.8s ease-out forwards; }
+  @keyframes up { from { transform:translateY(0) scale(.6); opacity:1 } to { transform:translateY(-220px) scale(1.2); opacity:0 } }
+  .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:#fff; color:var(--ink); border:2px solid var(--accent); border-radius:14px; padding:10px 18px; font-weight:600; z-index:3001; box-shadow:0 8px 28px rgba(0,0,0,.25); }
+  #alerts { padding:12px 24px 0; max-width:1300px; margin:0 auto; }
+  .alert { display:flex; gap:10px; align-items:flex-start; padding:8px 14px; border-radius:12px; margin-bottom:6px; font-size:.9rem; border-left:4px solid; background:var(--card); }
+  .alert.open { border-color:var(--green); background:var(--green-soft); }
+  .alert.soon { border-color:var(--orange); background:var(--orange-soft); }
+  .alert.late { border-color:var(--red); background:var(--red-soft); }
+  .alert.info { border-color:var(--blue); background:var(--blue-soft); }
+  .alert b { white-space:nowrap; }
+  .alert a { color:inherit; }
+  #alerts details summary { cursor:pointer; color:var(--accent); font-size:.86rem; margin:2px 0 8px; }
+  nav { display:flex; gap:2px; padding:0 24px; background:var(--card); border-bottom:1px solid var(--line); flex-wrap:wrap; margin-top:10px; }
+  nav button { border:0; background:none; padding:12px 14px; font:inherit; font-weight:500; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
+  nav button.active { color:var(--ink); border-bottom-color:var(--accent); font-weight:700; }
+  main { max-width:1300px; margin:0 auto; padding:18px 24px 40px; }
+  section.tab { display:none; } section.tab.active { display:block; }
+  .intro { margin:0 0 14px; color:var(--muted); font-size:.95rem; }
+  .intro b { color:var(--ink); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; box-shadow:0 2px 10px rgba(255,107,53,.06); padding:14px 16px; margin-bottom:14px; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
+  @media (max-width:950px){ .grid2 { grid-template-columns:1fr; } }
+  #map { border-radius:16px; border:1px solid var(--line); background:linear-gradient(180deg,#e9f6f4,#fff6e8); padding:8px; }
+  #map svg { width:100%; height:auto; display:block; }
+  .pin { cursor:pointer; } .pin:hover circle { stroke:#161b26; }
+  .clabel { font-size:13px; font-weight:700; fill:#857a8c; paint-order:stroke; stroke:#fff; stroke-width:3px; }
+  input[type=text], input[type=date], input[type=email], select, textarea { padding:6px 8px; border:1px solid var(--line); border-radius:8px; font:inherit; background:#fff; color:var(--ink); }
+  textarea { width:100%; min-height:70px; resize:vertical; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; border:0; border-radius:10px; font-weight:600; text-decoration:none; padding:7px 12px; font:inherit; cursor:pointer; }
+  .btn.sec { background:var(--soft); color:var(--accent); }
+  .btn.sm { padding:3px 9px; font-size:.84rem; border-radius:8px; }
+  table { width:100%; border-collapse:collapse; font-size:.9rem; }
+  th { text-align:left; font-weight:600; color:var(--muted); font-size:.76rem; text-transform:uppercase; letter-spacing:.03em; padding:8px 6px; border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--card); z-index:1; }
+  td { padding:7px 6px; border-top:1px solid var(--line); vertical-align:middle; }
+  tr.done td { background:#f1faf5; }
+  tr.fav td { background:#fffbea; }
+  .pill { display:inline-block; padding:1px 8px; border-radius:99px; font-size:.75rem; white-space:nowrap; }
+  .p-yes { background:var(--soft); color:var(--accent); font-weight:600; }
+  .p-part { background:var(--grey-soft); color:var(--muted); }
+  .p-open { background:var(--green-soft); color:var(--green); font-weight:600; }
+  .p-soon { background:var(--orange-soft); color:var(--orange); font-weight:600; }
+  .p-closed { background:var(--grey-soft); color:var(--muted); }
+  .p-est { background:#f0ebfa; color:var(--purple); }
+  .p-next { background:var(--accent); color:#fff; font-weight:600; }
+  .p-late { background:var(--red-soft); color:var(--red); font-weight:600; }
+  .muted { color:var(--muted); } .small { font-size:.84rem; }
+  .tablewrap { max-height:560px; overflow:auto; max-width:100%; }
+  #allContacts td { word-break:break-word; }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; margin:6px 0; }
+  .chips button { border:1px solid var(--line); background:#fff; border-radius:99px; padding:5px 12px; font:inherit; font-size:.88rem; cursor:pointer; color:var(--ink); }
+  .chips button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .star { border:0; background:none; font-size:1.3rem; line-height:1; cursor:pointer; color:#c3c8d3; padding:2px 4px; }
+  .star.on { color:var(--gold); }
+  .phase h3 { margin:0; font-size:1rem; }
+  .step { display:flex; gap:12px; align-items:flex-start; padding:10px 8px; border-top:1px solid var(--line); cursor:pointer; }
+  .step input { width:20px; height:20px; margin-top:2px; accent-color:var(--green); flex:none; cursor:pointer; }
+  .sbody { flex:1; }
+  .st { font-weight:600; }
+  .step.ok .st { color:var(--muted); text-decoration:line-through; }
+  .step.next { background:var(--soft); border-radius:10px; border-top-color:transparent; }
+  .sh { display:block; font-size:.85rem; color:var(--muted); }
+  .sdate { font-size:.8rem; color:var(--muted); white-space:nowrap; flex:none; padding-top:2px; }
+  .art .star { font-size:1.2rem; vertical-align:-2px; }
+  .art .fr { font-weight:600; font-size:1rem; margin:6px 0 2px; color:var(--ink); }
+  .art .fr.muted { font-weight:400; color:var(--muted); }
+  .art .atitle { display:block; font-size:.86rem; font-weight:500 !important; color:var(--muted) !important; font-weight:600; color:var(--ink); text-decoration:none; margin:4px 0 6px; line-height:1.35; }
+  .art .atitle:hover { color:var(--accent); text-decoration:underline; }
+  .pi { background:var(--grey-soft); border-radius:10px; padding:7px 10px; font-size:.88rem; margin-bottom:8px; }
+  .p-new { background:var(--gold); color:#1a1300; font-weight:700; }
+  .warn { background:var(--orange-soft); border-radius:10px; padding:8px 12px; }
+  .ebtns { display:inline-flex; gap:4px; flex-wrap:wrap; vertical-align:middle; }
+  .cat-tile { position:relative; }
+  #rbird { width:46px; height:56px; margin-left:-18px; align-self:flex-end; cursor:pointer; flex:none; }
+  #rbird svg { width:100%; height:100%; display:block; transform:scaleX(var(--f,1)); transition:transform .2s; }
+  #rbird.flying svg { transform:scaleX(var(--f,1)) rotate(-10deg); }
+  #rbird .wing { transform-box:fill-box; transform-origin:50% 0; }
+  #rbird.flying .wing { animation:flap .14s ease-in-out infinite alternate; }
+  @keyframes flap { from { transform:rotate(0) } to { transform:rotate(-55deg) } }
+  #rbird.hop svg { animation:hop .5s ease-in-out 2; }
+  #rbird.party svg { animation:hop .8s ease-in-out infinite; }
+  @keyframes land { from { transform:translate(-60px,-50px) rotate(-20deg); opacity:0 } to { transform:none; opacity:1 } }
+  @keyframes hop { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-6px) } }
+  .lanes-wrap { overflow-x:auto; }
+  .lanes { display:grid; grid-template-columns:92px repeat(6, minmax(96px,1fr)); gap:6px 4px; min-width:680px; align-items:stretch; padding-top:12px; }
+  .lane-h { font-size:.75rem; font-weight:700; color:var(--muted); text-align:center; text-transform:uppercase; letter-spacing:.03em; }
+  .lane-l { font-weight:800; font-size:.9rem; display:flex; align-items:center; padding-left:4px; border-radius:12px; }
+  .lane-c { border-radius:12px; position:relative; }
+  .lane-c.m2, .lane-l.m2 { background:#fff4d6; } .lane-c.labo, .lane-l.labo { background:#e4f6f1; }
+  .lane-c.empty { opacity:.45; }
+  .lane-c .rstep { width:100%; height:100%; }
+  .rdot { width:28px !important; height:28px !important; font-size:.8rem; }
+  .rdot svg { width:14px; height:14px; }
+  .poles { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px; }
+  .pole { margin:0; border-top:4px solid var(--accent); }
+  .pole-h { font-weight:800; font-size:1.05rem; margin-bottom:6px; }
+  .road { display:grid; grid-template-columns:repeat(7, minmax(0,1fr)); gap:6px; position:relative; margin-top:8px; }
+  .road::before { content:""; position:absolute; left:8%; right:8%; top:21px; height:3px; background:repeating-linear-gradient(90deg,#cfd5e1 0 8px,transparent 8px 14px); }
+  .rstep { position:relative; background:none; border:0; font:inherit; color:var(--ink); cursor:pointer; display:flex; flex-direction:column; align-items:center; gap:4px; padding:4px 2px; text-align:center; border-radius:12px; }
+  .rstep:hover { background:var(--grey-soft); }
+  .rdot { width:42px; height:42px; border-radius:50%; background:#fff; border:2px solid #cfd5e1; display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--muted); }
+  .rstep.ok .rdot { background:var(--green); border-color:var(--green); color:#fff; }
+  .rstep.next .rdot { background:var(--accent); border-color:var(--accent); color:#fff; box-shadow:0 0 0 5px var(--soft); font-size:1.2rem; }
+  .rstep.ok .rdot { background:var(--green); }
+  .rt { font-weight:600; font-size:.88rem; line-height:1.25; }
+  .rstep.ok .rt { color:var(--muted); }
+  .rd { font-size:.75rem; color:var(--muted); }
+  .now { border-left:4px solid var(--accent); }
+  .nowi { margin-top:8px; }
+  .nowi.done b { color:var(--green); }
+  @media (max-width:600px) { .road { grid-template-columns:repeat(3, minmax(0,1fr)); row-gap:12px; } .road::before { display:none; } }
+  .trail { position:fixed; pointer-events:none; z-index:-1; width:18px; height:18px; margin:-9px 0 0 -9px; animation:pawfade 1.3s ease-out forwards; }
+  @keyframes pawfade { 0% { opacity:.45 } 100% { opacity:0 } }
+  .settings { background:#2b2220; color:#fff; border-radius:16px; padding:14px 16px; margin-bottom:18px; }
+  .settings .muted, .settings .small { color:#e9ddd3 !important; }
+  .settings .set-h { font-weight:800; font-size:1rem; margin-bottom:8px; color:#ffc93c; }
+  .settings .chips button { background:transparent; color:#fff; border-color:#7d6d66; }
+  .settings .chips button.on { background:var(--accent); border-color:var(--accent); }
+  .settings select { color:var(--ink); }
+  .settings #vStatus b { color:#fff; }
+  #vList::before { content:"📰 Les publications"; display:block; font-weight:800; font-size:1.05rem; margin:0 0 8px; }
+  tr.hl td { animation:hl 2.2s ease-out; }
+  @keyframes hl { 0%,40% { background:#ffe08a; } 100% { background:transparent; } }
+  .pin.sel circle { stroke:#2b2220 !important; stroke-width:4 !important; }
+  .afiche h2.af-title { font-family:"Nunito",sans-serif; font-size:1.45rem; font-weight:800; line-height:1.2; margin:10px 0 4px; }
+  .af-tags { margin-top:8px; display:flex; gap:6px; flex-wrap:wrap; }
+  .af-res { background:linear-gradient(135deg,#fff4d6,#ffe9dc); border-radius:14px; padding:12px 16px; }
+  .af-res p { margin:6px 0 0; line-height:1.6; }
+  .af-who { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin-top:14px; background:var(--grey-soft); border-radius:14px; padding:12px 14px; font-size:.9rem; }
+  .brand { position:relative; }
+  #say { position:absolute; left:0; top:100%; margin-top:6px; z-index:70; background:#fff; color:var(--ink); border-radius:14px; padding:8px 14px; font-weight:600; font-size:.92rem; box-shadow:0 6px 20px rgba(0,0,0,.15); max-width:min(380px, 80vw); opacity:0; transform:translateY(-6px); pointer-events:none; transition:opacity .25s, transform .25s; }
+  #say::before { content:""; position:absolute; left:var(--ax,30px); top:-7px; border:7px solid transparent; border-bottom-color:#fff; border-top:0; }
+  #say.on { opacity:1; transform:none; }
+    .cat-tile.hop { animation:hop .5s ease-in-out 2; }
+  .cvbox { background:var(--soft); border-radius:12px; padding:10px 14px; margin-bottom:10px; }
+  .tip { background:var(--gold-soft); border:1px solid #f3dc8b; border-radius:12px; padding:10px 14px; font-size:.9rem; margin-bottom:14px; }
+  @media (max-width:600px) {
+    main, #alerts, header, nav { padding-left:12px; padding-right:12px; }
+    .brand { flex:1 1 100%; } .alert { display:block; } .alert b { margin-right:6px; } .alert a { word-break:break-word; }
+    nav button { padding:10px 9px; font-size:.88rem; }
+    .kpis { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+    .kpi { min-width:0; padding:8px 10px; } .kpi .n { font-size:1.3rem; }
+    .cat-tile { width:54px; height:54px; } .cat { width:46px; height:46px; } header h1 { font-size:1.9rem; }
+    table { font-size:.84rem; } td select, td input[type=date] { max-width:120px; font-size:.8rem; }
+    .step { flex-wrap:wrap; } .sdate { width:100%; padding-left:32px; }
+    #modalBox { margin:0; max-height:100vh; border-radius:0; padding:14px; }
+  }
+  .name { font-weight:600; cursor:pointer; color:var(--ink); }
+  .name:hover { color:var(--accent); text-decoration:underline; }
+  #modal { display:none; position:fixed; inset:0; background:rgba(15,18,26,.5); z-index:2000; }
+  #modalBox { background:var(--card); max-width:820px; margin:4vh auto; max-height:92vh; overflow:auto; border-radius:18px; padding:18px 22px; }
+  #modalBox h2 { margin:0 0 2px; font-size:1.15rem; }
+  #modalBox h3 { font-size:.95rem; margin:16px 0 6px; }
+  #modalBox ul { margin:4px 0; padding-left:20px; }
+  #contactsUtiles a, #modalBox li a { word-break:break-all; }
+  label.l { display:block; font-weight:600; font-size:.85rem; margin:8px 0 3px; }
+  .kpis { display:flex; gap:10px; flex-wrap:wrap; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:10px 14px; min-width:150px; }
+  .kpi .n { font-size:1.6rem; font-weight:800; color:var(--accent); }
+  .kpi .t { font-size:.8rem; color:var(--muted); }
+  .legend span { display:inline-flex; align-items:center; gap:5px; margin-right:12px; font-size:.84rem; color:var(--muted); }
+  .dot { width:10px; height:10px; border-radius:50%; display:inline-block; border:2px solid #fff; box-shadow:0 0 0 1px rgba(0,0,0,.25); }
+  .timeline li { margin:6px 0; }
+  .tag-past { color:var(--muted); text-decoration:line-through; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="cat-tile" id="catTile" title="Clique sur moi">
+    <svg class="cat" viewBox="0 0 64 64" aria-hidden="true">
+      <path class="tail" d="M46 54 C58 54 62 40 55 33" stroke="#1b1513" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="32" cy="49" rx="15" ry="11" fill="#1b1513"/>
+      <ellipse cx="27" cy="47" rx="7" ry="5" fill="#3a2620" opacity=".55"/>
+      <path d="M15 23 L17 5 L28 15 Z" fill="#1b1513"/><path d="M49 23 L47 5 L36 15 Z" fill="#1b1513"/>
+      <path d="M18 18 L18.8 10 L24 14.5 Z" fill="#6b4038"/><path d="M46 18 L45.2 10 L40 14.5 Z" fill="#6b4038"/>
+      <circle cx="32" cy="28" r="16" fill="#1b1513"/>
+      <path d="M20 20 q6 -4 11 0" stroke="#5a3a2c" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+      <ellipse cx="22" cy="33" rx="4" ry="3" fill="#4a2e24" opacity=".6"/>
+      <g class="eyes">
+        <ellipse cx="25" cy="27" rx="4.3" ry="4.7" fill="#d7d97a"/><ellipse cx="39" cy="27" rx="4.3" ry="4.7" fill="#d7d97a"/>
+        <ellipse cx="25.3" cy="27.3" rx="2.4" ry="3.6" fill="#141010"/><ellipse cx="39.3" cy="27.3" rx="2.4" ry="3.6" fill="#141010"/>
+        <circle cx="26.5" cy="25.3" r="1" fill="#fff"/><circle cx="40.5" cy="25.3" r="1" fill="#fff"/>
+      </g>
+      <path d="M30.6 33.2 h2.8 l-1.4 1.6 z" fill="#3a2a2a"/>
+      <path d="M32 34.8 q-1.8 2.4 -4 1.2 M32 34.8 q1.8 2.4 4 1.2" stroke="#5a4a4a" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+      <path d="M8 31 h10 M9 35.5 l9 -1.8 M46 31 h10 M46 33.7 l9 1.8" stroke="#f3efe8" stroke-width=".8" stroke-linecap="round"/>
+      <path d="M21 42.5 q11 5 22 0" stroke="#d8d2c8" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="25" cy="59" rx="4.5" ry="2.6" fill="#1b1513"/><ellipse cx="39" cy="59" rx="4.5" ry="2.6" fill="#1b1513"/>
+    </svg>
+    </div>
+    <div>
+      <h1>Mission M2</h1>
+      <div class="sub">Un labo, un master, janvier 2028 🚀</div>
+    </div>
+  </div>
+  <button id="mute" class="mute" title="Activer / couper le cui-cui"></button>
+</header>
+
+<div id="alerts"></div>
+
+<nav id="nav">
+  <button data-tab="parcours" class="active">✅ Mon parcours</button>
+  <button data-tab="formations">🗺️ Les masters</button>
+  <button data-tab="veille">📰 Veille publis</button>
+  <button data-tab="recherche">🔬 Mes labos</button>
+  <button data-tab="mails">✉️ Contacts &amp; mails</button>
+  <button data-tab="reglages">💾 Sauvegarde</button>
+</nav>
+
+<main>
+<!-- ================= PARCOURS ================= -->
+<section class="tab active" id="tab-parcours">
+  <div class="card" id="progress"></div>
+  <div id="steps"></div>
+  <div id="poles"></div>
+</section>
+
+<!-- ================= MASTERS ================= -->
+<section class="tab" id="tab-formations">
+  <div class="kpis" id="kpis" style="margin-bottom:14px"></div>
+  <div class="grid2">
+    <div>
+      <div id="map"></div>
+      <div class="legend" style="margin-top:6px">
+        <span><i class="dot" style="background:#ff6b35"></i>Pharmacologie</span>
+        <span><i class="dot" style="background:#b8bfcc"></i>Biologie</span>
+        <span><i class="dot" style="background:#fff;box-shadow:0 0 0 2px #e9a800"></i>⭐ Favori</span>
+        <span><i class="dot" style="background:#16955a"></i>Candidaté</span>
+        <span><i class="dot" style="background:#d97706"></i>Candidatures ouvertes</span>
+      </div>
+    </div>
+    <div class="card" style="margin:0">
+      <input type="text" id="q" placeholder="Rechercher une ville, un thème…" style="width:100%">
+      <div class="chips" id="chips">
+        <button data-f="" class="on">Tous</button>
+        <button data-f="fav">⭐ Mes favoris</button>
+        <button data-f="pharma">💊 Pharmacologie</button>
+        <button data-f="cand">✔ Candidaté</button>
+      </div>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th title="Favori">⭐</th><th>M2</th><th>Candidature</th><th title="J'ai envoyé ma candidature">Envoyée</th><th>Réponse</th></tr></thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VEILLE ================= -->
+<section class="tab" id="tab-veille">
+  <div class="settings">
+    <div class="set-h">⚙️ Réglages de la veille</div>
+    <div class="row" style="justify-content:space-between;align-items:flex-start">
+      <div><div class="small muted" style="margin-bottom:4px"><b>Les thèmes suivis</b> (en orange = activé ; clique pour en ajouter ou en retirer) :</div>
+      <div class="chips" id="vThemes" style="margin:0"></div></div>
+      <button class="btn" id="vRefresh">↻ Recharger</button>
+    </div>
+    <div class="row small" style="margin-top:10px">
+      <b>N'afficher que :</b>
+      <label title="Le dernier auteur (le chef d'équipe) travaille en France"><input type="checkbox" id="vFrance" checked> les équipes basées en France</label>
+      <label title="Inserm, CNRS, université, CHU"><input type="checkbox" id="vPublic"> les labos publics</label>
+      <label><input type="checkbox" id="vFav"> mes articles ⭐</label>
+      <select id="vCity"><option value="">Toutes les villes</option></select>
+    </div>
+    <p class="small muted" id="vStatus" style="margin:8px 0 0"></p>
+  </div>
+  <div id="vList"></div>
+  <p class="small muted">Sources : PubMed et OpenAlex, articles des 30 derniers jours, collectés chaque matin par GitHub. Résumés en français faits automatiquement à partir du titre et du résumé public de l'article.</p>
+</section>
+
+<!-- ================= RECHERCHE ================= -->
+<section class="tab" id="tab-recherche">
+  
+
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <strong>🔬 Mes labos : les équipes repérées, contactées, relancées</strong>
+      <button class="btn sm" id="addLab">+ Ajouter un labo</button>
+    </div>
+    <p class="small muted">Statuts : <b>À contacter</b> → <b>Contacté</b> → <b>Oui</b> ou <b>Non</b>. Le bouton ↻ veut dire « j'ai relancé » : prochaine relance dans 10 jours.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Labo / équipe</th><th>Ville</th><th>Chef d'équipe</th><th>M2 lié</th><th>1er mail</th><th>Relance</th><th>Statut</th><th>Notes</th><th></th></tr></thead>
+        <tbody id="labBody"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MAILS ================= -->
+<section class="tab" id="tab-mails">
+  <div class="card">
+    <div class="row" style="justify-content:space-between"><strong>👤 Son profil</strong></div>
+    <p class="small muted" style="margin:4px 0 8px">Ces infos se mettent toutes seules dans les mails. Réécris les deux « pourquoi » avec tes mots.</p>
+    <div class="cvbox">
+      <b>📎 Son CV</b> <span class="small muted">— sert à pré-remplir le profil et à le joindre vite aux mails</span>
+      <div class="row" style="margin-top:6px"><label class="btn sec sm" style="cursor:pointer">Déposer le CV (PDF)<input type="file" id="cvFile" accept=".pdf,.doc,.docx" hidden></label>
+        <span id="cvInfo" class="small"></span></div>
+      <div class="small muted" id="cvMsg" style="margin-top:4px"></div>
+    </div>
+    <div class="grid2" id="profil"></div>
+    <div class="row" style="margin-top:8px"><button class="btn" id="profSave">Enregistrer le profil</button><span class="small muted" id="profMsg"></span></div>
+  </div>
+  <div class="card">
+    <strong>Contacts utiles</strong>
+    <p class="small muted">Trouvés dans les documents officiels des universités. Certains datent de quelques années : vérifie sur le site avant d'écrire. Les contacts de chaque M2 sont aussi dans sa fiche.</p>
+    <div id="contactsUtiles"></div>
+  </div>
+  <div class="card">
+    <strong>Tous les contacts des M2</strong>
+    <div class="tablewrap" style="max-height:380px"><table><thead><tr><th>M2</th><th>Contact</th><th>Rôle</th><th>E-mail / tél.</th></tr></thead><tbody id="allContacts"></tbody></table></div>
+  </div>
+  <div class="card">
+    <div class="row" style="justify-content:space-between"><strong>Modèles de mails</strong>
+      <span class="small">Langue : <select id="tplLang"><option value="fr">Français</option><option value="en">English</option></select></span></div>
+    <p class="small muted">Les passages entre [CROCHETS] sont à compléter. Conseils : un mail court, un CV d'une page en pièce jointe, une phrase précise sur un article de l'équipe, et une relance après 10 jours.</p>
+    <div id="templates"></div>
+  </div>
+</section>
+
+<!-- ================= SAUVEGARDE ================= -->
+<section class="tab" id="tab-reglages">
+  <div class="card">
+    <strong>Sauvegarde</strong>
+    <p class="small muted">Le suivi est enregistré dans ce navigateur. Exporte-le de temps en temps, ou pour le passer à ton ami : il l'importe de son côté et retrouve tout.</p>
+    <div class="row">
+      <button class="btn" id="exportJson">Exporter le suivi (.json)</button>
+      <label class="btn sec" style="display:inline-block">Importer un suivi<input type="file" id="importJson" accept=".json" hidden></label>
+      <button class="btn sec" id="exportCsv">Exporter le tableau (.csv, Excel)</button>
+      <button class="btn sec" id="resetAll" style="color:var(--red)">Tout réinitialiser</button>
+    </div>
+    <p class="small muted" style="margin-top:14px">Sur téléphone ou dans la page en ligne, les téléchargements sont parfois bloqués. Utilise plutôt le copier-coller : copie la sauvegarde, envoie-la-toi (mail, WhatsApp…), puis colle-la sur l'autre appareil.</p>
+    <div class="row"><button class="btn sec" id="copyBackup">Copier la sauvegarde</button></div>
+    <textarea id="pasteBackup" placeholder="Colle ici une sauvegarde copiée depuis un autre appareil" style="margin-top:8px"></textarea>
+    <div class="row" style="margin-top:6px"><button class="btn" id="loadBackup">Charger cette sauvegarde</button><span class="small muted" id="backupMsg"></span></div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FICHE ================= -->
+<div id="modal"><div id="modalBox"></div></div>
+
+<script>
+/* =====================================================================
+   DONNÉES — recherches de décembre 2026. eCandidat 2027 : dates estimées
+   tant que les universités n'ont pas publié (en général fév.-mars).
+   ===================================================================== */
+const EST_OPEN = "2027-04-01", EST_CLOSE = "2027-05-31";
+/* DATES_OFFICIELLES_DEBUT — dates par M2. conf:true = dates 2027 officielles. Sinon : calendrier de l'an dernier reporté en 2027.
+   À mettre à jour quand les facs publient (janvier → mars 2027). */
+const DATES = {
+  "ps-pharmaco": { open:"2027-04-01", close:"2027-07-01", src:"Inception, du 1er avril au 1er juillet en 2026" },
+  "ps-biocoeur": { open:"2027-05-09", close:"2027-06-30", src:"Inception, du 9 mai au 30 juin en 2026" },
+  "ps-bioinnov": { open:"2027-03-30", close:"2027-06-30", src:"Inception, du 30 mars au 30 juin en 2026" },
+  "ps-biotech":  { open:"2027-03-10", close:"2027-04-11", src:"Inception, du 10 mars au 11 avril en 2026 (tôt !)" },
+  "ps-cancero":  { open:"2027-04-13", close:"2027-06-23", src:"Inception, du 13 avril au 23 juin en 2026" },
+  "ps-iiic":     { open:"2027-01-30", close:"2027-06-09", src:"Inception, du 30 janvier au 9 juin en 2026" },
+  "upc-cardio":  { open:"2027-04-28", close:"2027-07-03", src:"eCandidat, du 28 avril au 3 juillet en 2026" },
+  "upc-pipc":    { open:"2027-04-01", close:"2027-06-15", src:"même faculté de pharmacie : du 1er avril au 15 juin en 2026 (autre parcours)" },
+  "upc-csp":     { open:"2027-04-01", close:"2027-06-15", src:"même faculté de pharmacie : du 1er avril au 15 juin en 2026 (autre parcours)" },
+  "upc-modpk":   { open:"2027-04-01", close:"2027-06-15", src:"même faculté de pharmacie : du 1er avril au 15 juin en 2026 (autre parcours)" },
+  "ang-ppv":     { open:"2027-05-12", close:"2027-06-10", src:"eCandidat Angers, du 12 mai au 10 juin en 2025" },
+  "ang-icat":    { open:"2027-05-12", close:"2027-06-10", src:"eCandidat Angers, du 12 mai au 10 juin en 2025" },
+  "lil-onco":    { open:"2027-05-11", close:"2027-06-12", src:"eCandidat Lille, du 11 mai au 12 juin en 2026" },
+  "mtp-cancer":  { open:"2027-04-16", close:"2027-06-11", src:"eCandidat Montpellier, du 16 avril au 11 juin en 2026" },
+  "mtp-secu":    { open:"2027-03-10", close:"2027-04-13", src:"Montpellier Ingénierie de la santé, du 10 mars au 13 avril en 2026 (tôt !)" },
+  "lyo-cancer":  { open:"2027-05-11", close:"2027-06-11", src:"eCandidat Lyon 1 : un autre M2 était ouvert du 11 mai au 11 juin en 2026" },
+  "lyo-phame":   { open:"2027-05-11", close:"2027-06-11", src:"eCandidat Lyon 1 : un autre M2 était ouvert du 11 mai au 11 juin en 2026" }
+};
+/* DATES_OFFICIELLES_FIN */
+
+const CITY = {
+  "Angers":[47.478,-0.563],"Nantes":[47.218,-1.553],"Paris-Saclay":[48.705,2.17],"Paris":[48.845,2.337],
+  "Bobigny":[48.908,2.44],"Lille":[50.629,3.057],"Strasbourg":[48.53,7.73],"Lyon":[45.75,4.85],
+  "Grenoble":[45.19,5.72],"Toulouse":[43.604,1.444],"Montpellier":[43.611,3.877],"Marseille":[43.296,5.37],
+  "Nice":[43.70,7.27],"Bordeaux":[44.837,-0.579],"Poitiers":[46.58,0.34],"Caen":[49.18,-0.37],
+  "Rouen":[49.44,1.10],"Besançon":[47.24,6.02],"Clermont-Ferrand":[45.777,3.087]
+};
+
+const M2 = [
+ { id:"ang-ppv", ville:"Angers", univ:"Université d'Angers", nom:"Physiopathologie et pharmacologie vasculaire (PPV)", mention:"Biologie-santé", pharma:"oui",
+   themes:["Vasculaire","Thrombose","Athérosclérose"],
+   ues:["Bases de la physiologie cardiovasculaire et intégrative (M1)","Module qualifiant en recherche clinique (FORMEDEA)","Enseignements de physiopathologie et pharmacologie vasculaire","Stage en laboratoire (unités Inserm / CNRS de la SFR ICAT)"],
+   acces:"Dossier de candidature téléchargeable sur la fiche de la formation.", stage:"Labos de la SFR ICAT à Angers.",
+   plus:"Sur place à Angers : pas de double loyer.",
+   url:"https://formations.univ-angers.fr/plugins/odf-web/odf/_content/subprogram-parcours-physiopathologie-et-pharmacologie-vasculaire-4/M2%20_%20Parcours%20Physiopathologie%20et%20pharmacologie%20vasculaire%20(PPV).pdf",
+   ec:"https://formations.univ-angers.fr" },
+ { id:"ang-icat", ville:"Angers", univ:"Université d'Angers", nom:"Interactions cellulaires et applications thérapeutiques (ICAT)", mention:"Biologie-santé", pharma:"non",
+   themes:["Immuno-cancérologie"], ues:["Oncogenèse","Immuno-cancérologie","Stage : 8 mois au total en labo ou biotech"],
+   acces:"M1 biologie-santé ou équivalent.", stage:"Unités Inserm / CNRS d'Angers.", plus:"",
+   url:"https://formations.univ-angers.fr/plugins/odf-web/odf/_content/subprogram-m2-parcours-interactions-cellulaires-et-applications-therapeutiques-icat-fr/M2%20_%20Parcours%20Interactions%20cellulaires%20et%20applications%20th%C3%A9rapeutiques%20(ICAT).pdf", ec:"" },
+ { id:"nan-bmti", ville:"Nantes", univ:"Nantes Université", nom:"Biothérapies et médicaments de thérapies innovantes (BMTI)", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Biothérapies","Thérapies innovantes"], ues:["À compléter depuis la fiche de la formation"],
+   acces:"M1 Sciences du médicament ou équivalent.", stage:"", plus:"Dans son interrégion (Grand-Ouest).",
+   url:"https://www.onisep.fr/ressources/structures-enseignement/pays-de-la-loire/loire-atlantique/ufr-de-sciences-pharmaceutiques-nantes-universite/master-mention-sciences-du-medicament-et-des-produits-de-sante", ec:"" },
+ { id:"nan-modpk", ville:"Nantes", univ:"Nantes Université", nom:"Modélisation en pharmacologie clinique et épidémiologie", mention:"Biostatistique / Sciences du médicament", pharma:"oui",
+   themes:["Pharmacologie clinique","PK"], ues:["À compléter depuis la fiche de la formation"], acces:"", stage:"", plus:"Plus quantitatif (modélisation).",
+   url:"https://medecine.univ-nantes.fr/medias/fichier/pan-a0-filiere-biologie-sante-imprimer_1707206338020-pdf", ec:"" },
+ { id:"nan-i3", ville:"Nantes", univ:"Nantes Université", nom:"Immunology and immuno-intervention (I3)", mention:"Biologie-santé", pharma:"non",
+   themes:["Immunothérapies anticancéreuses"], ues:["Immunopathologies","Immunothérapies","Concepts innovants en immunologie","Journal club"],
+   acces:"", stage:"Labos CRCI2NA (Nantes-Angers), CR2TI.", plus:"",
+   url:"https://sciences-techniques.univ-nantes.fr/formations/masters/graduate-programme-immunology-and-immuno-intervention-masters-degree", ec:"" },
+ { id:"ps-pharmaco", ville:"Paris-Saclay", univ:"Université Paris-Saclay", nom:"Pharmacologie préclinique, pharmacologie clinique et pharmacocinétique", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Pharmacologie","PK/PD","Cardiovasculaire"],
+   ues:["Bloc 1 : Pharmacologie clinique et pharmacocinétique (8 ECTS)","Bloc 2 : Pharmacologie expérimentale, option neuropsycho ou cardiovasculaire","Bloc 3 : Concevoir et conduire un projet de recherche (10 ECTS)","Bloc 4 : Stage de recherche (30 ECTS)","Modélisation PK-PD, PB-PK, pharmacocinétique de population"],
+   acces:"20 places. M1 SMPS ou apparenté, ou études de santé avec équivalence M1 ; pré-requis validés par le responsable.", stage:"",
+   plus:"Cours en partie communs avec BioInnov.",
+   url:"https://www.universite-paris-saclay.fr/formation/master/sciences-du-medicament-et-des-produits-de-sante/m2-pharmacologie-preclinique-pharmacologie-clinique-et-pharmacocinetique",
+   ec:"https://www.universite-paris-saclay.fr/formation/master" },
+ { id:"ps-biocoeur", ville:"Paris-Saclay", univ:"Université Paris-Saclay (avec UPEC et Sorbonne Paris Nord)", nom:"Biologie, physiopathologie, pharmacologie du cœur et de la circulation (Biocœur)", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Hémostase","Cardiovasculaire","Pharmacologie"],
+   ues:["UE4 Pharmacologie du cœur, des vaisseaux et de l'hémostase","UE2 Couplage excitation-contraction cardiaque","UE6 Circulation pulmonaire","Explorations et imageries fonctionnelles cardiaques et vasculaires de l'animal","Biotechnologies et biothérapies du cœur et des vaisseaux"],
+   acces:"M1 avec des enseignements cardiovasculaires ; pré-requis validés par le responsable.", stage:"", plus:"Un des plus en phase avec ses thèmes.",
+   url:"https://www.universite-paris-saclay.fr/formation/master/sciences-du-medicament-et-des-produits-de-sante/m2-biologie-physiopathologie-pharmacologie-du-coeur-et-de-la-circulation",
+   ec:"https://www.universite-paris-saclay.fr/formation/master" },
+ { id:"ps-bioinnov", ville:"Paris-Saclay", univ:"Université Paris-Saclay", nom:"Biologie appliquée à l'innovation thérapeutique et diagnostique (BioInnov)", mention:"Sciences du médicament et des produits de santé", pharma:"partie",
+   themes:["Immuno-oncologie","Hémostase","Cardiologie"],
+   ues:["UE1 Physiopathologie","UE2 Détermination d'une cible thérapeutique ou diagnostique (6 ECTS)","UE3 Méthodes d'analyses appliquées à l'innovation","Pharmacologie cardiovasculaire","Cancérologie : des mécanismes aux innovations thérapeutiques","Immunologie : des mécanismes aux innovations thérapeutiques","UE8 Stage de recherche (30 ECTS)"],
+   acces:"Ouvert aux étudiants en pharmacie (DFASP) et M1 SMPS ; souhaite recruter des internes en pharmacie et médecine.", stage:"Labos académiques en Île-de-France, en région ou à l'étranger.",
+   plus:"Axes au choix : Immunologie et Oncologie, ou Cardiologie et hémostase.",
+   url:"https://www.universite-paris-saclay.fr/formation/master/sciences-du-medicament-et-des-produits-de-sante/m2-biologie-appliquee-linnovation-therapeutique-et-diagnostique",
+   ec:"https://www.universite-paris-saclay.fr/formation/master" },
+ { id:"ps-biotech", ville:"Paris-Saclay", univ:"Université Paris-Saclay / Paris Cité", nom:"Biotechnologie pharmaceutique et thérapies innovantes", mention:"Sciences du médicament et des produits de santé", pharma:"partie",
+   themes:["Biothérapies","Anticorps","Thérapie génique et cellulaire"], ues:["Protéines recombinantes et anticorps thérapeutiques","Management de la qualité des produits biologiques et MTI"],
+   acces:"M1 compatible (biotechnologie, biothérapie…).", stage:"", plus:"Environ 10 % de la promo sont des internes en pharmacie.",
+   url:"https://www.universite-paris-saclay.fr/formation/master/sciences-du-medicament-et-des-produits-de-sante/m2-biotechnologie-pharmaceutique-et-therapies-innovantes",
+   ec:"https://www.universite-paris-saclay.fr/formation/master" },
+ { id:"ps-iiic", ville:"Paris-Saclay", univ:"Université Paris-Saclay", nom:"Interaction immunologique et ingénierie cellulaire", mention:"Biologie moléculaire et cellulaire", pharma:"non",
+   themes:["Immunothérapie des cancers","Biothérapies"], ues:["Outils de biotechnologie en transplantation et immunothérapie des cancers"], acces:"", stage:"", plus:"",
+   url:"https://www.universite-paris-saclay.fr/formation/master/biologie-moleculaire-et-cellulaire/m2-interaction-immunologique-et-ingenierie-cellulaire", ec:"https://www.universite-paris-saclay.fr/formation/master" },
+ { id:"ps-immuno", ville:"Paris-Saclay", univ:"Université Paris-Saclay", nom:"Immunologie", mention:"Biologie moléculaire et cellulaire", pharma:"non",
+   themes:["Immunothérapies","Biothérapies"], ues:["Immunothérapies, biothérapies, thérapies cellulaires"],
+   acces:"Avoir validé au moins 2 UE d'immunologie en M1.", stage:"", plus:"",
+   url:"https://www.universite-paris-saclay.fr/formation/master/biologie-moleculaire-et-cellulaire/m2-immunologie", ec:"https://www.universite-paris-saclay.fr/formation/master" },
+ { id:"ps-cancero", ville:"Paris-Saclay", univ:"Université Paris-Saclay", nom:"Cancérologie", mention:"Biologie moléculaire et cellulaire", pharma:"non",
+   themes:["Oncologie","Immunothérapie"], ues:["Introduction à la cancérologie fondamentale (6 ECTS)","Biologie cellulaire et moléculaire du cancer (5 ECTS)","Environnement de la cellule cancéreuse, réponse immunitaire (5 ECTS)","Thérapeutique anticancéreuse (5 ECTS)"],
+   acces:"35 places. Ouvert aux pharmaciens ayant suivi des UE de biologie cellulaire ou moléculaire.", stage:"Labo académique (2e semestre).", plus:"",
+   url:"https://www.universite-paris-saclay.fr/formation/master/biologie-moleculaire-et-cellulaire/m2-cancerologie", ec:"https://www.universite-paris-saclay.fr/formation/master" },
+ { id:"upc-pipc", ville:"Paris", univ:"Université Paris Cité", nom:"Pharmacologie intégrée préclinique et clinique (PIPC)", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Pharmacologie"], ues:["À compléter depuis la fiche de la formation"], acces:"", stage:"Graduate School Drug Development.", plus:"L'UMR-S 1140 (hémostase) est à la même faculté.",
+   url:"https://pharmacie.u-paris.fr/master", ec:"" },
+ { id:"upc-csp", ville:"Paris", univ:"Université Paris Cité", nom:"Conception, synthèse et pharmacologie du médicament", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Pharmacologie du médicament"], ues:["Chimie médicinale et pharmacologie"], acces:"", stage:"", plus:"",
+   url:"https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/sciences-du-medicament-et-des-produits-de-sante-K2NDKZA2.html", ec:"" },
+ { id:"upc-modpk", ville:"Paris", univ:"Université Paris Cité", nom:"Modélisation en pharmacocinétique", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["PK"], ues:["À compléter depuis la fiche de la formation"], acces:"", stage:"", plus:"",
+   url:"https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/sciences-du-medicament-et-des-produits-de-sante-K2NDKZA2.html", ec:"" },
+ { id:"upc-cardio", ville:"Paris", univ:"Université Paris Cité", nom:"Sciences cardiovasculaires (ex-BiVATH)", mention:"Biologie intégrative et physiologie", pharma:"non",
+   themes:["Hémostase","Thrombose","Athérosclérose"], ues:["Mécanismes cellulaires et moléculaires de l'hémostase","Physiologie et pathologie cardiovasculaire"], acces:"", stage:"Graduate School Cardiovascular Sciences.", plus:"",
+   url:"https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/biologie-integrative-et-physiologie-K2NDQ0IC/master-biologie-integrative-et-physiologie-m2-parcours-sciences-cardiovasculaires-K166PD3K.html", ec:"" },
+ { id:"uspn-coeur", ville:"Bobigny", univ:"Université Sorbonne Paris Nord", nom:"Physiopathologie pharmacologie du cœur et de la circulation", mention:"Biologie santé", pharma:"oui",
+   themes:["Cardiovasculaire","Hémostase"], ues:["UE4 Explorations et imageries fonctionnelles cardiaques et vasculaires de l'animal","UE5 Pharmacologie du cœur, des vaisseaux et de l'hémostase","UE6 Biotechnologies et biothérapies du cœur et des vaisseaux"],
+   acces:"M1 d'un pays de l'espace de Bologne ; l'étudiant doit trouver une équipe d'accueil.", stage:"", plus:"Partenaire de Biocœur (Paris-Saclay).",
+   url:"https://odf.univ-spn.fr/plugins/odf-web/portail_paris13/_content/program-master2-biologie-sante-pa-physiopathologie-pharmacologie-du-coeur-et-de-la-circulation-fr/Master%20mention%20Biologie%20sant%C3%A9%20parcours%20Physiopathologie%20Pharmacologie%20du%20C%C5%93ur%20et%20de%20la%20Circulation.pdf", ec:"" },
+ { id:"lil-optim", ville:"Lille", univ:"Université de Lille", nom:"Optimisation thérapeutique : de la fabrication à la clinique (OPTIM)", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Pharmacologie clinique","PK"], ues:["Spécialisation optimisation pour médecins et pharmaciens hospitaliers"], acces:"Candidature eCandidat Lille.", stage:"5 à 6 mois.",
+   plus:"Pensé pour les pharmaciens hospitaliers.",
+   url:"https://ilis.univ-lille.fr/fileufr3s/user_upload/ufr3s-formations/pharmacie/MasterSMPS-ParcoursOPTIM_2026-01-29.pdf", ec:"https://www.univ-lille.fr/formation/candidater-sinscrire/ecandidat" },
+ { id:"lil-dd", ville:"Lille", univ:"Université de Lille", nom:"Drug discovery", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Découverte du médicament"], ues:["Études de cas, dont coagulation"], acces:"", stage:"", plus:"",
+   url:"https://formation.univ-lille.fr/plugins/odf-web/www/_content/subprogram-drug-discovery/Drug%20discovery%20(M2).pdf", ec:"https://www.univ-lille.fr/formation/candidater-sinscrire/ecandidat" },
+ { id:"lil-onco", ville:"Lille", univ:"Université de Lille", nom:"Biologie Santé, parcours Oncologie fondamentale et clinique", mention:"Biologie santé", pharma:"non",
+   themes:["Oncologie","Immunothérapie"], ues:["UE 2.2 Concepts récents en oncologie (12 ECTS)","Immunologie des tumeurs et stratégies d'immunothérapie"], acces:"", stage:"", plus:"",
+   url:"https://master-biologie-sante.univ-lille.fr/fileadmin/user_upload/master-biologie-sante/m1m2/2026-09-master-biologie-sante-m2-maquette.pdf", ec:"https://www.univ-lille.fr/formation/candidater-sinscrire/ecandidat" },
+ { id:"str-pht", ville:"Strasbourg", univ:"Université de Strasbourg", nom:"Pharmacologie et toxicologie (PHT)", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Pharmacologie"], ues:["Découverte et développement de médicaments (étude de cas, 3 ECTS)","Drug discovery and development"], acces:"", stage:"Labos de la faculté de pharmacie et de médecine de Strasbourg.", plus:"",
+   url:"https://export-rof-api.unistra.fr/export/pdf/ME181/PR617", ec:"" },
+ { id:"str-rdit", ville:"Strasbourg", univ:"Université de Strasbourg", nom:"Recherche, développement et innovations thérapeutiques (RDIT)", mention:"Sciences du médicament et des produits de santé", pharma:"partie",
+   themes:["R&D du médicament"], ues:["À compléter depuis la fiche de la formation"], acces:"", stage:"", plus:"",
+   url:"https://export-odf-api.app.unistra.fr/ametys/pdf/ME181/LIX7JIU9/", ec:"" },
+ { id:"lyo-phame", ville:"Lyon", univ:"Université Claude Bernard Lyon 1", nom:"Pharmacologie, modélisation et essais cliniques (PHAME)", mention:"", pharma:"oui",
+   themes:["Pharmacologie clinique"], ues:["3 modules obligatoires de pharmacologie (1er semestre)","Stage (2e semestre)"], acces:"", stage:"", plus:"⚠ Fiche de 2016 : vérifier que ce M2 existe toujours.",
+   url:"https://prac-odfv8.univ-lyon1.fr/InsertPro/20160721_361_PHAME%202016-2020.pdf", ec:"" },
+ { id:"lyo-cancer", ville:"Lyon", univ:"Université Claude Bernard Lyon 1", nom:"Master Cancer", mention:"Cancer", pharma:"non",
+   themes:["Oncologie"], ues:["Innovations thérapeutiques en cancérologie"], acces:"M1 ou équivalent en biologie, médecine ou pharmacie.", stage:"CRCL, Centre Léon Bérard.", plus:"",
+   url:"https://master-cancerologie.univ-lyon1.fr/icap_website/545/28384", ec:"" },
+ { id:"gre-midip", ville:"Grenoble", univ:"Université Grenoble Alpes", nom:"Méthodes innovantes pour le développement et individualisation pharmacologique (MIDIP)", mention:"Ingénierie de la santé", pharma:"oui",
+   themes:["Pharmacologie préclinique et clinique"], ues:["Pharmacologie préclinique et clinique","Drug design"], acces:"Fiche de vœux de parcours M2 à joindre au dossier.", stage:"", plus:"",
+   url:"https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/subprogram-parcours-chimie-medicinale-et-innovation-pharmacologique_4/Parcours%20M%C3%A9thodes%20innovantes%20pour%20le%20d%C3%A9veloppement%20et%20individualisation%20pharmacologique%202e%20ann%C3%A9e.pdf", ec:"" },
+ { id:"gre-pc", ville:"Grenoble", univ:"Université Grenoble Alpes", nom:"Pharmacie clinique : de l'approche fondamentale aux pratiques avancées", mention:"Ingénierie de la santé", pharma:"partie",
+   themes:["Pharmacie clinique"], ues:["À compléter depuis la fiche de la formation"], acces:"", stage:"", plus:"Parcours orienté recherche possible.",
+   url:"https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/subprogram-m2-parcours-pharmacie-clinique-de-l-approche-fondamentale-aux-pratiques-avancees/M2%20Parcours%20pharmacie%20clinique%20_%20de%20l'approche%20fondamentale%20aux%20pratiques%20avanc%C3%A9es.pdf", ec:"" },
+ { id:"tls-ip", ville:"Toulouse", univ:"Université Toulouse III", nom:"Innovations pharmacologiques (IP)", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Pharmacologie","Développement du médicament"], ues:["Mises en situation : projets, ateliers pratiques"],
+   acces:"Ouvert aux titulaires d'un M1 Sciences du médicament ou équivalent.", stage:"6 mois à partir de janvier, dans un labo de Toulouse (ou autre validé).", plus:"",
+   url:"https://www.univ-tlse3.fr/decouvrir-nos-formations/innovations-pharmacologiques-ip", ec:"" },
+ { id:"tls-cfc", ville:"Toulouse", univ:"Université Toulouse III", nom:"Cancérologie fondamentale et clinique", mention:"Biologie-santé", pharma:"non",
+   themes:["Oncologie","Onco-immunologie"], ues:["Thérapies anti-tumorales actuelles et à venir","Oncoimmunologie","Dissémination métastatique"], acces:"", stage:"Cours au CRCT.", plus:"",
+   url:"https://www.univ-tlse3.fr/decouvrir-nos-diplomes/master-parcours-cancerologie-fondamentale-et-clinique-cfc", ec:"" },
+ { id:"mtp-secu", ville:"Montpellier", univ:"Université de Montpellier", nom:"Développement des produits de santé : qualité et sécurité", mention:"Sciences du médicament et des produits de santé", pharma:"partie",
+   themes:["Pharmacologie de sécurité","Toxicologie"], ues:["Pharmacologie de sécurité (4 ECTS)","Toxicologie : méthodes d'études (4 ECTS)","Management de projets et du risque"],
+   acces:"M2 ouvert aux internes en pharmacie.", stage:"", plus:"",
+   url:"https://formations-en.umontpellier.fr/plugins/odf-web/um1/_content/subprogram-m2-developpement-des-produits-de-sante/D%C3%A9veloppement%20des%20Produits%20de%20Sant%C3%A9%20_%20Qualit%C3%A9%20et%20S%C3%A9curit%C3%A9.pdf", ec:"" },
+ { id:"mtp-cancer", ville:"Montpellier", univ:"Université de Montpellier", nom:"Cancer Biology", mention:"Biologie santé", pharma:"non",
+   themes:["Oncologie"], ues:["Physiopathologie cellulaire et cancer","Biologie cellulaire"], acces:"240 ECTS pour l'entrée en M2.", stage:"Une centaine d'équipes du SIRIC Montpellier Cancer.", plus:"",
+   url:"https://formations-en.umontpellier.fr/plugins/odf-web/um1/_content/subprogram-cancer-biology/Cancer%20Biology.pdf", ec:"" },
+ { id:"mrs-pk", ville:"Marseille", univ:"Aix-Marseille Université", nom:"Ingénierie de la santé : pharmacocinétique / drug design", mention:"Ingénierie de la santé", pharma:"oui",
+   themes:["PK","Conception du médicament"], ues:["À compléter depuis la fiche de la formation"], acces:"", stage:"", plus:"",
+   url:"https://www.onisep.fr/ressources/structures-enseignement/provence-alpes-cote-d-azur/bouches-du-rhone/faculte-de-pharmacie-aix-marseille-universite/master-mention-ingenierie-de-la-sante", ec:"" },
+ { id:"mrs-onco", ville:"Marseille", univ:"Aix-Marseille Université", nom:"Biologie Santé, parcours Oncologie", mention:"Biologie santé", pharma:"non",
+   themes:["Oncologie","Onco-immunologie"], ues:["Oncologie et onco-immunologie fondamentale"], acces:"Ouvert aux professionnels de santé.", stage:"Institut Paoli-Calmettes, CRCM.", plus:"",
+   url:"https://smpm.univ-amu.fr/en/training/masters/biology/health/oncology", ec:"" },
+ { id:"mrs-vasc", ville:"Marseille", univ:"Aix-Marseille Université", nom:"Maladies métaboliques, vasculaires et environnement", mention:"Biologie santé", pharma:"non",
+   themes:["Thrombose","Vasculaire"], ues:["Mécanismes moléculaires et cellulaires de la thrombose","Pathologies thrombotiques (30 h)","Pathologies vasculaires"], acces:"", stage:"C2VN.", plus:"",
+   url:"https://smpm.univ-amu.fr/sites/default/files/ressources_docs/Flyers%20Master%20Biologie%20Sante_MMVE.pdf", ec:"" },
+ { id:"nic-path", ville:"Nice", univ:"Université Côte d'Azur", nom:"Physiopathologie et approches thérapeutiques émergentes (PATH)", mention:"Sciences du vivant", pharma:"partie",
+   themes:["Immunologie","Nouvelles thérapies"], ues:["UE 25 Nouvelles approches thérapeutiques","2 UE au choix","Anglais scientifique, Winter School","Stage en labo de 6 mois"],
+   acces:"Lettre(s) de recommandation pour les étudiants hors UniCA.", stage:"6 mois en M2.", plus:"",
+   url:"https://univ-cotedazur.fr/formation/offre-de-formation/parcours-de-master/parcours-physiopathologie-et-approches-therapeutiques-emergentes-path",
+   ec:"https://univ-cotedazur.fr/offre-de-formation/master-sciences-du-vivant", ecNote:"Accès M2 via e-candidat UniCA, d'avril à mai (années précédentes)." },
+ { id:"nic-crt", ville:"Nice", univ:"Université Côte d'Azur", nom:"Cancérologie et recherche translationnelle (CRT)", mention:"Sciences du vivant", pharma:"non",
+   themes:["Oncologie"], ues:["Enseignements condensés pour les internes"], acces:"M1 sciences de la vie et santé.", stage:"Centre Antoine Lacassagne, C3M, IRCAN.", plus:"Formation possible à distance en M2.",
+   url:"https://univ-cotedazur.fr/formation/offre-de-formation/parcours-cancerologie-et-recherche-translationnelle-crt",
+   ec:"https://univ-cotedazur.fr/offre-de-formation/master-sciences-du-vivant", ecNote:"Accès M2 via e-candidat UniCA, d'avril à mai (années précédentes)." },
+ { id:"bdx-pharmaco", ville:"Bordeaux", univ:"Université de Bordeaux", nom:"Mention Pharmacologie (pharmaco-épidémiologie, pharmacovigilance)", mention:"Pharmacologie", pharma:"oui",
+   themes:["Pharmaco-épidémiologie"], ues:["Parcours Pharmacovigilance, Pharmaco-épidémiologie, Benefit-risk assessment…"], acces:"", stage:"", plus:"Peu lié à ses thèmes.",
+   url:"https://www.onisep.fr/ressources/structures-enseignement/nouvelle-aquitaine/gironde/unite-de-formation-des-sciences-medicales-campus-carreire-universite-de-bordeaux/master-mention-pharmacologie", ec:"" },
+ { id:"bdx-pkclin", ville:"Bordeaux", univ:"Université de Bordeaux", nom:"E-parcours et innovations pharmacie clinique et pharmacocinétique", mention:"Sciences du médicament et des produits de santé", pharma:"partie",
+   themes:["Pharmacie clinique","PK"], ues:["À compléter depuis la fiche de la formation"], acces:"", stage:"", plus:"",
+   url:"https://www.onisep.fr/ressources/structures-enseignement/nouvelle-aquitaine/gironde/unite-de-formation-et-de-recherche-des-sciences-pharmaceutiques-campus-carreire-universite-de-bordeaux/master-mention-sciences-du-medicament-et-des-produits-de-sante", ec:"" },
+ { id:"poi-ppp", ville:"Poitiers", univ:"Université de Poitiers", nom:"Physiologie, physiopathologies et pharmacologie", mention:"Biologie-santé", pharma:"oui",
+   themes:["Pharmacologie"], ues:["À compléter depuis la fiche de la formation"], acces:"", stage:"", plus:"",
+   url:"https://formations.univ-poitiers.fr/plugins/odf-web/odf/_content/program-master-biologie-sante-2-2-2-2-2-2-2-2/Master%20Biologie-sant%C3%A9.pdf", ec:"" },
+ { id:"poi-bb", ville:"Poitiers", univ:"Université de Poitiers", nom:"Biotechnologies et biothérapie (BB)", mention:"Sciences du médicament et des produits de santé", pharma:"partie",
+   themes:["Biothérapies"], ues:["5 UE transversales communes","Stage de 6 mois (semestre 4)"], acces:"Formation compatible (biologie, biothérapie…) ou 2e année d'études de santé.", stage:"6 mois, public ou privé.", plus:"Ouvert en 2025.",
+   url:"https://formations.univ-poitiers.fr/plugins/odf-web/odf/_content/subprogram-parcours-biotechnologies-et-biotherapie-bb/Parcours%20Biotechnologies%20et%20bioth%C3%A9rapie%20(BB).pdf", ec:"" },
+ { id:"cae-dd", ville:"Caen", univ:"Université de Caen Normandie", nom:"Drug Design (recherche)", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Conception du médicament"], ues:["À compléter depuis la fiche de la formation"], acces:"Ouvert notamment aux internes en pharmacie (FST Innovation et recherche).", stage:"", plus:"",
+   url:"https://ufr-seggat.unicaen.fr/wp-content/uploads/sites/23/2023/02/Presentation-Master-Sciences-du-Medicament-et-des-Poduits-de-Sante.pdf", ec:"" },
+ { id:"rou-oig", ville:"Rouen", univ:"Université de Rouen Normandie", nom:"Biologie Santé, Oncologie Immunologie Génétique", mention:"Biologie santé", pharma:"non",
+   themes:["Oncologie","Immunologie"], ues:["Le cancer, des bases moléculaires à la thérapie","Stage de recherche (30 ECTS)"], acces:"", stage:"", plus:"",
+   url:"https://formation.univ-rouen.fr/plugins/odf-web/www/_content/program-program1-master-biologie-sante-fr-3-2/Master%20Biologie%20Sant%C3%A9.pdf", ec:"" },
+ { id:"bes-i3c", ville:"Besançon", univ:"Université Marie et Louis Pasteur (Besançon)", nom:"Interactions immunitaires et ingénierie cellulaire (I3C)", mention:"Biologie-santé", pharma:"partie",
+   themes:["Immunothérapie des cancers","Biomédicaments"], ues:["Relation hôte-greffon","Biomédicaments en transplantation et immunothérapie des cancers"], acces:"M2 ouvert aux étudiants ayant validé un autre M1.", stage:"", plus:"",
+   url:"https://formations.univ-fcomte.fr/plugins/odf-web/odf/_content/subprogram-master-biologie-sante-fr-2-fr/Master%20Biologie%20-%20Sant%C3%A9%20Interactions%20immunitaire%20et%20ing%C3%A9nierie%20cellulaire%20.pdf", ec:"" },
+ { id:"cfd-smps", ville:"Clermont-Ferrand", univ:"Université Clermont Auvergne", nom:"Sciences du médicament et des produits de santé (M2)", mention:"Sciences du médicament et des produits de santé", pharma:"oui",
+   themes:["Cancer","Douleur"], ues:["UE spécifiques sur les 2 axes de recherche : cancer et douleur","Expérimentation animale niveau 1"], acces:"Priorité aux étudiants ayant validé le M1 SMPS de l'UCA.", stage:"", plus:"Là où il a fait son M1 : candidature la plus simple.",
+   url:"https://pharmacie.uca.fr/formation/master-sciences-du-medicament-et-des-produits-de-sante?toPdf=true", ec:"https://ecandidat.uca.fr" }
+];
+
+/* Plateformes de candidature M2 trouvées (déc. 2026) + dates des années précédentes pour mieux estimer 2027 */
+const PLATEFORMES = {
+  "Angers":      { url:"https://e-candidature.univ-angers.fr", nom:"eCandidat Angers", open:"2027-05-12", close:"2027-06-10", note:"En 2025, un M2 d'Angers était ouvert du 12 mai au 10 juin." },
+  "Paris-Saclay":{ url:"https://www.universite-paris-saclay.fr/portail-de-candidature-en-master-inception", nom:"INCEPTION (plateforme Paris-Saclay)", open:"2027-03-15", close:"2027-06-30", note:"Les M2 Paris-Saclay passent par INCEPTION. En 2026, un M2 était ouvert du 15 mars au 30 juin (chaque M2 a ses dates)." },
+  "Paris":       { url:"https://u-paris.fr/etudes-anglophones/lapplication-ecandidat/", nom:"eCandidat Paris Cité (liste des plateformes)", open:"2027-02-15", close:"2027-06-30", note:"Paris Cité a plusieurs plateformes eCandidat selon la faculté : choisir celle de Pharmacie. Les M2 ouvrent souvent dès février." },
+  "Marseille":   { url:"https://candidatures.univ-amu.fr/candidatures", nom:"eCandidat Aix-Marseille" },
+  "Strasbourg":  { url:"https://ecandidat.unistra.fr/", nom:"eCandidat Strasbourg", open:"2027-02-26", close:"2027-03-24", note:"⚠ Strasbourg ouvre tôt : fin février à fin mars pour certaines facultés en 2024. À vérifier dès janvier." },
+  "Lyon":        { url:"https://ecandidat.univ-lyon1.fr/", nom:"eCandidat Lyon 1" },
+  "Grenoble":    { url:"https://ecandidat.univ-grenoble-alpes.fr/ecandidat/", nom:"eCandidat Grenoble Alpes", note:"L'onglet « Offre de formation » affiche les dates sans créer de compte." },
+  "Bordeaux":    { url:"https://ecandidat-licence-master.u-bordeaux.fr/", nom:"eCandidat Bordeaux" },
+  "Montpellier": { url:"https://pharmacie.edu.umontpellier.fr/scolarite/admissions/", nom:"Admissions Montpellier (accès eCandidat)", open:"2027-04-19", close:"2027-05-14", note:"À la Faculté des sciences, les M2 étaient ouverts du 21 avril au 16 mai en 2025." },
+  "Toulouse":    { url:"https://univ-tlse3.fr/candidater-et-s-inscrire/guide-e-candidat", nom:"Guide eCandidat Toulouse (lien vers la plateforme)" },
+  "Nice":        { url:"https://univ-cotedazur.fr/candidater-et-s-inscrire/candidater/candidater-en-master", nom:"eCandidat Université Côte d'Azur", open:"2027-04-01", close:"2027-05-31", note:"Accès M2 via eCandidat UniCA, d'avril à mai les années précédentes." },
+  "Lille":       { url:"https://www.univ-lille.fr/formation/candidater-sinscrire/ecandidat", nom:"eCandidat Lille" },
+  "Clermont-Ferrand": { url:"https://ecandidat.uca.fr", nom:"eCandidat UCA" }
+};
+
+/* Contacts trouvés dans les documents officiels des formations (certains datent de quelques années : à vérifier) */
+const CONTACTS = {
+  "ang-ppv": [{ n:"Marc-Antoine Custaud", r:"Responsable pédagogique du M2 PPV", e:"marc-antoine.custaud@univ-angers.fr" },{ n:"Cécile Angebault", r:"Contact administratif", e:"cecile.angebault@univ-angers.fr" },{ n:"Émilie Bernard", r:"Secrétariat", e:"emilie.bernard@univ-angers.fr", t:"02 41 73 58 57" }],
+  "ang-icat": [{ n:"Isabelle Tournier", r:"Responsable du M2 ICAT", e:"isabelle.tournier@univ-angers.fr" },{ n:"Dominique Couez", r:"Équipe pédagogique", e:"dominique.couez@univ-angers.fr" },{ n:"Secrétariat master Biologie-santé", r:"Scolarité", e:"m2bs.sciences@contact.univ-angers.fr" }],
+  "nan-bmti": [{ n:"Agnès Aubry, Angélique Galvani", r:"Responsables (M1 Biologie et médicaments → BMTI)", e:"" },{ n:"Graduate programme InnoCare", r:"Programme thérapies innovantes Nantes", e:"gpinnocare@univ-nantes.fr" }],
+  "nan-i3": [{ n:"Angélique Galvani, Laetitia Gautreau", r:"Responsables (Graduate programme I3)", e:"" },{ n:"Graduate programme OHNU (Y. Guilloux, C. Touzeau)", r:"Onco-hématologie Nantes", e:"gpohnu@univ-nantes.fr" }],
+  "ps-pharmaco": [{ n:"Véronique Leblais", r:"Responsable de la mention Sciences du médicament", e:"veronique.leblais@universite-paris-saclay.fr" },{ n:"Jean-Philippe Guilloux", r:"Équipe pédagogique du M2", e:"jean-philippe.guilloux@universite-paris-saclay.fr" },{ n:"Boris Manoury", r:"Équipe pédagogique du M2", e:"boris.manoury@universite-paris-saclay.fr" },{ n:"Claire Lartigue", r:"Référente du M2 (maquette 2026-2027)", e:"" },{ n:"Alain Gardier", r:"Responsable du M1", e:"alain.gardier@universite-paris-saclay.fr" }],
+  "ps-biocoeur": [{ n:"Bijan Ghaleh", r:"Responsable du parcours (UPEC)", e:"bijan.ghaleh@inserm.fr" },{ n:"Jérôme Leroy", r:"Responsable côté Paris-Saclay", e:"jerome.leroy@universite-paris-saclay.fr" },{ n:"Benjamin Richard", r:"Correspondant Sorbonne Paris Nord", e:"benjamin.richard@inserm.fr" },{ n:"Giuseppina Caligiuri", r:"Correspondante Paris", e:"giuseppina.caligiuri@inserm.fr" },{ n:"Damienne Mailliet", r:"Gestionnaire de scolarité M2", e:"" }],
+  "ps-bioinnov": [{ n:"Nathalie Chaput", r:"Co-responsable du M2 BioInnov", e:"nathalie.chaput@universite-paris-saclay.fr" },{ n:"Géraldine Schlecht-Louf", r:"Co-responsable du M2 BioInnov", e:"geraldine.schlecht-louf@universite-paris-saclay.fr" },{ n:"J. Piquereau, A. Garnier", r:"Bloc cardiovasculaire", e:"" }],
+  "ps-iiic": [{ n:"Antoine Durrbach", r:"Contact du M2", e:"" }],
+  "ps-immuno": [{ n:"Olivier Lambotte, Géraldine Schlecht-Louf", r:"Responsables Paris-Saclay", e:"geraldine.schlecht-louf@universite-paris-saclay.fr" },{ n:"Véronique Godot, Jean-Daniel Lelièvre", r:"Responsables UPEC", e:"" }],
+  "ps-cancero": [{ n:"Jean-Marc Ricort", r:"Responsable pédagogique", e:"jean-marc.ricort@ens-paris-saclay.fr" },{ n:"Marie Regairaz", r:"UE Thérapeutique anticancéreuse", e:"marie.frugier-regairaz@ens-paris-saclay.fr" },{ n:"Marylène Heurtaut", r:"Secrétariat pédagogique", e:"marylene.heurtaut@gustaveroussy.fr" }],
+  "upc-pipc": [{ n:"Catherine Marchand-Leroux", r:"Responsable du parcours", e:"catherine.marchand@u-paris.fr" },{ n:"Valérie Besson", r:"Co-responsable", e:"valerie.besson@u-paris.fr" }],
+  "upc-csp": [{ n:"Valérie Besson", r:"Co-responsable", e:"valerie.besson@u-paris.fr" },{ n:"Ludovic Jean", r:"Co-responsable", e:"ludovic.jean1@u-paris.fr", t:"01 76 53 46 30" }],
+  "upc-modpk": [{ n:"Xavier Declèves", r:"Responsable du parcours", e:"xavier.decleves@u-paris.fr" }],
+  "upc-cardio": [{ n:"Sandrine Middendorp", r:"Responsable", e:"sandrine.middendorp@univ-paris-diderot.fr" },{ n:"Giuseppina Caligiuri", r:"Correspondante Biocœur Paris", e:"giuseppina.caligiuri@inserm.fr" }],
+  "uspn-coeur": [{ n:"Benjamin Richard", r:"Correspondant Biocœur Sorbonne Paris Nord", e:"benjamin.richard@univ-paris13.fr" },{ n:"Bijan Ghaleh", r:"Responsable du parcours", e:"bijan.ghaleh@inserm.fr" }],
+  "lil-optim": [{ n:"Stéphanie Genay", r:"Responsable pédagogique OPTIM", e:"stephanie.genay@univ-lille.fr" },{ n:"Thavarak Ouk", r:"Responsable pédagogique OPTIM", e:"" },{ n:"Scolarité M2 pharmacie", r:"Secrétariat", e:"pharma-scol-m2@univ-lille.fr" }],
+  "lil-dd": [{ n:"Benoît Deprez", r:"Responsable Drug discovery", e:"benoit.deprez@univ-lille.fr" },{ n:"Christophe Furman", r:"Responsable Drug discovery", e:"christophe.furman@univ-lille.fr" },{ n:"Scolarité M2 pharmacie", r:"Secrétariat", e:"pharma-scol-m2@univ-lille.fr" }],
+  "str-pht": [{ n:"N. Niederhoffer, F. Pons", r:"Responsables du parcours", e:"" },{ n:"Thierry Chataigneau", r:"Équipe pédagogique", e:"thierry.chataigneau@unistra.fr" }],
+  "str-rdit": [{ n:"J-P. Gies, V. Gies", r:"Responsables du parcours", e:"" }],
+  "lyo-phame": [{ n:"François Gueyffier", r:"Responsable PHAME (fiche 2016)", e:"francois.gueyffier@univ-lyon1.fr" },{ n:"Michel Tod", r:"Responsable PHAME (fiche 2016)", e:"michel.tod@chu-lyon.fr" }],
+  "lyo-cancer": [{ n:"Caroline Moyret-Lalle", r:"Responsable de la mention Cancer", e:"caroline.moyret-lalle@univ-lyon1.fr", t:"04 78 77 71 98" },{ n:"Carole Vernay", r:"Contact de la mention", e:"carole.vernay@univ-lyon1.fr" },{ n:"Hichem Mertani", r:"Responsable M2 Innovations thérapeutiques en cancérologie", e:"hichem.mertani@univ-lyon1.fr" },{ n:"Charles Dumontet", r:"Responsable M2 Innovations thérapeutiques en cancérologie", e:"charles.dumontet@chu-lyon.fr" }],
+  "gre-midip": [{ n:"Sylvain Kotzki", r:"Responsable pédagogique", e:"Sylvain.Kotzki@univ-grenoble-alpes.fr" },{ n:"Scolarité Master Ingénierie de la santé", r:"Secrétariat", e:"scolaritemasteris@univ-grenoble-alpes.fr" }],
+  "gre-pc": [{ n:"Sébastien Chanoine", r:"Responsable pédagogique", e:"Sebastien.Chanoine@univ-grenoble-alpes.fr" },{ n:"Scolarité Master Ingénierie de la santé", r:"Secrétariat", e:"scolaritemasteris@univ-grenoble-alpes.fr" }],
+  "tls-ip": [{ n:"Etienne Chatelut", r:"Responsable de la mention", e:"etienne.chatelut@univ-tlse3.fr" }],
+  "tls-cfc": [{ n:"Céline Colacios", r:"Responsable du M2", e:"celine.colacios@inserm.fr", t:"05 82 74 16 16" },{ n:"Christian Touriol", r:"Responsable du M2", e:"christian.touriol@inserm.fr", t:"05 82 74 16 68" },{ n:"Hélène Alayrangues", r:"Secrétaire pédagogique", e:"helene.alayrangues@univ-tlse3.fr", t:"05 61 55 89 66" }],
+  "mtp-secu": [{ n:"Pierre-Antoine Bonnet", r:"Responsable de la mention (plaquette 2019)", e:"pierre-antoine.bonnet@umontpellier.fr" },{ n:"Katia Avelli", r:"Gestionnaire de scolarité (plaquette 2019)", e:"katia.avelli-valentino@umontpellier.fr" }],
+  "mtp-cancer": [{ n:"Stéphane Bodin", r:"Contact du parcours Cancer Biology", e:"stephane.bodin@umontpellier.fr" }],
+  "mrs-pk": [{ n:"Sandrine Alibert", r:"Responsable, Médicaments et produits de santé", e:"sandrine.alibert@univ-amu.fr" },{ n:"Scolarité masters pharmacie", r:"Secrétariat", e:"pharmacie-master@univ-amu.fr" }],
+  "mrs-onco": [{ n:"Anne-Sophie Chrétien", r:"Responsable du parcours Oncologie", e:"anne-sophie.chretien@inserm.fr" },{ n:"Pierre-Emmanuel Morange", r:"Responsable du domaine Biologie Santé (spécialiste hémostase)", e:"pierre-emmanuel.morange@univ-amu.fr" },{ n:"Christophe Dubois", r:"Responsable du domaine Biologie Santé", e:"christophe.dubois@univ-amu.fr" }],
+  "mrs-vasc": [{ n:"Stéphane Burtey", r:"Responsable du parcours MMVE", e:"stephane.burtey@univ-amu.fr" },{ n:"Marie-Christine Alessi", r:"Responsable de l'UE Mécanismes de la thrombose", e:"marie-christine.alessi@univ-amu.fr" },{ n:"Aurélie Leroyer", r:"Responsable de l'UE Pathologies vasculaires", e:"aurelie.leroyer@univ-amu.fr" },{ n:"Florence Sabatier-Malaterre", r:"Équipe pédagogique", e:"florence.sabatier-malaterre@univ-amu.fr" }],
+  "nic-path": [{ n:"Brigitte Sibille", r:"Contact du parcours PATH", e:"brigitte.sibille@univ-cotedazur.fr" },{ n:"Michèle Teboul", r:"Contact du parcours PATH", e:"michele.teboul@univ-cotedazur.fr" }],
+  "nic-crt": [{ n:"Secrétariat du parcours CRT", r:"Contact du parcours", e:"master.sv.crt@univ-cotedazur.fr" },{ n:"Caroline Bailleux, Corine Bertolotto, Patrick Brest, Arnaud Martel", r:"Responsables (CAL, C3M, IRCAN, CHU Nice)", e:"" }],
+  "bdx-pharmaco": [{ n:"Francesco Salvo", r:"Pharmacologie médicale Bordeaux (pharmaco-épidémiologie)", e:"francesco.salvo@u-bordeaux.fr", t:"05 57 57 46 57" },{ n:"Antoine Pariente", r:"PU-PH, pharmacologie médicale", e:"" }],
+  "bdx-pkclin": [{ n:"Véronique Michel", r:"Responsable de la mention Sciences du médicament", e:"veronique.michel@u-bordeaux.fr" },{ n:"Secrétariat du master", r:"", e:"master.scmed@u-bordeaux.fr" }],
+  "poi-ppp": [{ n:"Scolarité master Biologie-santé", r:"Secrétariat (UFR Santé)", e:"master.biologie.sante@univ-poitiers.fr" }],
+  "poi-bb": [{ n:"Guylène Page", r:"Responsable du parcours", e:"guylene.page@univ-poitiers.fr", t:"05 49 36 62 60" },{ n:"Laure Favot Laforge", r:"Responsable du parcours", e:"laure.favot.laforge@univ-poitiers.fr", t:"05 49 36 62 33" }],
+  "cae-dd": [{ n:"François Sichel", r:"Responsable parcours DCM (Caen)", e:"francois.sichel@unicaen.fr" },{ n:"Philippe Vérité", r:"Responsable double cursus (Rouen)", e:"philippe.verite@univ-rouen.fr" }],
+  "rou-oig": [{ n:"Sahil Adriouch", r:"Responsable du M2", e:"sahil.adriouch@univ-rouen.fr" },{ n:"Gaëlle Bougeard-Denoyelle", r:"Responsable du M2", e:"gaelle.bougeard-denoyelle@univ-rouen.fr" }],
+  "bes-i3c": [{ n:"UFR Santé Besançon", r:"Contact de la formation (pas d'e-mail publié)", e:"", t:"03 81 66 61 21" }],
+  "cfd-smps": [{ n:"Pascal Coudert", r:"Responsable de formation", e:"pascal.coudert@uca.fr" }]
+};
+const CONTACTS_UTILES = [
+  { n:"Année recherche (Nantes, Grand-Ouest)", r:"Se signaler, poser ses questions sur le dossier", e:"annee.recherche.pharmaciebiologie@univ-nantes.fr", t:"02 53 48 41 17" },
+  { n:"Pascale Gaussem", r:"Directrice de l'UMR-S 1140 Innovations thérapeutiques en hémostase (Paris)", e:"pascale.gaussem@u-paris.fr" },
+  { n:"François Saller", r:"Inserm U1176, Hôpital Bicêtre (hémostase)", e:"francois.saller@universite-paris-saclay.fr" },
+  { n:"Nathalie Chaput / Géraldine Schlecht-Louf", r:"Reçoivent les propositions de stage des labos du M2 BioInnov", e:"nathalie.chaput@universite-paris-saclay.fr" },
+  { n:"Olivier Taboureau", r:"Graduate School Drug Development, Université Paris Cité", e:"olivier.taboureau@u-paris.fr" },
+  { n:"Graduate programme OHNU (Nantes)", r:"Onco-hématologie : Yannick Guilloux, Cyrille Touzeau", e:"gpohnu@univ-nantes.fr" },
+  { n:"Anne Lorsignol / Cécile Dromard-Berthezene", r:"Mention Biologie-santé, Toulouse", e:"anne.lorsignol@inserm.fr" }
+];
+
+/* Modèles de mails (FR + EN). [CROCHETS] = à compléter. */
+const TEMPLATES = [
+  { id:"labo", titre:"1. Premier contact avec un chef d'équipe", fr:{ o:"Stage de M2 dans votre équipe (janvier – juin 2028) – interne en pharmacie hospitalière",
+    b:`Bonjour Docteur [NOM],
+
+Je m'appelle [PRÉNOM NOM] et je suis interne en 2e année de pharmacie hospitalière à Angers. J'ai lu avec beaucoup d'intérêt votre article « [TITRE] » ([REVUE], [ANNÉE]) : [CE QUI T'A PLU DANS L'ARTICLE, en une phrase].
+
+[POURQUOI]
+
+Pendant mon M1 recherche en sciences du médicament à l'Université Clermont Auvergne, [EXPÉRIENCE]. J'ai envie d'aller plus loin : je prépare une année recherche pour 2027-2028 et j'envisage de m'inscrire au M2 [NOM DU M2] ([UNIVERSITÉ]) pour me former à [OBJECTIF]. J'aimerais beaucoup réaliser le stage de ce M2 dans votre équipe, de janvier à juin 2028.
+
+Côté pratique, l'année recherche est financée par l'ARS : m'accueillir n'aurait donc pas de coût de salaire pour le laboratoire.
+
+Auriez-vous un moment pour en parler, même un quart d'heure en visio ? Je vous joins mon CV.
+
+Merci beaucoup pour votre temps, et belle journée,
+
+[PRÉNOM NOM]
+Interne en pharmacie hospitalière – [EMAIL] – [TÉLÉPHONE]` },
+    en:{ o:"Master's internship in your team (January – June 2028) – hospital pharmacy resident",
+    b:`Dear Dr [NAME],
+
+My name is [FIRST NAME LAST NAME] and I am a second-year hospital pharmacy resident in Angers, France. I read your paper "[TITLE]" ([JOURNAL], [YEAR]) with great interest: [WHAT YOU LIKED ABOUT IT, in one sentence].
+
+[WHY]
+
+During my research Master's 1 in pharmaceutical sciences at Université Clermont Auvergne, [EXPERIENCE]. I would now like to go further: I am preparing a funded research year for 2027-2028 and plan to enrol in the [M2 NAME] programme ([UNIVERSITY]) to train in [GOAL]. I would love to carry out the programme's internship in your team, from January to June 2028.
+
+On the practical side, my research year is funded by the regional health agency (ARS), so hosting me would not involve any salary cost for the laboratory.
+
+Would you have a moment to talk about it, even a 15-minute video call? Please find my CV attached.
+
+Thank you very much for your time,
+
+[FIRST NAME LAST NAME]
+Hospital pharmacy resident – [EMAIL] – [PHONE]` } },
+  { id:"m2", titre:"2. Question au responsable d'un M2", fr:{ o:"Candidature au M2 [NOM DU M2] – interne en pharmacie hospitalière",
+    b:`Madame, Monsieur,
+
+Interne en 2e année de DES de pharmacie hospitalière, titulaire d'un M1 recherche Sciences du médicament (Université Clermont Auvergne), je souhaite candidater au M2 [NOM DU M2] pour l'année 2027-2028, dans le cadre d'une année recherche.
+
+Pourriez-vous m'indiquer :
+- les dates de candidature prévues pour 2027 et la plateforme à utiliser ;
+- si mon M1 est compatible avec les prérequis du M2 ;
+- s'il existe une liste de sujets de stage proposés par les équipes partenaires.
+
+Je vous remercie par avance pour votre réponse.
+
+Bien cordialement,
+[PRÉNOM NOM]` },
+    en:{ o:"Application to the [M2 NAME] programme – hospital pharmacy resident",
+    b:`Dear Sir or Madam,
+
+I am a second-year hospital pharmacy resident with a research Master's 1 in Pharmaceutical Sciences (Université Clermont Auvergne), and I would like to apply to the [M2 NAME] programme for 2027-2028, during a funded research year.
+
+Could you please tell me:
+- the 2027 application dates and which platform to use;
+- whether my Master's 1 meets the programme's prerequisites;
+- whether partner teams publish a list of internship projects.
+
+Thank you in advance for your reply.
+
+Kind regards,
+[FIRST NAME LAST NAME]` } },
+  { id:"relance", titre:"3. Relance polie (10 jours sans réponse)", fr:{ o:"Re : Stage de M2 recherche 2027-2028 – interne en pharmacie hospitalière",
+    b:`Bonjour Docteur [NOM],
+
+Je me permets de revenir vers vous au sujet de mon mail du [DATE] concernant un stage de M2 dans votre équipe, de janvier à juin 2028.
+
+Je reste très intéressé par vos travaux sur [SUJET] et serais ravi d'en discuter, même brièvement. Si le calendrier ne s'y prête pas, n'hésitez pas à me le dire : un conseil sur une équipe à contacter me serait aussi très précieux.
+
+Bien cordialement,
+[PRÉNOM NOM]` },
+    en:{ o:"Re: Master's research internship 2027-2028 – hospital pharmacy resident",
+    b:`Dear Dr [NAME],
+
+I am following up on my email of [DATE] about a Master's 2 internship in your team, from January to June 2028.
+
+I remain very interested in your work on [TOPIC] and would be glad to discuss it, even briefly. If the timing does not suit your team, please let me know: any advice on another team to contact would also be very helpful.
+
+Kind regards,
+[FIRST NAME LAST NAME]` } },
+  { id:"merci", titre:"4. Remerciement après un échange", fr:{ o:"Merci pour notre échange – stage de M2 2027-2028",
+    b:`Bonjour Docteur [NOM],
+
+Merci beaucoup pour le temps que vous m'avez accordé [aujourd'hui / le DATE]. Notre échange sur [SUJET] m'a conforté dans mon envie de rejoindre votre équipe.
+
+Comme convenu, [je vous envoie mes relevés de notes / je reviens vers vous après avoir lu les articles conseillés]. Pour mon dossier d'année recherche, une attestation d'accueil du laboratoire me sera demandée avant début avril 2027 : je me permettrai de revenir vers vous à ce sujet.
+
+Bien cordialement,
+[PRÉNOM NOM]` },
+    en:{ o:"Thank you for our discussion – Master's 2 internship 2027-2028",
+    b:`Dear Dr [NAME],
+
+Thank you very much for taking the time to speak with me [today / on DATE]. Our discussion about [TOPIC] confirmed my wish to join your team.
+
+As agreed, [I am sending my transcripts / I will get back to you after reading the suggested papers]. For my research year application, I will need a letter confirming that the laboratory agrees to host me before early April 2027; I will get back to you about it.
+
+Kind regards,
+[FIRST NAME LAST NAME]` } },
+  { id:"attest", titre:"5. Demande d'attestation d'accueil", fr:{ o:"Attestation d'accueil pour mon dossier d'année recherche",
+    b:`Bonjour Docteur [NOM],
+
+Je vous remercie encore d'avoir accepté de m'accueillir dans votre équipe pour mon stage de M2 (janvier – juin 2028).
+
+Le dossier d'année recherche doit être déposé à la faculté de pharmacie de Nantes avant le [DATE]. Il me faut une attestation d'accueil du laboratoire mentionnant l'intitulé et le numéro de l'unité, le nom du responsable de stage, le sujet et les dates prévues.
+
+Pourriez-vous me la transmettre d'ici le [DATE] ? Je peux vous envoyer un modèle si cela vous facilite la tâche.
+
+Bien cordialement,
+[PRÉNOM NOM]` },
+    en:{ o:"Host letter for my research year application",
+    b:`Dear Dr [NAME],
+
+Thank you again for agreeing to host me in your team for my Master's 2 internship (January – June 2028).
+
+My research year application must be submitted to the Faculty of Pharmacy in Nantes by [DATE]. It requires a letter from the laboratory stating the unit's name and number, the supervisor's name, the project title and the planned dates.
+
+Could you send it to me by [DATE]? I can provide a template if that helps.
+
+Kind regards,
+[FIRST NAME LAST NAME]` } }
+];
+
+/* Le parcours, étape par étape. auto = se coche tout seul si le suivi le montre. */
+/* Deux voies en parallèle (masters et labos, souvent les mêmes pôles). col = colonne du calendrier */
+const COLS = ["Déc.", "Janv.", "Févr.", "Mars", "Avr. → juin", "Été"];
+const STEPS = [{ phase:"", items:[
+  { id:"choix", lane:"m2", col:0, t:"Les M2 qui te motivent vraiment ⭐", h:"Mets une ⭐ aux 3 à 5 masters qui te plaisent le plus.", from:"2026-12-01", due:"2026-12-31", quand:"décembre", go:"formations", auto:() => M2.filter(m => st(m.id).fav).length >= 3 },
+  { id:"labos", lane:"labo", col:0, t:"Repérer des labos près de tes M2", h:"Dans la veille, garde les labos qui te plaisent avec « ➕ Ajouter à mes labos ». Vise au moins 15.", from:"2026-12-10", due:"2027-01-15", quand:"déc. → mi-janv.", go:"veille", auto:() => S.labs.length >= 15 },
+  { id:"resp", lane:"m2", col:1, t:"Écrire aux responsables des M2", h:"Demande-leur quels labos accueillent leurs étudiants. Souvent, ils ont eux-mêmes un labo.", from:"2027-01-04", due:"2027-01-31", quand:"janvier", go:"mails" },
+  { id:"mails1", lane:"labo", col:1, t:"Écrire aux chefs d'équipe", h:"Le bouton « Copier un mail prêt » écrit presque tout. Envoie-en 5 à 10 à la fois.", from:"2027-01-04", due:"2027-02-15", quand:"janvier", go:"veille", auto:() => S.labs.some(l => l.mail) },
+  { id:"accord", lane:"labo", col:2, t:"Un labo dit oui", h:"Quand un labo répond, propose une visio. S'il dit oui, mets « Oui » dans Mes labos.", from:"2027-01-15", due:"2027-03-05", quand:"fin février", go:"recherche", auto:() => S.labs.some(l => l.statut === "Oui") },
+  { id:"respOui", lane:"m2", col:2, t:"Un responsable de M2 dit oui (officieusement)", h:"Souvent en février-mars, un responsable te dit que ton profil lui va. Ce n'est pas encore officiel, mais c'est très bon signe.", from:"2027-02-01", due:"2027-03-31", quand:"février → mars", go:"formations" },
+  { id:"dossierAR", lane:"labo", col:3, t:"Dossier année recherche", h:"Préviens la fac de Nantes par mail (annee.recherche.pharmaciebiologie@univ-nantes.fr), puis envoie ton dossier avec l'accord du labo.", from:"2027-02-15", due:"2027-04-09", quand:"mars → début avril", go:"mails" },
+  { id:"candid", lane:"m2", col:4, t:"Candidater aux M2 ⭐", h:"Candidate à tes M2 ⭐. Le site te prévient quand les candidatures ouvrent.", from:"2027-03-01", due:"2027-06-15", quand:"printemps", go:"formations", auto:() => M2.filter(m => st(m.id).candidate).length >= 2 },
+  { id:"accepte", lane:"m2", col:5, t:"Accepté en M2 🎉", h:"Bravo, tu l'as fait ! 🎉", from:"2027-05-15", due:"2027-07-31", quand:"été 2027", go:"formations", auto:() => M2.some(m => st(m.id).result === "Accepté") } ]}];
+const ALLSTEPS = STEPS.flatMap(p => p.items).sort((a, b) => a.due.localeCompare(b.due));
+const stepDone = x => !!(S.steps[x.id] ?? (x.auto ? x.auto() : false));
+const RESULTATS = ["Accepté","Refusé"];
+const LAB_STATUTS = ["À contacter","Contacté","Oui","Non"];
+
+/* Profil pour les mails : reste dans ce navigateur, n'est jamais envoyé à une IA */
+const PROFIL_DEF = {
+  nom:"", email:"", tel:"", exp:"",
+  whyVasc:"À l'hôpital, je vois chaque jour à quel point le bon usage des antithrombotiques reste un équilibre délicat entre risque hémorragique et risque thrombotique. C'est ce qui me donne envie de mieux comprendre les mécanismes qui se cachent derrière.",
+  whyOnco:"À l'hôpital, je côtoie au quotidien les chimiothérapies, les anticorps et les immunothérapies, et j'ai envie de comprendre ce qui se joue en amont, au laboratoire : pourquoi une molécule marche, et pourquoi une tumeur lui résiste.",
+  objVasc:"la pharmacologie de l'hémostase et des antithrombotiques",
+  objOnco:"la pharmacologie des anticancéreux et des immunothérapies"
+};
+const prof = () => ({ ...PROFIL_DEF, ...(S.profil || {}) });
+function fillProfile(s, group) {
+  const p = prof(), g = group === "onco" ? "Onco" : "Vasc";
+  return s.replaceAll("[PRÉNOM NOM]", p.nom || "[PRÉNOM NOM]").replaceAll("[EMAIL]", p.email || "[EMAIL]").replaceAll("[TÉLÉPHONE]", p.tel || "[TÉLÉPHONE]")
+    .replace("[EXPÉRIENCE]", p.exp || "[EXPÉRIENCE : ton stage de M1 en une phrase, sujet + 2-3 techniques]")
+    .replace("[POURQUOI]", group ? p["why" + g] : "[POURQUOI : le lien entre ce que tu vis à l'hôpital et ce thème, en 1-2 phrases]")
+    .replace("[OBJECTIF]", group ? p["obj" + g] : "[OBJECTIF : ce que tu veux apprendre]");
+}
+
+/* ===================== STOCKAGE ===================== */
+const KEY = "suiviM2_v1";
+const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
+let S = load(); S.m2 = S.m2 || {}; S.labs = S.labs || [];
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
+const st = id => (S.m2[id] = S.m2[id] || {});
+/* Ancienne version (9 statuts) → version simple */
+function migrate() {
+  S.m2 = S.m2 || {}; S.labs = S.labs || []; S.steps = S.steps || {};
+  const LAB = { "Mail envoyé":"Contacté", "Relancé":"Contacté", "Rendez-vous":"Contacté", "Pas de réponse":"Contacté", "Accord":"Oui", "Refus":"Non" };
+  S.labs.forEach(l => { if (LAB[l.statut]) l.statut = LAB[l.statut]; if (!LAB_STATUTS.includes(l.statut)) l.statut = "À contacter"; });
+  Object.values(S.m2).forEach(s => {
+    if (!s.statut) return;
+    if (["Candidaté","Entretien","Liste d'attente","Accepté","Refusé"].includes(s.statut)) s.candidate = true;
+    if (RESULTATS.includes(s.statut)) s.result = s.result || s.statut;
+    if (["Intéressé","Dossier en cours"].includes(s.statut)) s.fav = true;
+    delete s.statut;
+  });
+  if (S.arDone) { S.steps.dossierAR = true; delete S.arDone; }
+  Object.values(S.m2).forEach(s => { if (!s.ecConfirmed) { delete s.ecOpen; delete s.ecClose; } });
+}
+migrate();
+
+/* ===================== OUTILS ===================== */
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const TODAY = new Date(); TODAY.setHours(0,0,0,0);
+const d = s => { if (!s) return null; const x = new Date(s + "T00:00:00"); return isNaN(x) ? null : x; };
+const days = s => Math.round((d(s) - TODAY) / 86400000);
+const fr = s => s ? d(s).toLocaleDateString("fr-FR", { day:"numeric", month:"short", year:"numeric" }) : "—";
+const addDays = (s, n) => { const x = d(s); x.setDate(x.getDate() + n); return x.toISOString().slice(0,10); };
+/* Petit cui-cui (son généré, pas de fichier) */
+let AC = null;
+function chirp() {
+  if (S.mute) return;
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    const t0 = AC.currentTime;
+    [0, 0.13].forEach((d, k) => {
+      const o = AC.createOscillator(), g = AC.createGain();
+      o.type = "sine";
+      o.frequency.setValueAtTime(2300 + k * 300, t0 + d);
+      o.frequency.exponentialRampToValueAtTime(3600 + k * 400, t0 + d + 0.06);
+      o.frequency.exponentialRampToValueAtTime(2800, t0 + d + 0.1);
+      g.gain.setValueAtTime(0.0001, t0 + d);
+      g.gain.exponentialRampToValueAtTime(0.12, t0 + d + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + d + 0.11);
+      o.connect(g).connect(AC.destination); o.start(t0 + d); o.stop(t0 + d + 0.12);
+    });
+  } catch (e) {}
+  if (window.birdHop) window.birdHop();
+}
+document.addEventListener("change", e => { if (e.target.matches && e.target.matches('input[type="checkbox"]') && e.target.checked) chirp(); });
+
+function ecDates(m) {
+  const s = st(m.id), P = PLATEFORMES[m.ville] || {}, D = DATES[m.id] || {};
+  if (s.ecConfirmed && s.ecOpen) return { open: s.ecOpen, close: s.ecClose, confirmed: true, src: "confirmées par toi" };
+  if (D.open) return { open: D.open, close: D.close, confirmed: !!D.conf, src: D.src };
+  if (P.open) return { open: P.open, close: P.close, confirmed: false, src: P.note || "calendrier de la fac les années précédentes" };
+  return { open: EST_OPEN, close: EST_CLOSE, confirmed: false, src: "" };
+}
+function ecLink(m) { const P = PLATEFORMES[m.ville]; return P ? { url:P.url, nom:P.nom, note:P.note } : (m.ec ? { url:m.ec, nom:"Plateforme de candidature" } : null); }
+function ecState(m) {
+  const { open, close } = ecDates(m);
+  const o = days(open), c = days(close);
+  if (o > 0) return { k:"soon", label: o <= 30 ? `ouvre dans ${o} j` : `ouvre le ${fr(open)}`, o, c };
+  if (c >= 0) return { k:"open", label: `ouvert · ferme dans ${c} j`, o, c };
+  return { k:"closed", label:"fermé", o, c };
+}
+
+/* ===================== LE CHAT QUI ENCOURAGE ===================== */
+const MOTIV = [
+  "Miaou. Un seul mail à un labo aujourd'hui, et c'est déjà une vraie avancée 🐾",
+  "Tu t'y prends tôt : c'est exactement ça qui fait la différence 😼",
+  "Pas de réponse ? On relance, sans stress. Moi aussi j'insiste pour mes croquettes 🐟",
+  "Interne + année recherche financée : ton profil va plaire aux labos 💪",
+  "Étape par étape. Même moi, je ne saute pas sur le frigo du premier coup 🐈‍⬛",
+  "Une seule tâche de la liste aujourd'hui. Le reste attendra demain ✅",
+  "Chaque mail envoyé te rapproche de janvier 2028 🚀",
+  "Tu es plus prêt que tu ne le crois. Ronron d'encouragement 😸",
+  "Le labo d'abord, le M2 ensuite. On garde le cap 🧭",
+  "Pense à dormir. Moi je dors 16 h par jour et je vais très bien 😴"
+];
+const CELEB = ["Candidature envoyée, bien joué 🎉","Et une de plus 🐾","Ça avance, respect 💪","Envoyée ! Le chat approuve 🐈‍⬛"];
+/* petit message passager (en bas de l'écran) */
+function bubble(msg) {
+  if (!msg) return;
+  document.querySelectorAll(".toast.soft").forEach(t => t.remove());
+  const t = document.createElement("div"); t.className = "toast soft"; t.textContent = msg;
+  document.body.appendChild(t); setTimeout(() => t.remove(), 2600);
+}
+const CAT_MSG = [
+  "Ronron… Je suis tellement fier de toi 🐈‍⬛💛",
+  "Viens, je te garde une place au chaud sur le canapé 🛋️",
+  "Tu travailles dur. Moi je trouve que tu mérites un câlin 🐾",
+  "Prrr… Je crois en toi, même quand tu doutes 💛",
+  "N'oublie pas de manger quelque chose. Moi, j'ai déjà goûté ta part 😼",
+  "Un petit coup de tête affectueux, pour te donner du courage 🐈‍⬛",
+  "Je veille sur toi pendant que tu bosses 👀💛",
+  "Respire un coup. Tout va bien se passer, promis 🐾",
+  "Tu es mon humain préféré, tu le sais ça ? 💛",
+  "Ronronnement d'encouragement en cours… 🔊🐈‍⬛"
+];
+const BIRD_MSG = [
+  "Cui ! Je chante rien que pour toi 🐦💛",
+  "Je me pose sur ton épaule pour te tenir compagnie 🐦",
+  "Cui cui ! Tu es génial, ne l'oublie pas 💛",
+  "Petit bisou de bec 🐦😚",
+  "Je fais ma plus belle huppe pour te féliciter 🐦✨",
+  "Cui ! Chaque petit pas compte, et tu en fais plein 💛",
+  "Je siffle ta chanson préférée pour te motiver 🎶🐦",
+  "Pause câlin plumes ? 🐦🪶"
+];
+let lastCat = -1, lastBird = -1;
+function say(msg, ax) {
+  let s = $("say"); if (!s) { s = document.createElement("div"); s.id = "say"; document.querySelector(".brand").appendChild(s); }
+  s.textContent = msg; s.style.setProperty("--ax", ax || "30px"); s.classList.remove("on"); void s.offsetWidth; s.classList.add("on");
+  clearTimeout(say.t); say.t = setTimeout(() => s.classList.remove("on"), 4000);
+}
+const pickMsg = (arr, last) => { let i; do { i = Math.floor(Math.random() * arr.length); } while (arr.length > 1 && i === last); return i; };
+$("catTile").addEventListener("click", () => { lastCat = pickMsg(CAT_MSG, lastCat); say(CAT_MSG[lastCat]); const c = $("catTile"); c.classList.remove("hop"); void c.offsetWidth; c.classList.add("hop"); });
+function celebrate(msg) {
+  const em = ["🐾","🐦","🎉","✨","🐈‍⬛","💛"];
+  for (let i = 0; i < 18; i++) {
+    const f = document.createElement("div"); f.className = "float";
+    f.textContent = em[i % em.length];
+    f.style.left = (10 + Math.random() * 80) + "vw"; f.style.top = (55 + Math.random() * 35) + "vh";
+    f.style.animationDelay = (Math.random() * .5) + "s";
+    document.body.appendChild(f); setTimeout(() => f.remove(), 2600);
+  }
+  const t = document.createElement("div"); t.className = "toast"; t.textContent = msg || CELEB[Math.floor(Math.random() * CELEB.length)];
+  document.body.appendChild(t); setTimeout(() => t.remove(), 2800);
+}
+
+/* ===================== PARCOURS ===================== */
+const BIRD_SVG = `<svg class="bird" viewBox="0 -5 48 63" aria-hidden="true"><defs><radialGradient id="bgBody" cx=".55" cy=".35" r=".8"><stop offset="0" stop-color="#fffbd2"/><stop offset=".55" stop-color="#ffec6e"/><stop offset="1" stop-color="#f5c928"/></radialGradient><radialGradient id="bgHead" cx=".6" cy=".35" r=".75"><stop offset="0" stop-color="#fff6b0"/><stop offset="1" stop-color="#ffd83a"/></radialGradient><radialGradient id="bgCheek" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#ff8a3d"/><stop offset="1" stop-color="#f2541b"/></radialGradient><linearGradient id="bgWing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7c4"/><stop offset="1" stop-color="#f6dd70"/></linearGradient><linearGradient id="bgTail" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7dc5a"/><stop offset="1" stop-color="#fff2a6"/></linearGradient></defs><path d="M17 42 L3 57 Q6 58.5 9 57.5 L21 46 Z" fill="url(#bgTail)" stroke="#e6c64a" stroke-width=".6"/><ellipse cx="24" cy="34" rx="12.5" ry="15.5" fill="url(#bgBody)"/><path class="wing" d="M14.5 25 C9 33 10.5 44 18.5 51 C23.5 44.5 25 35.5 22.5 27 Z" fill="url(#bgWing)" stroke="#e3c757" stroke-width=".7"/><path d="M15 33 q3 4 5 1 M15 38 q3 4 5.5 1 M16 43 q2.5 3.5 4.5 .8" stroke="#e8cf6a" stroke-width=".7" fill="none" stroke-linecap="round"/><path d="M27 9.5 C22 3 24 -2 30 -3.5 M28.5 9 C27 2 30.5 -2.5 35.5 -2 M30.5 9.5 C31 3.5 35 0.5 39 2" stroke="#ffcf1f" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="29.5" cy="17" r="9.8" fill="url(#bgHead)"/><ellipse cx="27.6" cy="21" rx="3.8" ry="3.4" fill="url(#bgCheek)"/><circle cx="31.8" cy="15" r="2" fill="#1b1b1b"/><circle cx="32.5" cy="14.3" r=".7" fill="#fff"/><path d="M38 14.5 q5.5 1.2 2.2 6.6 q-3.2 -1 -3.4 -4.4 z" fill="#d8b6aa"/><path d="M38.4 18.6 q1.6 1.7 1.8 2.5 q-2 -.6 -2.3 -1.8 z" fill="#b8948a"/><path d="M21 49 q-1 3 -3 3.5 M21 49 q0 3 1 4 M27 49 q-1 3 -3 3.5 M27 49 q0 3 1 4" stroke="#f0a1a6" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>`;
+function renderProgress() {
+  const n = ALLSTEPS.filter(stepDone).length, next = ALLSTEPS.find(x => !stepDone(x));
+  window.BIRD_STATE = { landed: stepDone(ALLSTEPS.find(x => x.id === "accord")), done: n === ALLSTEPS.length };
+  const cell = x => { const ok = stepDone(x);
+    return `<button class="rstep ${ok ? "ok" : ""} ${x === next ? "next" : ""}" data-step="${x.id}" title="${ok ? "Clique pour décocher" : "Clique quand c'est fait"}">
+      <span class="rdot">${ok ? "✓" : x === next ? `<svg viewBox="-9 -10 18 18" width="18" height="18"><g fill="#fff"><ellipse cx="0" cy="3" rx="5" ry="4.2"/><ellipse cx="-5.6" cy="-3.2" rx="1.9" ry="2.5"/><ellipse cx="-2" cy="-6.4" rx="1.9" ry="2.5"/><ellipse cx="2" cy="-6.4" rx="1.9" ry="2.5"/><ellipse cx="5.6" cy="-3.2" rx="1.9" ry="2.5"/></g></svg>` : ""}</span><span class="rt">${esc(x.t)}</span><span class="rd">${esc(x.quand)}</span></button>`; };
+  const lane = (key, label) => `<div class="lane-l ${key}">${label}</div>` + COLS.map((c, i) => { const x = ALLSTEPS.find(s => s.lane === key && s.col === i);
+    return `<div class="lane-c ${key} ${x ? "" : "empty"}">${x ? cell(x) : ""}</div>`; }).join("");
+  $("progress").innerHTML = `<div class="row" style="justify-content:space-between;margin-bottom:6px"><b>Avancement : ${n} / ${ALLSTEPS.length} ${n === ALLSTEPS.length ? "🏆" : "🐾"}</b>
+      <span class="small muted">Les deux voies avancent en même temps et se rejoignent au printemps</span></div>
+    <div class="bar" style="margin-bottom:10px"><div style="width:${Math.max(Math.round(n / ALLSTEPS.length * 100), 3)}%"></div></div>
+    <div class="lanes-wrap"><div class="lanes"><div></div>${COLS.map(c => `<div class="lane-h">${c}</div>`).join("")}
+      ${lane("m2", "🎓 Masters")}${lane("labo", "🔬 Labos")}</div></div>`;
+}
+function renderSteps() {
+  /* Toujours afficher les étapes de la période en cours, même cochées, + la suite si tout est fait */
+  const cur = ALLSTEPS.filter(x => days(x.from) <= 15 && days(x.due) >= 0);
+  const next = ALLSTEPS.find(x => !stepDone(x));
+  const list = cur.length ? [...cur] : [];
+  if (next && !list.includes(next) && list.every(stepDone)) list.push(next);
+  if (!list.length && !next) { $("steps").innerHTML = `<div class="card now">🏆 <b>Mission accomplie.</b> Le chat et l'oiseau sont très fiers.</div>`; renderPoles(); return; }
+  $("steps").innerHTML = `<div class="card now">👉 <b>En ce moment :</b>${list.map(x => { const ok = stepDone(x), later = !cur.includes(x);
+    return `<div class="nowi ${ok ? "done" : ""}"><b>${ok ? "✅" : x.lane === "m2" ? "🎓" : "🔬"} ${later ? "Ensuite : " : ""}${esc(x.t)}</b>${ok ? ` <span class="pill p-open">fait 👍</span>` : ""}<br><span class="muted">${esc(x.h)}</span>${x.go ? ` <a href="#" data-goto="${x.go}">y aller →</a>` : ""}</div>`; }).join("")}</div>`;
+  renderPoles();
+}
+/* ===================== PÔLES (master + labos d'une même ville) ===================== */
+const POLE_NAME = { paris:"Paris / Île-de-France" };
+function renderPoles() {
+  const favs = M2.filter(m => st(m.id).fav);
+  if (!favs.length) { $("poles").innerHTML = `<div class="card muted">🏛️ <b>Tes pôles</b> apparaîtront ici quand tu auras mis une ⭐ à des masters. <a href="#" data-goto="formations">Choisir mes M2 →</a></div>`; return; }
+  const poles = {};
+  for (const m of favs) (poles[normCity(m.ville)] = poles[normCity(m.ville)] || { m2:[], ville:m.ville }).m2.push(m);
+  const arts = (typeof V !== "undefined") ? Object.values(V.arts) : [];
+  $("poles").innerHTML = `<h3 style="margin:4px 0 8px">🏛️ Tes pôles <span class="small muted" style="font-weight:400">— masters et labos d'une même ville vont ensemble</span></h3><div class="poles">` +
+    Object.entries(poles).map(([k, p]) => {
+      const resp = [...new Set(p.m2.flatMap(m => (CONTACTS[m.id] || []).filter(c => c.e && !/scolarit|secr[ée]tariat|gestion/i.test(c.n + c.r)).map(c => c.n)))].slice(0, 6);
+      const labs = S.labs.filter(l => normCity(l.ville) === k);
+      const nArts = arts.filter(a => normCity(a.city) === k).length;
+      return `<div class="card pole"><div class="pole-h">📍 ${esc(POLE_NAME[k] || p.ville)}</div>
+        <div class="small"><b>🎓 Masters ⭐</b><br>${p.m2.map(m => `<span class="name" data-open="${m.id}">${esc(m.nom)}</span>`).join("<br>")}</div>
+        ${resp.length ? `<div class="small" style="margin-top:6px"><b>👩‍🔬 Responsables (souvent chefs d'équipe)</b><br>${resp.map(esc).join(" · ")}</div>` : ""}
+        <div class="small" style="margin-top:6px"><b>🔬 Dans « Mes labos » :</b> ${labs.length ? labs.map(l => esc(l.labo || l.pi || "?")).join(" · ") : "aucun pour l'instant"}</div>
+        <div class="row" style="margin-top:8px"><a href="#" class="btn sm" data-vcity="${esc(p.ville)}">📰 ${nArts ? nArts + " publication(s) récente(s)" : "Chercher les labos"} →</a></div></div>`;
+    }).join("") + `</div>`;
+}
+$("progress").addEventListener("click", e => {
+  const b = e.target.closest("[data-step]"); if (!b) return;
+  const x = ALLSTEPS.find(s => s.id === b.dataset.step), was = stepDone(x);
+  S.steps[x.id] = !was; save(); refresh(); if (!was) chirp();
+  if (!was) celebrate(x.id === "accord" ? "Un labo a dit oui !!! 🎉🐈‍⬛" : x.id === "accepte" ? "Mission accomplie 🏆" : "Étape validée ✅");
+});
+
+/* ===================== ALERTES ===================== */
+function renderAlerts() {
+  const items = [];
+  const anyFav = M2.some(m => st(m.id).fav);
+  for (const m of M2) {
+    const s = st(m.id), e = ecState(m), dt = ecDates(m);
+    const watched = anyFav ? s.fav : m.pharma === "oui";
+    const est = dt.confirmed ? "" : " (dates estimées)";
+    const link = `<a href="#" data-open="${m.id}">${esc(m.ville)} — ${esc(m.nom)}</a>`;
+    const L2 = ecLink(m); const go = L2 ? ` · <a href="${L2.url}" target="_blank" rel="noopener"><b>candidater →</b></a>` : "";
+    if (watched && !s.candidate && e.k === "open" && e.c <= 10) items.push({ p:0, cls:"late", html:`<b>Ferme dans ${e.c} j</b> ${link}${est}${go}` });
+    else if (watched && !s.candidate && e.k === "open") items.push({ p:1, cls:"open", html:`<b>Candidatures ouvertes</b> ${link} — jusqu'au ${fr(dt.close)}${est}${go}` });
+    else if (watched && !s.candidate && e.k === "soon" && e.o <= 21) items.push({ p:2, cls:"soon", html:`<b>Ouvre dans ${e.o} j</b> ${link}${est}${go}` });
+    if (s.relance && days(s.relance) <= 0 && !s.result)
+      items.push({ p:0, cls:"late", html:`<b>Relance due</b> ${link} (prévue le ${fr(s.relance)})` });
+  }
+  for (const l of S.labs) {
+    if (l.relance && days(l.relance) <= 0 && l.statut === "Contacté")
+      items.push({ p:0, cls:"late", html:`<b>Relancer le labo</b> ${esc(l.labo || "?")} ${l.pi ? "(" + esc(l.pi) + ")" : ""} — prévu le ${fr(l.relance)} · <a href="#" data-goto="recherche">voir</a>` });
+  }
+  for (const x of ALLSTEPS.filter(s => days(s.from) <= 0 && days(s.due) >= 0))
+    items.push({ p:3, cls: stepDone(x) ? "open" : "info", html:`<b>${stepDone(x) ? "✅ Fait" : "👉 En ce moment"}</b> ${esc(x.t)} (${esc(x.quand)}) · <a href="#" data-goto="parcours">voir</a>` });
+  const nv = typeof vNewCount === "function" ? vNewCount() : 0;
+  if (nv) items.push({ p:1, cls:"info", html:`<b>📰 ${nv} nouvelle(s) publication(s)</b> d'équipes françaises sur ses thèmes · <a href="#" data-goto="veille">voir</a>` });
+  items.sort((a, b) => a.p - b.p);
+  const head = items.slice(0, 4), rest = items.slice(4);
+  $("alerts").innerHTML = (items.length ? "" : `<div class="alert info"><b>Rien d'urgent 😴</b> Pas de candidature ouverte ni de relance due : le chat fait la sieste.</div>`)
+    + head.map(i => `<div class="alert ${i.cls}">${i.html}</div>`).join("")
+    + (rest.length ? `<details><summary>${rest.length} autre(s) notification(s)</summary>${rest.map(i => `<div class="alert ${i.cls}">${i.html}</div>`).join("")}</details>` : "");
+}
+$("alerts").addEventListener("click", e => { const id = e.target.dataset?.open; if (id) { e.preventDefault(); openFiche(id); } });
+
+/* ===================== TABLEAU DES M2 ===================== */
+let FILTER = "";
+function filtered() {
+  const q = $("q").value.toLowerCase();
+  return M2.filter(m => { const s = st(m.id);
+    return (!q || (m.ville + " " + m.nom + " " + m.univ + " " + m.themes.join(" ")).toLowerCase().includes(q))
+      && (FILTER !== "fav" || s.fav) && (FILTER !== "pharma" || m.pharma === "oui") && (FILTER !== "cand" || s.candidate); });
+}
+function renderTable() {
+  const rows = filtered().sort((a, b) => (st(b.id).fav ? 1 : 0) - (st(a.id).fav ? 1 : 0) || (a.pharma === "oui" ? 0 : 1) - (b.pharma === "oui" ? 0 : 1) || a.ville.localeCompare(b.ville));
+  $("tbody").innerHTML = rows.map(m => {
+    const s = st(m.id), e = ecState(m), dt = ecDates(m);
+    const pill = e.k === "open" ? "p-open" : e.k === "soon" && e.o <= 30 ? "p-soon" : "p-closed";
+    return `<tr data-row="${m.id}" class="${s.candidate ? "done" : s.fav ? "fav" : ""}">
+      <td><button class="star ${s.fav ? "on" : ""}" data-fav="${m.id}" title="${s.fav ? "Retirer des favoris" : "Ajouter aux favoris"}">${s.fav ? "★" : "☆"}</button></td>
+      <td><span class="name" data-open="${m.id}">${esc(m.nom)}</span><br>
+        <span class="small muted">${esc(m.ville)}</span>${(() => { const k = normCity(m.ville), nl = S.labs.filter(l => normCity(l.ville) === k).length, na = typeof V !== "undefined" ? Object.values(V.arts).filter(a => normCity(a.city) === k).length : 0;
+          return (nl || na) ? ` <a href="#" class="small" data-vcity="${esc(m.ville)}" style="white-space:nowrap">📰 ${na} publi · 🔬 ${nl} labo${nl > 1 ? "s" : ""}</a>` : ""; })()}
+        ${m.pharma === "oui" ? `<span class="pill p-yes">Pharmacologie</span>` : m.pharma === "partie" ? `<span class="pill p-part">En partie pharmaco</span>` : ""}</td>
+      <td><span class="pill ${pill}">${e.label}</span>${dt.confirmed ? "" : ` <span class="pill p-est">estimé</span>`}
+        ${ecLink(m) ? `<br><a class="small" href="${ecLink(m).url}" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">→ candidater</a>` : `<br><span class="small muted">plateforme à trouver</span>`}</td>
+      <td style="text-align:center"><input type="checkbox" data-cand="${m.id}" ${s.candidate ? "checked" : ""} title="J'ai envoyé ma candidature" style="width:18px;height:18px;accent-color:var(--green)"></td>
+      <td>${s.candidate ? `<select data-res="${m.id}"><option value="">En attente</option>${RESULTATS.map(x => `<option ${x === s.result ? "selected" : ""}>${x}</option>`).join("")}</select>` : `<span class="small muted">—</span>`}</td>
+    </tr>`;
+  }).join("") || `<tr><td colspan="5" class="muted">${FILTER === "fav" ? "Pas encore de favori : clique sur ☆ à côté d'un M2." : "Aucun M2 pour ces filtres."}</td></tr>`;
+}
+$("q").addEventListener("input", () => { renderTable(); renderMap(); });
+$("chips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
+  FILTER = b.dataset.f; document.querySelectorAll("#chips button").forEach(x => x.classList.toggle("on", x === b)); renderTable(); renderMap(); });
+function toggleFav(id) { const s = st(id); s.fav = !s.fav; save(); refresh(); bubble(s.fav ? "Ajouté aux favoris ⭐ Bon choix." : "Retiré des favoris."); }
+$("tbody").addEventListener("mouseover", e => { const tr = e.target.closest("tr[data-row]"); if (!tr) return; document.querySelectorAll(".pin.sel").forEach(p => p.classList.remove("sel")); document.querySelectorAll(`.pin[data-open="${tr.dataset.row}"]`).forEach(p => p.classList.add("sel")); });
+$("tbody").addEventListener("click", e => { const id = e.target.dataset?.open; if (id) openFiche(id); const f = e.target.dataset?.fav; if (f) toggleFav(f); });
+$("tbody").addEventListener("change", e => {
+  const t = e.target;
+  if (t.dataset.cand) { const s = st(t.dataset.cand); s.candidate = t.checked;
+    if (t.checked) { setTimeout(() => celebrate(), 50); s.dateCand = s.dateCand || TODAY.toISOString().slice(0,10); }
+    else { s.result = ""; } }
+  if (t.dataset.res) { st(t.dataset.res).result = t.value; if (t.value === "Accepté") setTimeout(() => celebrate("Accepté en M2 !!! 🎉🏆"), 50); }
+  save(); refresh();
+});
+
+/* ===================== CHIFFRES ===================== */
+function renderKpis() {
+  const fav = M2.filter(m => st(m.id).fav).length;
+  const cand = M2.filter(m => st(m.id).candidate).length;
+  const labsOk = S.labs.filter(l => l.statut === "Oui").length;
+  const k = [[M2.length,"M2 repérés"],[fav,"⭐ favoris"],[cand,"candidatures envoyées"],[labsOk,"labos qui ont dit oui"]];
+  $("kpis").innerHTML = k.map(([n,t]) => `<div class="kpi"><div class="n">${n}</div><div class="t">${t}</div></div>`).join("");
+}
+
+/* ===================== CARTE (dessinée, marche sans internet) ===================== */
+const FR_OUTLINE=[[2.55,51.09],[3.2,50.75],[4.15,50.3],[4.8,50.15],[5,49.8],[5.8,49.55],[6.4,49.47],[7,49.15],[8.2,48.97],[7.8,48.5],[7.55,47.6],[6.9,47.45],[6.95,47],[6.1,46.4],[6.8,46.4],[7,45.9],[6.8,45.4],[7.1,45],[6.6,44.5],[7,44.2],[7.7,43.8],[7.4,43.7],[6.6,43.15],[5.9,43.1],[5,43.4],[4.2,43.5],[3.2,43.1],[3.05,42.5],[2,42.4],[1.4,42.6],[0.6,42.7],[-0.3,42.85],[-1,43.05],[-1.75,43.35],[-1.45,44],[-1.25,44.7],[-1.15,45.5],[-1.25,46.2],[-2.1,46.8],[-2.5,47.3],[-3.1,47.55],[-4.3,47.8],[-4.75,48.1],[-4.6,48.6],[-3.6,48.8],[-2.7,48.55],[-1.9,48.7],[-1.45,48.65],[-1.6,49.2],[-1.9,49.7],[-1.25,49.7],[-1.1,49.35],[0.2,49.45],[0.1,49.7],[1.2,49.95],[1.6,50.4],[1.6,50.9],[2.37,51.05]];
+const CORSE=[[9.4,43.0],[9.55,42.6],[9.4,41.4],[8.9,41.6],[8.6,42.1],[8.6,42.6],[9.3,42.75]];
+const PX = ([lon,lat]) => [ (lon + 5.4) * 48.3 + 10, (51.4 - lat) * 70 + 10 ];
+const path = pts => "M" + pts.map(p => PX(p).map(v => v.toFixed(1)).join(",")).join("L") + "Z";
+function initMap() { renderMap(); }
+function renderMap() {
+  const list = filtered(), perCity = {};
+  for (const m of list) (perCity[m.ville] = perCity[m.ville] || []).push(m);
+  let pins = "", labels = "";
+  for (const [ville, arr] of Object.entries(perCity)) {
+    const c = CITY[ville]; if (!c) continue;
+    const [x, y] = PX([c[1], c[0]]);
+    labels += `<text class="clabel" x="${x + 16}" y="${y - 14}">${esc(ville)}</text>`;
+    arr.forEach((m, i) => {
+      const ang = i * 2.3, r = i ? 10 + 2.2 * i : 0;
+      const px = x + r * Math.cos(ang), py = y + r * Math.sin(ang);
+      const s = st(m.id), e = ecState(m);
+      const color = s.candidate ? "#16955a" : e.k === "open" ? "#d97706" : m.pharma === "oui" ? "#ff6b35" : "#b8bfcc";
+      const pr = s.fav ? 8.5 : m.pharma === "oui" ? 7 : 5.5;
+      pins += `<g class="pin" data-open="${m.id}"><title>${esc(ville)} — ${esc(m.nom)}${s.fav ? " ⭐" : ""}</title>
+        <circle cx="${px}" cy="${py}" r="${pr}" fill="${color}" stroke="${s.fav ? "#e9a800" : "#fff"}" stroke-width="${s.fav ? 2.5 : 1.8}" data-open="${m.id}"/>
+        <text x="${px}" y="${py + 4}" text-anchor="middle" font-size="${s.fav ? 9 : 7}" font-weight="700" fill="#fff" data-open="${m.id}">${s.candidate ? "✔" : s.fav ? "★" : ""}</text></g>`;
+    });
+  }
+  $("map").innerHTML = `<svg viewBox="0 0 760 720" role="img" aria-label="Carte des M2 en France">
+    <path d="${path(FR_OUTLINE)}" fill="#fffaf0" stroke="#f2c38f" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="${path(CORSE)}" fill="#fffaf0" stroke="#f2c38f" stroke-width="2.5" stroke-linejoin="round"/>
+    ${labels}${pins}</svg>`;
+}
+$("map").addEventListener("click", e => { const id = e.target.closest("[data-open]")?.dataset.open; if (id) showInList(id); });
+function showInList(id) {
+  let row = document.querySelector(`#tbody tr[data-row="${id}"]`);
+  if (!row) { FILTER = ""; $("q").value = ""; document.querySelectorAll("#chips button").forEach(x => x.classList.toggle("on", !x.dataset.f)); renderTable(); renderMap(); row = document.querySelector(`#tbody tr[data-row="${id}"]`); }
+  document.querySelectorAll(".pin.sel").forEach(p => p.classList.remove("sel"));
+  document.querySelectorAll(`.pin[data-open="${id}"]`).forEach(p => p.classList.add("sel"));
+  if (!row) return;
+  const wrap = row.closest(".tablewrap"); wrap.scrollTo({ top: row.offsetTop - wrap.clientHeight / 3, behavior: "smooth" });
+  if (innerWidth < 950) row.scrollIntoView({ behavior: "smooth", block: "center" });
+  row.classList.remove("hl"); void row.offsetWidth; row.classList.add("hl");
+}
+
+/* ===================== FICHE ===================== */
+function openFiche(id) {
+  const m = M2.find(x => x.id === id), s = st(id), dt = ecDates(m), e = ecState(m);
+  $("modalBox").innerHTML = `
+    <div class="row" style="justify-content:space-between;align-items:flex-start">
+      <div><h2>${esc(m.nom)}</h2><div class="muted">${esc(m.univ)} · ${esc(m.ville)}${m.mention ? " · mention " + esc(m.mention) : ""}</div></div>
+      <button class="btn sec sm" id="close">Fermer</button>
+    </div>
+    <div style="margin-top:6px"><button class="star ${s.fav ? "on" : ""}" id="fFavBtn" title="Favori">${s.fav ? "★" : "☆"}</button> ${m.pharma === "oui" ? `<span class="pill p-yes">Pharmacologie</span> ` : ""}${m.themes.map(t => `<span class="pill p-part">${esc(t)}</span>`).join(" ")}</div>
+    ${m.plus ? `<p><b>À noter :</b> ${esc(m.plus)}</p>` : ""}
+    <h3>Unités d'enseignement</h3><ul>${m.ues.map(u => `<li>${esc(u)}</li>`).join("")}</ul>
+    ${m.acces ? `<h3>Accès / prérequis</h3><p>${esc(m.acces)}</p>` : ""}
+    ${m.stage ? `<h3>Stage et labos</h3><p>${esc(m.stage)}</p>` : ""}
+    <h3>Liens</h3>
+    <div class="row"><a class="btn sm" href="${m.url}" target="_blank" rel="noopener">Fiche de la formation</a>
+    ${ecLink(m) ? `<a class="btn sm" style="background:#4f9a6b" href="${ecLink(m).url}" target="_blank" rel="noopener">🐾 Candidater : ${esc(ecLink(m).nom)}</a>` : `<span class="small muted">Plateforme pas encore trouvée : regarder la rubrique « Admission » de la fiche ou écrire au secrétariat.</span>`}</div>
+    ${ecLink(m) && ecLink(m).note ? `<p class="small muted">${esc(ecLink(m).note)}</p>` : ""}
+    ${(() => { const k = normCity(m.ville), arts = Object.values(V.arts).filter(a => normCity(a.city) === k).sort((p, q) => (q.date || "").localeCompare(p.date || "")).slice(0, 4), labs = S.labs.filter(l => normCity(l.ville) === k);
+      return `<h3>🔬 Les labos autour de ce M2</h3>
+      ${labs.length ? `<p class="small"><b>Dans « Mes labos » :</b> ${labs.map(l => esc((l.labo || "?") + (l.pi ? " (" + l.pi + ")" : ""))).join(" · ")}</p>` : ""}
+      ${arts.length ? `<ul class="small">${arts.map(a => `<li>${a.fr ? esc(a.fr) : esc(a.title)} <span class="muted">— ${esc(a.pi)}, ${esc(a.journal)}</span></li>`).join("")}</ul>` : `<p class="small muted">Pas encore de publication de ${esc(m.ville)} dans la veille.</p>`}
+      <p><a href="#" class="btn sec sm" data-vcity="${esc(m.ville)}">📰 Voir toutes les publications de ${esc(m.ville)}</a></p>`; })()}
+    <h3>Contacts</h3>
+    ${(CONTACTS[m.id] || []).length ? `<ul>${CONTACTS[m.id].map(c => `<li><b>${esc(c.n)}</b>${c.r ? " — " + esc(c.r) : ""}${c.e ? `<br><span class="small">${esc(c.e)}</span> ${mailBtns(c.e, m)}` : ""}${c.t ? " · 📞 " + esc(c.t) : ""}</li>`).join("")}</ul><p class="small muted">« Gmail » et « Outlook » ouvrent un nouveau mail déjà rempli (modèle « question au responsable ») dans ta messagerie en ligne. Sinon, copie l'adresse et colle-la dans ta messagerie. Coordonnées tirées des documents officiels, à vérifier sur le site. Bonne question à poser : « quelles équipes accueillent vos étudiants en stage ? »</p>` : `<p class="small muted">Aucun nom publié en ligne pour ce M2. Utilise le bouton « Fiche de la formation » (rubrique Contacts) ou écris à la scolarité de la faculté.</p>`}
+    <h3>Dates de candidature 2027 <span class="pill ${e.k === "open" ? "p-open" : e.k === "soon" ? "p-soon" : "p-closed"}">${e.label}</span></h3>
+    ${dt.confirmed ? `<p class="small">✅ Dates officielles 2027${dt.src ? " (" + esc(dt.src) + ")" : ""}.</p>` : `<p class="small warn">⏳ <b>Pas encore les dates 2027.</b> ${dt.src ? "On a reporté celles de l'an dernier : " + esc(dt.src) + "." : "Aucune date trouvée pour ce M2 : on a mis par défaut 1er avril → 31 mai."} Les facs publient leurs dates 2027 en général entre janvier et mars ; elles seront alors mises à jour ici.</p>`}
+    <div class="row">
+      <label class="small">Ouverture <input type="date" id="fOpen" value="${dt.open}"></label>
+      <label class="small">Fermeture <input type="date" id="fClose" value="${dt.close}"></label>
+      <label class="small"><input type="checkbox" id="fConf" ${dt.confirmed ? "checked" : ""}> Dates officielles confirmées</label>
+    </div>
+    <h3>Mon suivi</h3>
+    <div class="row">
+      <label class="small"><input type="checkbox" id="fCand" ${s.candidate ? "checked" : ""}> J'ai candidaté</label>
+      <label class="small">le <input type="date" id="fDateCand" value="${esc(s.dateCand || "")}"></label>
+      <label class="small">Réponse <select id="fRes"><option value="">En attente</option>${RESULTATS.map(x => `<option ${x === s.result ? "selected" : ""}>${x}</option>`).join("")}</select></label>
+      <label class="small">Relance <input type="date" id="fRel" value="${esc(s.relance || "")}"></label>
+    </div>
+    <label class="l">Contact (responsable, secrétariat)</label><input type="text" id="fContact" style="width:100%" value="${esc(s.contact || "")}">
+    <label class="l">Notes (pièces à fournir, retour d'entretien, labo visé…)</label><textarea id="fNotes">${esc(s.notes || "")}</textarea>
+    <div class="row" style="margin-top:10px"><button class="btn" id="fSave">Enregistrer</button><span class="small muted" id="fMsg"></span></div>`;
+  $("modal").style.display = "block";
+  $("close").onclick = closeFiche;
+  $("fFavBtn").onclick = () => { toggleFav(id); const on = st(id).fav; $("fFavBtn").textContent = on ? "★" : "☆"; $("fFavBtn").classList.toggle("on", on); };
+  $("fSave").onclick = () => {
+    const wasCand = !!s.candidate;
+    Object.assign(s, { ecOpen:$("fConf").checked ? $("fOpen").value : "", ecClose:$("fConf").checked ? $("fClose").value : "", ecConfirmed:$("fConf").checked, candidate:$("fCand").checked,
+      dateCand:$("fDateCand").value, result:$("fCand").checked ? $("fRes").value : "", relance:$("fRel").value, contact:$("fContact").value, notes:$("fNotes").value });
+    if (s.candidate && !s.dateCand) s.dateCand = TODAY.toISOString().slice(0,10);
+    save(); refresh(); $("fMsg").textContent = "Enregistré 🐾"; if (s.candidate && !wasCand) celebrate();
+  };
+}
+function closeFiche() { $("modal").style.display = "none"; }
+$("modal").addEventListener("click", e => { if (e.target.id === "modal") closeFiche(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeFiche(); });
+
+/* ===================== CALENDRIER ===================== */
+function renderTimeline() {
+  if (!$("timeline")) return;
+  const ev = [];
+  for (const m of M2) {
+    const dt = ecDates(m), tag = dt.confirmed ? "" : " (estimé)";
+    ev.push({ date:dt.open, txt:`Ouverture candidature — ${m.ville}, ${m.nom}${tag}`, id:m.id });
+    ev.push({ date:dt.close, txt:`Clôture candidature — ${m.ville}, ${m.nom}${tag}`, id:m.id });
+    const s = st(m.id); if (s.relance) ev.push({ date:s.relance, txt:`Relance — ${m.ville}, ${m.nom}`, id:m.id });
+  }
+  for (const l of S.labs) if (l.relance) ev.push({ date:l.relance, txt:`Relance labo — ${l.labo || "?"}` });
+  ev.sort((a, b) => a.date.localeCompare(b.date));
+  // regroupe les M2 qui ont les mêmes dates estimées
+  const grouped = []; let last = null;
+  for (const x of ev) {
+    const key = x.date + (x.txt.startsWith("Ouverture") ? "O" : x.txt.startsWith("Clôture") ? "C" : x.txt);
+    if (last && last.key === key && x.id) { last.n++; continue; }
+    last = { ...x, key, n:1 }; grouped.push(last);
+  }
+  $("timeline").innerHTML = grouped.map(x => `<li class="${days(x.date) < 0 ? "tag-past" : ""}"><b>${fr(x.date)}</b> — ${esc(x.n > 1 ? x.txt.split(" — ")[0] + ` : ${x.n} M2` + (x.txt.includes("estimé") ? " (estimé)" : "") : x.txt)}</li>`).join("");
+}
+
+/* ===================== LABOS ===================== */
+const CITIES = Object.keys(CITY);
+
+function renderLabs() {
+  const opts = `<option value=""></option>` + M2.map(m => `<option value="${m.id}">${esc(m.ville + " — " + m.nom.slice(0, 50))}</option>`).join("");
+  $("labBody").innerHTML = S.labs.map((l, i) => `<tr>
+    <td><input type="text" data-i="${i}" data-f="labo" value="${esc(l.labo)}" placeholder="ex. UMR-S 1140"></td>
+    <td><input type="text" data-i="${i}" data-f="ville" value="${esc(l.ville)}" style="width:100px"></td>
+    <td><input type="text" data-i="${i}" data-f="pi" value="${esc(l.pi)}" style="width:130px"></td>
+    <td><select data-i="${i}" data-f="m2" style="max-width:170px">${opts.replace(`value="${l.m2}"`, `value="${l.m2}" selected`)}</select></td>
+    <td><input type="date" data-i="${i}" data-f="mail" value="${esc(l.mail)}"></td>
+    <td style="white-space:nowrap"><input type="date" data-i="${i}" data-f="relance" value="${esc(l.relance)}"> <button class="btn sec sm" data-relanced="${i}" title="J'ai relancé : prochaine relance dans 10 jours">↻</button></td>
+    <td><select data-i="${i}" data-f="statut">${LAB_STATUTS.map(x => `<option ${x === l.statut ? "selected" : ""}>${x}</option>`).join("")}</select></td>
+    <td><input type="text" data-i="${i}" data-f="notes" value="${esc(l.notes)}"></td>
+    <td><button class="btn sec sm" data-del="${i}">✕</button></td></tr>`).join("")
+    || `<tr><td colspan="9" class="muted">Aucun labo pour l'instant. Utilise la veille publications pour en repérer, puis ajoute-les ici.</td></tr>`;
+}
+$("addLab").onclick = () => { S.labs.push({ labo:"", ville:"", pi:"", m2:"", mail:"", relance:"", statut:"À contacter", notes:"" }); save(); refresh(); };
+$("labBody").addEventListener("change", e => {
+  const i = e.target.dataset.i, f = e.target.dataset.f; if (i === undefined) return;
+  const l = S.labs[i]; l[f] = e.target.value;
+  if (f === "mail" && l.mail && !l.relance) l.relance = addDays(l.mail, 10);
+  if (f === "mail" && l.mail && l.statut === "À contacter") l.statut = "Contacté";
+  if (f === "statut" && l.statut === "Oui") setTimeout(() => celebrate("Un labo a dit oui !!! 🎉🐈‍⬛"), 50);
+  save(); refresh();
+});
+$("labBody").addEventListener("click", e => {
+  const r = e.target.dataset?.relanced;
+  if (r !== undefined) { const l = S.labs[r]; l.relance = addDays(TODAY.toISOString().slice(0,10), 10); if (l.statut === "À contacter") l.statut = "Contacté"; l.notes = ((l.notes || "") + " · relancé le " + fr(TODAY.toISOString().slice(0,10))).replace(/^ · /, ""); save(); refresh(); bubble("Relance notée. Prochaine dans 10 jours 🐾"); return; }
+  const i = e.target.dataset?.del; if (i === undefined) return;
+  if (e.target.dataset.sure) { S.labs.splice(+i, 1); save(); refresh(); } else { e.target.dataset.sure = "1"; e.target.textContent = "Sûr ?"; setTimeout(() => { delete e.target.dataset.sure; e.target.textContent = "✕"; }, 3000); } });
+
+/* ===================== SAUVEGARDE ===================== */
+function download(name, text, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); }
+$("exportJson").onclick = () => download(`suivi-m2-${TODAY.toISOString().slice(0,10)}.json`, JSON.stringify(S, null, 2), "application/json");
+$("importJson").onchange = e => {
+  const f = e.target.files[0]; if (!f) return;
+  f.text().then(t => { try { const x = JSON.parse(t); if (!x.m2) throw 0; S = x; migrate(); save(); refresh(); celebrate("Suivi importé 🐾"); } catch { bubble("Oups, ce fichier n'est pas une sauvegarde du suivi 🙀"); } });
+};
+$("exportCsv").onclick = () => {
+  const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const lines = [["Ville","M2","Université","Pharmaco","Ouverture","Clôture","Dates confirmées","Favori","Candidaté","Date candidature","Réponse","Relance","Contact","Notes","Lien"].join(";")];
+  for (const m of M2) { const s = st(m.id), dt = ecDates(m);
+    lines.push([m.ville, m.nom, m.univ, m.pharma, dt.open, dt.close, dt.confirmed ? "oui" : "estimé", s.fav ? "oui" : "", s.candidate ? "oui" : "non", s.dateCand, s.result || (s.candidate ? "En attente" : ""), s.relance, s.contact, s.notes, m.url].map(q).join(";")); }
+  download("suivi-m2.csv", "﻿" + lines.join("\n"), "text/csv;charset=utf-8");
+};
+$("resetAll").onclick = e => { const b = e.target;
+  if (b.dataset.sure) { S = { m2:{}, labs:[], steps:{} }; save(); refresh(); b.textContent = "Tout réinitialiser"; delete b.dataset.sure; }
+  else { b.dataset.sure = "1"; b.textContent = "Clique encore pour tout effacer"; setTimeout(() => { delete b.dataset.sure; b.textContent = "Tout réinitialiser"; }, 4000); } };
+
+/* ===================== CONTACTS & MAILS ===================== */
+function mailBtns(email, m, short) {
+  const t = TEMPLATES.find(x => x.id === "m2").fr, name = m ? m.nom : "";
+  const su = t.o.replace("[NOM DU M2]", name), bo = fillProfile(t.b.replace("[NOM DU M2]", name)), E = encodeURIComponent;
+  const g = `https://mail.google.com/mail/?view=cm&fs=1&to=${E(email)}&su=${E(su)}&body=${E(bo)}`;
+  const o = `https://outlook.office.com/mail/deeplink/compose?to=${E(email)}&subject=${E(su)}&body=${E(bo)}`;
+  return `<span class="ebtns"><button class="btn sec sm" data-copy="${esc(email)}">📋 copier l'adresse</button><a class="btn sec sm" href="${g}" target="_blank" rel="noopener">Gmail</a>${short ? "" : `<a class="btn sec sm" href="${o}" target="_blank" rel="noopener">Outlook</a>`}</span>`;
+}
+function mailtoFor(email, tplId, m) {
+  const t = TEMPLATES.find(x => x.id === tplId).fr;
+  const name = m ? m.nom : "";
+  return `mailto:${email}?subject=${encodeURIComponent(t.o.replace("[NOM DU M2]", name))}&body=${encodeURIComponent(t.b.replace("[NOM DU M2]", name))}`;
+}
+function renderContacts() {
+  $("contactsUtiles").innerHTML = `<ul>${CONTACTS_UTILES.map(c => `<li><b>${esc(c.n)}</b> — ${esc(c.r)}${c.e ? ` · ${esc(c.e)} ${mailBtns(c.e, null, true)}` : ""}${c.t ? " · " + esc(c.t) : ""}</li>`).join("")}</ul>`;
+  const rows = [];
+  for (const m of M2) for (const c of (CONTACTS[m.id] || [])) rows.push(`<tr><td><span class="name" data-open="${m.id}">${esc(m.ville)} — ${esc(m.nom)}</span></td><td>${esc(c.n)}</td><td class="small">${esc(c.r)}</td><td>${c.e ? `<span class="small">${esc(c.e)}</span><br>${mailBtns(c.e, m, true)}` : ""}${c.t ? `<span class="small"> 📞 ${esc(c.t)}</span>` : ""}${!c.e && !c.t ? `<span class="muted small">via la fiche</span>` : ""}</td></tr>`);
+  $("allContacts").innerHTML = rows.join("");
+  const lang = $("tplLang").value;
+  $("templates").innerHTML = TEMPLATES.map(t => { const x = t[lang]; return `<div class="card" style="background:#fffaf6">
+    <div class="row" style="justify-content:space-between"><b>${esc(t.titre)}</b>
+      <span><button class="btn sm" data-tplcopy="${t.id}">Copier le mail</button></span></div>
+    <p class="small" style="margin:6px 0"><b>${lang === "fr" ? "Objet" : "Subject"} :</b> ${esc(x.o)}</p>
+    <pre style="white-space:pre-wrap;font-family:inherit;font-size:.88rem;margin:0">${esc(x.b)}</pre></div>`; }).join("");
+}
+document.addEventListener("click", async e => {
+  const c = e.target.dataset?.copy, tid = e.target.dataset?.tplcopy;
+  if (!c && !tid) return;
+  e.preventDefault();
+  let text = c;
+  if (tid) { const x = TEMPLATES.find(t => t.id === tid)[$("tplLang").value]; text = (($("tplLang").value === "fr" ? "Objet : " : "Subject: ") + x.o + "\n\n" + ($("tplLang").value === "fr" ? fillProfile(x.b) : x.b)); }
+  try { await navigator.clipboard.writeText(text); } catch { const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+  const old = e.target.textContent; e.target.textContent = "Copié 🐾"; setTimeout(() => e.target.textContent = old, 1500);
+});
+$("tplLang").addEventListener("change", renderContacts);
+$("allContacts").addEventListener("click", e => { const id = e.target.dataset?.open; if (id) openFiche(id); });
+
+$("copyBackup").onclick = async e => { const t = JSON.stringify(S); try { await navigator.clipboard.writeText(t); e.target.textContent = "Copié 🐾"; } catch { $("pasteBackup").value = t; $("pasteBackup").select(); $("backupMsg").textContent = "Sélectionne et copie le texte ci-dessus."; } };
+$("loadBackup").onclick = () => { try { const x = JSON.parse($("pasteBackup").value); if (!x.m2) throw 0; S = x; migrate(); save(); refresh(); celebrate("Sauvegarde chargée 🐾"); } catch { $("backupMsg").textContent = "Ce texte n'est pas une sauvegarde valide."; } };
+
+/* ===================== VEILLE PUBLICATIONS (PubMed) ===================== */
+const VTHEMES = [
+  { id:"hemo", nom:"Hémostase / thrombose", q:"(thrombosis OR hemostasis OR platelets OR anticoagulant)" },
+  { id:"athero", nom:"Athérosclérose / vasculaire", q:"(atherosclerosis OR \"vascular inflammation\" OR endothelial dysfunction)" },
+  { id:"immuno", nom:"Immunothérapie des cancers", q:"(cancer AND (immunotherapy OR \"CAR-T\" OR \"immune checkpoint\"))" },
+  { id:"onco", nom:"Pharmacologie anticancéreuse", q:"(cancer AND (\"drug resistance\" OR pharmacokinetics OR \"targeted therapy\"))" },
+  { id:"bio", nom:"Biothérapies en immunologie", q:"((biotherapy OR \"monoclonal antibody\" OR \"therapeutic antibodies\" OR \"cell therapy\" OR \"CAR-T\" OR \"regulatory T cells\") AND (immunology OR autoimmune OR inflammation OR \"immune response\" OR transplantation))" },
+];
+const VKEY = "suiviM2_veille";
+let V = (() => { try { return JSON.parse(localStorage.getItem(VKEY)) || {}; } catch { return {}; } })();
+V.arts = V.arts || {}; V.seen = V.seen || {}; V.off = V.off || [];
+const vSave = () => { try { localStorage.setItem(VKEY, JSON.stringify(V)); } catch {} };
+const SEEN0 = { ...V.seen };              // ce qui était déjà vu en arrivant : le reste est « nouveau »
+const isNew = a => !SEEN0[a.pmid];
+const ymd = dt => `${dt.getFullYear()}/${String(dt.getMonth() + 1).padStart(2, "0")}/${String(dt.getDate()).padStart(2, "0")}`;
+const MONTHS = { Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12 };
+const mnum = m => +m || MONTHS[String(m).slice(0, 3)] || 1;
+const iso = (y, m, dd) => y ? `${y}-${String(mnum(m)).padStart(2, "0")}-${String(+dd || 1).padStart(2, "0")}` : "";
+
+function parseAff(aff) {
+  const segs = aff.replace(/Electronic address:.*$/i, "").split(/[,;]/).map(x => x.trim().replace(/\.$/, "")).filter(Boolean);
+  let city = "";
+  const fi = segs.map(s => /france/i.test(s)).lastIndexOf(true);
+  for (let i = (fi > 0 ? fi : segs.length) - 1; i >= 0; i--) {
+    const s = segs[i].replace(/\b(F-)?\d{4,5}\b/g, "").replace(/cedex.*/i, "").trim();
+    if (s && s.length < 30 && !/univ|inserm|cnrs|institut|hospital|hôpital|centre|center|department|unit|umr|laboratoire|laboratory|team|équipe/i.test(s)) { city = s; break; }
+  }
+  const code = segs.find(s => /\b(UMR[-\s]?S?|U\d{3,4}|UMR\s?\d|Inserm U|ERL|EA\s?\d|UR\s?\d)/i.test(s)) || "";
+  const lab = segs.find(s => /laborat|centre|center|institut|team|équipe|unit|research|recherche|service|department|département/i.test(s) && s !== code) || "";
+  const unit = [lab, code].filter(Boolean).join(", ") || segs.find(s => /inserm|cnrs/i.test(s)) || segs[0] || "";
+  return { city, unit, france: /france/i.test(aff), pub: /inserm|cnrs|univ|chu|hôpital|hospital|ap-hp|hcl|institut|inrae|cea\b/i.test(aff) };
+}
+function normArticle(raw) {
+  const au = raw.authors || [];
+  const last = au[au.length - 1] || {};
+  const aff = (last.affiliations || []).join("; ");
+  let email = "", emailOf = "";
+  for (const a of [last, ...au]) {
+    const m = (a.affiliations || []).join(" ").match(/Electronic address:\s*([^\s;]+@[^\s;]+?)\.?(?=\s|;|$)/i);
+    if (m) { email = m[1]; emailOf = `${a.fore_name || ""} ${a.last_name || ""}`.trim(); break; }
+  }
+  const ep = raw.electronic_publication_date || {}, pd = raw.publication_date || {};
+  return { pmid: raw.identifiers?.pmid || raw.pmid, doi: raw.identifiers?.doi || raw.doi || "", title: raw.title || "(sans titre)",
+    journal: raw.journal?.iso_abbreviation || raw.journal?.title || "", date: iso(ep.year, ep.month, ep.day) || iso(pd.year, pd.month, pd.day),
+    pi: `${last.fore_name || ""} ${last.last_name || ""}`.trim(), piLast: last.last_name || "", aff, ...parseAff(aff), email, emailOf, nAuthors: au.length, abs: String(raw.abstract || "").slice(0, 900) };
+}
+/* --- accès PubMed : connecteur (page en ligne) ou E-utilities (fichier sur l'ordi) --- */
+let MCP = null;
+const mcpReady = (window.claude && typeof window.claude.use === "function") ? window.claude.use("mcp").then(x => (MCP = x)).catch(() => null) : Promise.resolve(null);
+async function pmSearch(term, from) {
+  if (MCP) {
+    const r = await MCP.callTool("PubMed", "search_articles", { query: term, date_from: from, datetype: "edat", sort: "pub_date", max_results: 15 });
+    return (r.payload && r.payload.pmids) || [];
+  }
+  const u = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=15&sort=pub_date&datetype=edat&mindate=" + from + "&maxdate=3000&term=" + encodeURIComponent(term);
+  const j = await (await fetch(u)).json(); return j.esearchresult?.idlist || [];
+}
+async function pmFetch(ids) {
+  if (MCP) { const r = await MCP.callTool("PubMed", "get_article_metadata", { pmids: ids }); return (r.payload && r.payload.articles) || []; }
+  const xml = await (await fetch("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=" + ids.join(","))).text();
+  const doc = new DOMParser().parseFromString(xml, "text/xml"), T = (n, s) => n?.querySelector(s)?.textContent || "";
+  return [...doc.querySelectorAll("PubmedArticle")].map(a => ({
+    identifiers: { pmid: T(a, "MedlineCitation > PMID"), doi: T(a, 'ArticleIdList ArticleId[IdType="doi"]') },
+    title: T(a, "ArticleTitle"), abstract: T(a, "Abstract"), journal: { iso_abbreviation: T(a, "Journal ISOAbbreviation"), title: T(a, "Journal Title") },
+    electronic_publication_date: { year: T(a, "ArticleDate Year"), month: T(a, "ArticleDate Month"), day: T(a, "ArticleDate Day") },
+    publication_date: { year: T(a, "PubDate Year"), month: T(a, "PubDate Month"), day: T(a, "PubDate Day") },
+    authors: [...a.querySelectorAll("AuthorList > Author")].map(x => ({ last_name: T(x, "LastName"), fore_name: T(x, "ForeName"), affiliations: [...x.querySelectorAll("AffiliationInfo Affiliation")].map(y => y.textContent) }))
+  }));
+}
+function vErrText(e) {
+  const c = e && e.code;
+  if (c === "server_not_connected") return "Le connecteur PubMed n'est pas ajouté à ton compte : claude.ai → Paramètres → Connecteurs → PubMed, puis Actualiser.";
+  if (c === "needs_reauth") return "Le connecteur PubMed doit être reconnecté : claude.ai → Paramètres → Connecteurs.";
+  if (c === "not_in_manifest" || c === "approval_required" || c === "consent_required") return "PubMed n'a pas été autorisé pour cette page. Clique sur « Actualiser » et accepte la demande.";
+  if (c === "selection_required") return "Tu as plusieurs connecteurs PubMed : choisis-en un quand claude.ai te le demande.";
+  if (c === "server_unavailable" || c === "upstream_error") return "PubMed ne répond pas pour l'instant. Réessaie dans quelques minutes.";
+  if (!MCP && e instanceof TypeError) return "Pas de connexion à PubMed (hors ligne ?). Les articles déjà collectés restent affichés.";
+  return "La collecte a échoué" + (e && e.message ? " : " + e.message : "") + ".";
+}
+const deacc = s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const normCity = c => { const x = deacc(c); return /villejuif|kremlin|orsay|gif|chatenay|saclay|creteil|bobigny|paris|clichy|ivry|evry|versailles/.test(x) ? "paris" : x; };
+const favCities = () => new Set(M2.filter(m => st(m.id).fav).map(m => normCity(m.ville)));
+/* chef d'équipe = responsable d'un M2 ? (noms tirés des contacts officiels) */
+/* Le chef d'équipe est-il aussi responsable d'un M2 ? Nom de famille identique ET même initiale du prénom. */
+function respOf(a) {
+  const ln = deacc(a.piLast).trim(), fi = deacc(a.pi).trim()[0] || "";
+  if (ln.length < 3) return [];
+  const out = [];
+  for (const [id, list] of Object.entries(CONTACTS)) for (const c of list)
+    for (const person of c.n.split(/,| et /)) {
+      const w = person.trim().split(/\s+/); if (w.length < 2 || /\./.test(w[0])) continue;
+      const first = deacc(w[0]), last = deacc(w.slice(1).join(" "));
+      if (last === ln && (!fi || first[0] === fi)) { const m = M2.find(x => x.id === id); if (m && !out.includes(m)) out.push(m); }
+    }
+  return out;
+}
+let vBusy = false;
+/* Résumés en français (Claude, via la page) : seulement les infos publiques de l'article */
+let SAMPLE = null, frBusy = false;
+const sampleReady = (window.claude && typeof window.claude.use === "function") ? window.claude.use("sample").then(x => (SAMPLE = x)).catch(() => null) : Promise.resolve(null);
+async function frSummaries() {
+  await Promise.race([sampleReady, new Promise(r => setTimeout(r, 4000))]);
+  if (!SAMPLE || frBusy) return;
+  const todo = vFiltered().filter(a => !a.fr).slice(0, 60);
+  if (!todo.length) return;
+  frBusy = true; renderVeille();
+  try {
+    for (let i = 0; i < todo.length; i += 15) {
+      const batch = todo.slice(i, i + 15).map(a => ({ id: a.pmid, titre: a.title, resume: (a.abs || "").slice(0, 700) }));
+      const prompt = "Tu aides un interne en pharmacie hospitalière à repérer des labos. Pour chaque article ci-dessous, écris en français UNE phrase simple (20 mots maximum) qui dit sur quoi porte la recherche (la question étudiée, la maladie, le médicament ou la cible). Pas de jargon inutile, pas de « cette étude ». Réponds uniquement en JSON : un objet dont les clés sont les id et les valeurs les phrases.\n\n" + JSON.stringify(batch);
+      const out = await SAMPLE.json(prompt, { modelTier: "quick" });
+      for (const [id, txt] of Object.entries(out || {})) if (V.arts[id] && typeof txt === "string") V.arts[id].fr = txt.slice(0, 220);
+      vSave(); renderVeille();
+    }
+  } catch (e) { /* refus ou limite : on garde les titres anglais */ }
+  frBusy = false; renderVeille();
+}
+async function vCollect(manual) {
+  if (vBusy) return; vBusy = true;
+  $("vStatus").textContent = "Chargement de la veille du jour…"; $("vRefresh").disabled = true;
+  try {
+    const r = await fetch("data/publications.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error("fichier introuvable (" + r.status + ")");
+    const data = await r.json();
+    for (const raw of data.articles || []) {
+      const a = normArticle(raw), id = raw.identifiers || {};
+      a.pmid = id.pmid || ("oa-" + (id.openalex || id.doi || Math.random().toString(36).slice(2)));
+      a.link = id.pmid ? "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(id.pmid) + "/" : (id.doi ? "https://doi.org/" + encodeURI(id.doi) : "");
+      const old = V.arts[a.pmid] || {};
+      V.arts[a.pmid] = { ...a, themes: raw.themes || [], got: raw.got || TODAY.toISOString().slice(0, 10), fr: raw.fr || old.fr || "", fr_long: raw.fr_long || old.fr_long || "", sources: raw.sources || [raw.source], fav: !!old.fav };
+    }
+    const keep = Object.values(V.arts).filter(a => a.fav || days(a.got) > -120).sort((a, b) => b.got.localeCompare(a.got) || (b.date || "").localeCompare(a.date || "")).slice(0, 600);
+    V.arts = Object.fromEntries(keep.map(a => [a.pmid, a]));
+    V.last = Date.now(); V.gen = data.generated || ""; V.lastErr = ""; vSave();
+    const nNew = keep.filter(isNew).length;
+    if (manual) bubble(nNew ? `${nNew} nouvelle(s) publication(s) à regarder 📰` : "Rien de neuf depuis ta dernière visite 😴");
+  } catch (e) { V.lastErr = "La veille n'a pas pu être chargée (" + (e.message || e) + "). Les articles déjà vus restent affichés."; vSave(); }
+  vBusy = false; $("vRefresh").disabled = false; renderVeille(); renderAlerts();
+}
+function vFiltered() {
+  const city = $("vCity").value;
+  return Object.values(V.arts).filter(a => (a.themes || []).some(t => !V.off.includes(t))
+    && (!$("vFrance").checked || a.france) && (!$("vPublic").checked || a.pub) && (!$("vFav").checked || a.fav) && (!city || (city === "__fav" ? favCities().has(normCity(a.city)) : city.startsWith("pole:") ? normCity(a.city) === city.slice(5) : a.city === city)))
+    .sort((a, b) => (!!b.fav - !!a.fav) || (respOf(b).length > 0) - (respOf(a).length > 0) || (favCities().has(normCity(b.city)) - favCities().has(normCity(a.city))) || (isNew(b) - isNew(a)) || (b.date || "").localeCompare(a.date || ""));
+}
+function renderVeille() {
+  $("vThemes").innerHTML = VTHEMES.map(t => `<button data-vt="${t.id}" class="${V.off.includes(t.id) ? "" : "on"}">${esc(t.nom)}</button>`).join("");
+  const cities = [...new Set(Object.values(V.arts).map(a => a.city).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+  if (!window.__vInit) { window.__vInit = true; if (M2.some(m => st(m.id).fav)) $("vCity").innerHTML = `<option value="__fav" selected></option>`; }
+  const cur = $("vCity").value;
+  $("vCity").innerHTML = `<option value="">Toutes les villes</option><option value="__fav" ${cur === "__fav" ? "selected" : ""}>⭐ Villes de mes M2 favoris</option>` + (cur.startsWith("pole:") ? `<option value="${esc(cur)}" selected>📍 Pôle ${esc(POLE_NAME[cur.slice(5)] || cur.slice(5))}</option>` : "") + cities.map(c => `<option ${c === cur ? "selected" : ""}>${esc(c)}</option>`).join("");
+  const list = vFiltered(), nNew = Object.values(V.arts).filter(isNew).length;
+  const when = V.last ? new Date(V.last).toLocaleString("fr-FR", { day:"numeric", month:"short", hour:"2-digit", minute:"2-digit" }) : "jamais";
+  if (!vBusy) $("vStatus").innerHTML = (V.lastErr ? `<span style="color:var(--red)">${esc(V.lastErr)}</span><br>` : "")
+    + `Collecte GitHub du ${esc(V.gen ? fr(V.gen) : "?")} · ${Object.keys(V.arts).length} articles gardés · <b>${nNew} nouveau(x)</b> · ${list.length} affiché(s)`;
+  const inLab = pmid => S.labs.some(l => l.pmid === pmid);
+  $("vList").innerHTML = list.slice(0, 120).map(a => `<div class="card art">
+    <div class="row" style="justify-content:space-between;gap:6px">
+      <span class="small muted"><button class="star ${a.fav ? "on" : ""}" data-afav="${esc(a.pmid)}" title="${a.fav ? "Retirer des favoris" : "Mettre en favori"}">${a.fav ? "★" : "☆"}</button> ${a.date ? fr(a.date) : ""} · ${esc(a.journal)}</span>
+      <span>${isNew(a) ? `<span class="pill p-new">nouveau</span> ` : ""}${(a.themes || []).map(t => `<span class="pill p-part">${esc((VTHEMES.find(x => x.id === t) || {}).nom || t)}</span>`).join(" ")}</span>
+    </div>
+    ${a.fr ? `<div class="fr">🇫🇷 ${esc(a.fr)}</div>` : SAMPLE && frBusy ? `<div class="fr muted">🇫🇷 résumé en cours…</div>` : ""}
+    <a class="atitle" href="#" data-afiche="${esc(a.pmid)}">${esc(a.title)}</a> <span class="pill p-part">${esc((a.sources || []).join(" + "))}</span>
+    ${(() => { const f = M2.filter(m => st(m.id).fav && normCity(m.ville) === normCity(a.city)); return f.length ? `<div class="pill p-yes" style="margin:4px 0 6px;white-space:normal">⭐ Près de ton M2 : ${esc(f.map(m => m.nom).join(", "))}</div>` : ""; })()}
+    ${respOf(a).length ? `<div class="pill p-new" style="margin-bottom:6px;white-space:normal">🎓 Il est responsable du M2 ${esc(respOf(a).map(m => m.nom + " (" + m.ville + ")").join(", "))}</div>` : ""}
+    <div class="pi">👤 <b>Chef d'équipe probable : ${esc(a.pi || "?")}</b>${a.city ? " · " + esc(a.city) : ""}<br>
+      <span class="muted">${esc(a.unit || a.aff || "Affiliation non indiquée")}</span>
+      ${a.email ? `<br>✉️ ${esc(a.email)}${a.emailOf && a.emailOf !== a.pi ? ` <span class="muted">(${esc(a.emailOf)})</span>` : ""} <button class="btn sec sm" data-copy="${esc(a.email)}">copier</button>` : ""}</div>
+    <div class="row">
+      ${inLab(a.pmid) ? `<span class="pill p-open">✔ dans « Mes labos »</span>` : `<button class="btn sm" data-addlab="${esc(a.pmid)}">➕ Ajouter à mes labos</button>`}
+      <button class="btn sm" data-afiche="${esc(a.pmid)}">🇫🇷 Lire la fiche</button>
+      <button class="btn sec sm" data-vmail="${esc(a.pmid)}">📝 Copier un mail prêt</button>${window.HAS_CV ? ` <button class="btn sec sm" data-cvdl="1">📎 CV</button>` : ""}
+      ${a.doi ? `<a class="small" href="https://doi.org/${encodeURI(a.doi)}" target="_blank" rel="noopener">DOI</a>` : ""}
+    </div></div>`).join("")
+    || `<div class="card muted">${Object.keys(V.arts).length ? "Aucun article pour ces filtres." : vBusy ? "Collecte en cours…" : "Pas encore d'articles : clique sur « Actualiser »."}</div>`;
+  for (const a of list) V.seen[a.pmid] = 1;   // vus : ils ne seront plus « nouveaux » à la prochaine visite
+  vSave();
+}
+function suggestM2(a) {
+  const pole = normCity(a.city);
+  const KW = { hemo:/thromb|hémost|vasc|cœur|coeur|cardio|athéro/i, athero:/vasc|athéro|cœur|coeur|cardio/i, immuno:/immun|canc|onco/i, onco:/canc|onco|pharmaco/i, bio:/biothér|thérapies innov|biotech|immun/i };
+  const fit = m => ((a.themes || []).some(t => KW[t] && KW[t].test(m.nom + " " + m.themes.join(" "))) ? 2 : 0) + (st(m.id).fav ? 3 : 0) + (m.pharma === "oui" ? 1 : 0);
+  return M2.filter(m => pole && normCity(m.ville) === pole).sort((p, q) => fit(q) - fit(p))[0] || null;
+}
+function vMail(a) {
+  const t = TEMPLATES.find(x => x.id === "labo").fr, y = (a.date || "").slice(0, 4);
+  const city = (a.city || "").toLowerCase(), near = m => city && (m.ville.toLowerCase() === city || (city.includes("paris") || /villejuif|kremlin|orsay|gif|châtenay|chatenay|saclay|créteil|bobigny/.test(city)) && /paris|bobigny/i.test(m.ville));
+  const KW = { hemo:/thromb|hémost|vasc|cœur|coeur|cardio|athéro/i, athero:/vasc|athéro|cœur|coeur|cardio/i, immuno:/immun|canc|onco/i, onco:/canc|onco|pharmaco/i, bio:/biothér|thérapies innov|biotech|immun/i };
+  const fit = m => ((a.themes || []).some(t => KW[t] && KW[t].test(m.nom + " " + m.themes.join(" "))) ? 2 : 0) + (st(m.id).fav ? 3 : 0) + (m.pharma === "oui" ? 1 : 0);
+  const pick = suggestM2(a) || M2.filter(m => st(m.id).fav)[0];
+  const fill = s => s.replace("[NOM]", a.piLast || "[NOM]").replace("[TITRE]", a.title.replace(/\.$/, "")).replace("[REVUE]", a.journal).replace("[ANNÉE]", y)
+    .replace("[NOM DU M2]", pick ? pick.nom.replace(/^Master /, "") : "[NOM DU M2]").replace("[UNIVERSITÉ]", pick ? pick.univ : "[UNIVERSITÉ]");
+  const group = (a.themes || []).some(t => t === "hemo" || t === "athero") ? "vasc" : "onco";
+  return (a.email ? "À : " + a.email + "\n" : "") + "Objet : " + fill(t.o) + "\n\n" + fillProfile(fill(t.b), group);
+}
+$("vRefresh").onclick = () => vCollect(true);
+$("vThemes").addEventListener("click", e => { const id = e.target.dataset?.vt; if (!id) return;
+  V.off = V.off.includes(id) ? V.off.filter(x => x !== id) : [...V.off, id]; vSave(); renderVeille(); });
+["vFrance","vPublic","vFav","vCity"].forEach(id => $(id).addEventListener("change", renderVeille));
+$("vList").addEventListener("click", async e => {
+  const fi = e.target.closest("[data-afiche]"); if (fi) { e.preventDefault(); openArticle(fi.dataset.afiche); return; }
+  if (e.target.dataset?.cvdl) { const cv = await cvGet(); if (cv) cvDownload(cv); return; }
+  const af = e.target.dataset?.afav;
+  if (af && V.arts[af]) { V.arts[af].fav = !V.arts[af].fav; vSave(); renderVeille(); if (V.arts[af].fav) chirp(); bubble(V.arts[af].fav ? "Article mis en favori ⭐" : "Retiré des favoris"); return; }
+  const add = e.target.dataset?.addlab, mail = e.target.dataset?.vmail;
+  if (add) { const a = V.arts[add];
+    S.labs.push({ labo: a.unit || a.aff.slice(0, 80), ville: a.city, pi: a.pi, m2: (suggestM2(a) || {}).id || "", mail: "", relance: "", statut: "À contacter", pmid: a.pmid,
+      notes: (a.email ? a.email + " · " : "") + "Article : " + a.title.slice(0, 90) + " (" + a.journal + ", " + (a.date || "").slice(0, 4) + ")" });
+    save(); refresh(); bubble(`${a.pi} ajouté à « Mes labos » 🐾`); }
+  if (mail) { const text = vMail(V.arts[mail]);
+    try { await navigator.clipboard.writeText(text); } catch { const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+    const old = e.target.textContent; e.target.textContent = "Copié ! Complète la phrase entre [crochets] et joins ton CV 📎"; setTimeout(() => e.target.textContent = old, 2500); }
+});
+const vNewCount = () => Object.values(V.arts).filter(a => isNew(a) && a.france).length;
+
+/* ===================== TRACES DE PATTES QUI SUIVENT LA SOURIS ===================== */
+{
+  const PAW = `<svg viewBox="-9 -10 18 18" width="18" height="18"><g fill="#ff9a5a"><ellipse cx="0" cy="3" rx="5" ry="4.2"/><ellipse cx="-5.6" cy="-3.2" rx="1.9" ry="2.5"/><ellipse cx="-2" cy="-6.4" rx="1.9" ry="2.5"/><ellipse cx="2" cy="-6.4" rx="1.9" ry="2.5"/><ellipse cx="5.6" cy="-3.2" rx="1.9" ry="2.5"/></g></svg>`;
+  const calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let lx = null, ly = null, side = 1;
+  if (!calm) document.addEventListener("mousemove", e => {
+    if (lx === null) { lx = e.clientX; ly = e.clientY; return; }
+    const dx = e.clientX - lx, dy = e.clientY - ly, dist = Math.hypot(dx, dy);
+    if (dist < 34) return;
+    const ang = Math.atan2(dy, dx), deg = ang * 180 / Math.PI + 90;
+    side = -side;
+    const ox = Math.cos(ang + Math.PI / 2) * 7 * side, oy = Math.sin(ang + Math.PI / 2) * 7 * side;
+    const p = document.createElement("div"); p.className = "trail"; p.innerHTML = PAW;
+    p.style.left = (e.clientX + ox) + "px"; p.style.top = (e.clientY + oy) + "px"; p.style.transform = `rotate(${deg}deg)`;
+    document.body.appendChild(p); setTimeout(() => p.remove(), 1300);
+    lx = e.clientX; ly = e.clientY;
+  }, { passive:true });
+}
+
+/* ===================== PROFIL ===================== */
+const PFIELDS = [
+  ["nom","Prénom Nom","input"],["email","E-mail","input"],["tel","Téléphone","input"],
+  ["exp","Son M1 en une phrase (sujet du stage + 2-3 techniques)","area","ex. j'ai travaillé sur … et appris le Western blot, la culture cellulaire et …"],
+  ["whyVasc","Pourquoi l'hémostase / le vasculaire (lien avec l'hôpital)","area"],["objVasc","Ce qu'il veut apprendre (vasculaire)","input"],
+  ["whyOnco","Pourquoi l'onco / l'immunothérapie (lien avec l'hôpital)","area"],["objOnco","Ce qu'il veut apprendre (onco)","input"]
+];
+function renderProfil() {
+  const p = prof();
+  $("profil").innerHTML = PFIELDS.map(([k, lab, kind, ph]) => `<label class="small" style="display:block"><b>${esc(lab)}</b><br>${kind === "area"
+    ? `<textarea data-pf="${k}" placeholder="${esc(ph || "")}" style="min-height:64px">${esc(p[k])}</textarea>`
+    : `<input type="text" data-pf="${k}" value="${esc(p[k])}" placeholder="${esc(ph || "")}" style="width:100%">`}</label>`).join("");
+}
+$("profSave").onclick = () => { S.profil = {}; document.querySelectorAll("[data-pf]").forEach(x => S.profil[x.dataset.pf] = x.value.trim()); save(); renderContacts(); $("profMsg").textContent = "Enregistré 🐾"; };
+
+/* ===================== L'OISEAU (fixe, à côté du chat) ===================== */
+{
+  const b = document.createElement("div"); b.id = "rbird"; b.title = "Cui !"; b.innerHTML = BIRD_SVG;
+  $("catTile").after(b);
+
+  window.birdHop = () => { b.classList.remove("hop"); void b.offsetWidth; b.classList.add("hop"); };
+  b.addEventListener("click", () => { chirp(); lastBird = pickMsg(BIRD_MSG, lastBird); say(BIRD_MSG[lastBird], "92px"); });
+}
+
+/* ===================== LIENS VERS LA VEILLE D'UNE VILLE ===================== */
+document.addEventListener("click", e => { const c = e.target.closest("[data-vcity]"); if (!c) return; e.preventDefault(); closeFiche();
+  const want = normCity(c.dataset.vcity), has = Object.values(V.arts).some(a => normCity(a.city) === want);
+  let opt = [...$("vCity").options].find(o => o.value === "pole:" + want);
+  if (!opt) { opt = new Option("📍 Pôle " + (POLE_NAME[want] || c.dataset.vcity), "pole:" + want); $("vCity").add(opt); }
+  $("vCity").value = opt.value; goTab("veille"); renderVeille(); if (!has) bubble("Pas encore d'article de " + c.dataset.vcity + " dans la veille 🐦"); });
+
+/* ===================== SON ===================== */
+const muteLabel = () => { $("mute").textContent = S.mute ? "🔇 son coupé" : "🔊 cui-cui activé"; };
+$("mute").onclick = () => { S.mute = !S.mute; save(); muteLabel(); if (!S.mute) chirp(); }; muteLabel();
+
+/* ===================== FICHE D'UN ARTICLE (résumé en français) ===================== */
+const THEME_NOM = id => (VTHEMES.find(t => t.id === id) || {}).nom || id;
+function articleLink(a) { return a.link || (/^\d+$/.test(a.pmid) ? "https://pubmed.ncbi.nlm.nih.gov/" + a.pmid + "/" : (a.doi ? "https://doi.org/" + encodeURI(a.doi) : "")); }
+async function frLong(a) {
+  if (a.fr_long || typeof SAMPLE === "undefined" || !SAMPLE) return;
+  try {
+    const out = await SAMPLE.json("Résume cet article scientifique en français pour un interne en pharmacie hospitalière. Réponds en JSON {\"phrase\": une phrase de 20 mots maximum, \"resume\": 3 à 4 phrases simples (le contexte, ce qu'ils ont fait, ce qu'ils ont trouvé, pourquoi c'est intéressant)}. N'invente rien au-delà du texte fourni.\n\nTitre : " + a.title + "\nRésumé : " + (a.abs || "(pas de résumé disponible)"), { modelTier: "quick" });
+    if (out && out.resume) { a.fr_long = String(out.resume).slice(0, 1200); if (!a.fr && out.phrase) a.fr = String(out.phrase).slice(0, 220); vSave(); }
+  } catch {}
+}
+async function openArticle(id) {
+  const a = V.arts[id]; if (!a) return;
+  V.seen[id] = 1; vSave();
+  const draw = loading => {
+    const near = M2.filter(m => st(m.id).fav && normCity(m.ville) === normCity(a.city)), resp = respOf(a), lien = articleLink(a), inLab = S.labs.some(l => l.pmid === a.pmid);
+    $("modalBox").innerHTML = `<div class="afiche">
+      <div class="row" style="justify-content:space-between;align-items:flex-start">
+        <div class="small muted">${a.date ? fr(a.date) : ""} · ${esc(a.journal)}</div>
+        <div><button class="star ${a.fav ? "on" : ""}" id="afFav" title="Favori">${a.fav ? "★" : "☆"}</button> <button class="btn sec sm" id="close">Fermer</button></div>
+      </div>
+      <div class="af-tags">${(a.themes || []).map(t => `<span class="pill p-part">${esc(THEME_NOM(t))}</span>`).join(" ")}</div>
+      <h2 class="af-title">${esc(a.fr || a.title)}</h2>
+      <div class="small muted" style="margin-bottom:12px">${esc(a.title)}</div>
+      <div class="af-res"><b>🇫🇷 En bref</b><p>${a.fr_long ? esc(a.fr_long) : loading ? "Résumé en cours de rédaction… 🐦" : (a.abs ? `<span class="muted">Le résumé détaillé en français n'est pas encore prêt. Résumé original : </span>${esc(a.abs)}` : "Pas de résumé disponible pour cet article.")}</p></div>
+      ${near.length ? `<div class="pill p-yes" style="white-space:normal;margin:10px 0 0">⭐ Près de ton M2 : ${esc(near.map(m => m.nom).join(", "))}</div>` : ""}
+      ${resp.length ? `<div class="pill p-new" style="white-space:normal;margin:10px 0 0">🎓 Responsable du M2 ${esc(resp.map(m => m.nom).join(", "))}</div>` : ""}
+      <div class="af-who">
+        <div><span class="muted small">Chef d'équipe probable</span><br><b>${esc(a.pi || "?")}</b></div>
+        <div><span class="muted small">Labo</span><br>${esc(a.unit || "—")}</div>
+        <div><span class="muted small">Ville</span><br>${esc(a.city || "—")}</div>
+        <div><span class="muted small">E-mail</span><br>${a.email ? `${esc(a.email)} <button class="btn sec sm" data-copy="${esc(a.email)}">copier</button>` : "—"}</div>
+      </div>
+      <div class="row" style="margin-top:14px">
+        ${inLab ? `<span class="pill p-open">✔ dans « Mes labos »</span>` : `<button class="btn" id="afAdd">➕ Ajouter à mes labos</button>`}
+        <button class="btn sec" id="afMail">📝 Copier un mail prêt</button>
+        ${lien ? `<a class="btn sec" href="${esc(lien)}" target="_blank" rel="noopener">Lire l'article original ↗</a>` : ""}
+      </div></div>`;
+    $("close").onclick = closeFiche;
+    $("afFav").onclick = () => { a.fav = !a.fav; vSave(); if (a.fav) chirp(); draw(false); renderVeille(); };
+    if ($("afAdd")) $("afAdd").onclick = () => { document.querySelector(`[data-addlab="${CSS.escape(a.pmid)}"]`)?.click(); draw(false); };
+    $("afMail").onclick = async e => { const t = vMail(a); try { await navigator.clipboard.writeText(t); } catch {} e.target.textContent = "Copié ! Complète la phrase entre [crochets] 📎"; };
+  };
+  $("modal").style.display = "block";
+  const need = !a.fr_long && typeof SAMPLE !== "undefined" && SAMPLE;
+  draw(need);
+  if (need) { await frLong(a); draw(false); renderVeille(); }
+}
+
+/* ===================== CV (stocké dans le navigateur seulement) ===================== */
+const CVDB = () => new Promise((res, rej) => { const r = indexedDB.open("missionM2", 1); r.onupgradeneeded = () => r.result.createObjectStore("cv"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+async function cvGet() { try { const db = await CVDB(); return await new Promise(r => { const q = db.transaction("cv").objectStore("cv").get("cv"); q.onsuccess = () => r(q.result || null); q.onerror = () => r(null); }); } catch { return null; } }
+async function cvPut(v) { const db = await CVDB(); await new Promise((r, j) => { const t = db.transaction("cv", "readwrite"); v ? t.objectStore("cv").put(v, "cv") : t.objectStore("cv").delete("cv"); t.oncomplete = r; t.onerror = () => j(t.error); }); }
+function cvDownload(cv) { const a = document.createElement("a"); a.href = URL.createObjectURL(cv.blob); a.download = cv.name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+async function renderCV() {
+  const cv = await cvGet();
+  $("cvInfo").innerHTML = cv ? `✅ ${esc(cv.name)} <button class="btn sm" id="cvDl">📥 Télécharger</button> <button class="btn sec sm" id="cvDel">Retirer</button>` : `<span class="muted">aucun CV pour l'instant</span>`;
+  if (cv) { $("cvDl").onclick = () => cvDownload(cv); $("cvDel").onclick = async () => { await cvPut(null); renderCV(); }; }
+  window.HAS_CV = !!cv; renderVeille();
+}
+async function pdfText(blob) {
+  if (!window.pdfjsLib) await new Promise((res, rej) => { const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+  pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+  const pdf = await pdfjsLib.getDocument({ data: await blob.arrayBuffer() }).promise; let lines = [];
+  for (let p = 1; p <= Math.min(pdf.numPages, 3); p++) { const c = await (await pdf.getPage(p)).getTextContent(); let cur = "", y = null;
+    for (const it of c.items) { const ny = Math.round(it.transform[5]); if (y !== null && Math.abs(ny - y) > 3) { lines.push(cur.trim()); cur = ""; } cur += it.str + " "; y = ny; } lines.push(cur.trim()); }
+  return lines.filter(Boolean);
+}
+function prefill(lines) {
+  const all = lines.join("\n"), p = prof(), got = [];
+  const set = (k, v) => { if (v && !(S.profil || {})[k]) { S.profil = S.profil || {}; S.profil[k] = v; got.push(k); } };
+  set("email", (all.match(/[\w.+-]+@[\w-]+\.[\w.-]+/) || [])[0]);
+  set("tel", ((all.match(/(\+33\s?|0)[1-9](?:[\s.-]?\d{2}){4}/) || [])[0] || "").replace(/[.-]/g, " "));
+  const name = lines.slice(0, 6).find(l => /^[A-ZÀ-Ÿ][\p{L}'-]+(\s+[A-ZÀ-Ÿ][\p{L}'-]+){1,3}$/u.test(l.trim()) && !/curriculum|vitae|interne|pharmacie/i.test(l));
+  set("nom", name && name.trim().split(/\s+/).map(w => w[0] + w.slice(1).toLowerCase()).join(" "));
+  const i = lines.findIndex(l => /\b(M1|master 1|master)\b/i.test(l) && /(stage|recherche|laboratoire|unit|inserm|cnrs)/i.test(l + " " + (lines[lines.indexOf(l) + 1] || "")));
+  if (i >= 0) { const bloc = lines.slice(i, i + 3).join(" ").replace(/\s+/g, " ").slice(0, 260); set("exp", "j'ai fait mon stage de recherche sur : " + bloc); }
+  const tech = all.match(/(western blot|culture cellulaire|cytométrie|qPCR|RT-qPCR|PCR|ELISA|microscopie|immunohisto\w*|HPLC|LC-MS\/?MS|modélisation|expérimentation animale|agrégométrie)/gi);
+  if (tech && !(S.profil || {}).exp) set("exp", "j'ai appris notamment : " + [...new Set(tech.map(t => t.toLowerCase()))].slice(0, 5).join(", "));
+  save(); renderProfil(); return got;
+}
+$("cvFile").addEventListener("change", async e => {
+  const f = e.target.files[0]; if (!f) return;
+  await cvPut({ name: f.name, type: f.type, blob: f, added: TODAY.toISOString().slice(0, 10) }); await renderCV();
+  if (/pdf$/i.test(f.name)) {
+    $("cvMsg").textContent = "Lecture du CV sur cet appareil…";
+    try { const got = prefill(await pdfText(f)); $("cvMsg").textContent = got.length ? "Profil pré-rempli (" + got.join(", ") + ") : vérifie et corrige si besoin, puis « Enregistrer le profil »." : "CV enregistré. Je n'ai rien pu pré-remplir automatiquement : complète le profil à la main."; }
+    catch { $("cvMsg").textContent = "CV enregistré, mais la lecture automatique n'a pas marché : complète le profil à la main."; }
+  } else $("cvMsg").textContent = "CV enregistré. Le pré-remplissage marche seulement avec un PDF.";
+});
+renderCV();
+
+/* ===================== ONGLETS & INIT ===================== */
+function goTab(t) {
+  document.querySelectorAll("#nav button").forEach(x => x.classList.toggle("active", x.dataset.tab === t));
+  document.querySelectorAll("section.tab").forEach(sct => sct.classList.toggle("active", sct.id === "tab-" + t));
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+document.querySelectorAll("#nav button").forEach(b => b.addEventListener("click", () => goTab(b.dataset.tab)));
+document.addEventListener("click", e => { const g = e.target.closest("[data-goto]"); if (g) { e.preventDefault(); goTab(g.dataset.goto); } });
+function refresh() { renderProgress(); renderSteps(); renderAlerts(); renderKpis(); renderTable(); renderMap(); renderTimeline(); renderLabs(); }
+bubble(); refresh(); renderContacts(); renderVeille(); renderProfil();
+setTimeout(() => vCollect(false), 300);
+</script>
+</body>
+</html>

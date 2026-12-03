@@ -1,0 +1,64 @@
+# Veille quotidienne « Mission M2 », sur les serveurs de GitHub (même ordinateur éteint) :
+#   tests → collecte PubMed + OpenAlex → résumés en français (Gemini, facultatif) → enregistrement → publication GitHub Pages.
+# Réglage unique : Settings > Pages > Source = « GitHub Actions ».
+# Secret facultatif : GEMINI_API_KEY (Settings > Secrets and variables > Actions). Sans lui, pas de résumés FR.
+name: Veille quotidienne
+
+on:
+  schedule:
+    - cron: "40 5 * * *"     # 5 h 40 UTC = 6 h 40 à Paris l'hiver, 7 h 40 l'été
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests (rien n'est collecté si un test échoue)
+        run: pip install pytest && python -m pytest -q tests
+      - name: Collecte PubMed + OpenAlex et résumés en français
+        if: github.event_name != 'push'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python collecter.py
+      - name: Enregistrer les publications dans le dépôt
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "veille-automatique"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/publications.json
+          if git diff --cached --quiet; then echo "Rien de nouveau."; else git commit -m "Veille du $(date -u +%Y-%m-%d)" && git push; fi
+
+  publier:
+    needs: collecte
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploiement
+        uses: actions/deploy-pages@v4

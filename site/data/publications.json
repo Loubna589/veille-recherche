@@ -1,7 +1,3717 @@
 {
-"generated": "2026-12-03",
+"generated": "2026-12-04",
 "erreurs": [],
 "articles": [
+{
+"identifiers": {
+"pmid": "43132401",
+"doi": "10.1055/a-3012-6931"
+},
+"title": "100 Years in the Making: The Novel Therapeutic Horizon for von Willebrand Disease.",
+"abstract": "A century after its initial characterization, the field of von Willebrand disease (VWD) is undergoing a significant paradigm shift. The emergence of diverse research avenues in search of novel therapeutics underscores the field's current dynamism. VWD has moved to the forefront of coagulation research, driven by both the repurposing of hemophilia therapies, such as bispecific antibodies that mimic factor VIII or rebalancing agents targeting natural anticoagulants, and the development of VWD-specific interventions. Among these specialized approaches, emerging innovations target the unique pathophysiology of distinct VWD subtypes: these include strategies to augment endogenous von Willebrand factor (VWF) in patients with quantitative deficiencies, as well as genetic approaches designed to silence mutant alleles and mitigate the dominant-negative effects of aberrant VWF multimerization. This review summarizes these novel strategies and emerging therapeutic modalities. While not all candidates will successfully transition to clinical practice, these advancements promise to improve patient outcomes and quality of life in the near future.",
+"journal": {
+"iso_abbreviation": "Hamostaseologie",
+"title": "Hamostaseologie"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "03"
+},
+"authors": [
+{
+"last_name": "Guillotin",
+"fore_name": "Florence",
+"affiliations": [
+"Universite Paris-Saclay, INSERM, Hémostase inflammation thrombose HITH U1176, Île-de-France, France, Le Kremlin-Bicêtre."
+]
+},
+{
+"last_name": "Roullet",
+"fore_name": "Stéphanie",
+"affiliations": [
+"Universite Paris-Saclay, INSERM, Hémostase inflammation thrombose HITH U1176, Île-de-France, France, Le Kremlin-Bicêtre.",
+"Hôpital Paul Brousse, Département d'Anesthésie Réanimation, France, Villejuif."
+]
+},
+{
+"last_name": "Denis",
+"fore_name": "Cecile V",
+"affiliations": [
+"Universite Paris-Saclay, INSERM, Hémostase inflammation thrombose HITH U1176, Île-de-France, France, Le Kremlin-Bicêtre.",
+"Centre Hospitalier Regional Universitaire de Nancy, Grand Est, France, Nancy."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed",
+"OpenAlex"
+],
+"fr": "Panorama des nouvelles perspectives thérapeutiques pour la prise en charge de la maladie de von Willebrand.",
+"fr_long": "Un siècle après sa découverte, la maladie de von Willebrand bénéficie de progrès majeurs dans la recherche de nouveaux traitements. Le domaine s'inspire notamment des avancées de l'hémophilie grâce au développement d'anticorps bispécifiques et de thérapies ciblées. Des innovations spécifiques visent désormais à corriger la physiopathologie propre à chaque sous-type de la maladie. Cette dynamique offre l'espoir d'une prise en charge personnalisée pour les patients atteints de troubles de l'hémostase."
+},
+{
+"identifiers": {
+"pmid": "43131398",
+"doi": "10.1159/000552412"
+},
+"title": "Intermittent Hemodialysis with Regional Citrate Anticoagulation versus Priming Heparin and Pre-Dilution HDF in Patients at Risk of Bleeding in Nephrology (The ROBIN Randomized Control Trial).",
+"abstract": "This single-center randomized controlled trial (NCT03562754) compared pre-diluted IHDF (PIHDF) without systemic anticoagulation and the Prometheus system with regional citrate anticoagulation (RCA) in high-bleeding-risk patients. Intermittent hemodialysis (IHD) with RCA (IHD-RCA) with the Prometheus® device and PIHDF with a 5008H® dialysis monitor using priming and pre-dilution HDF online (25 mL/min) were compared in a 4-h IHD session for 60 high-bleeding-risk patients between 2019 and 2020. Bleeding risk was defined by a nephrologist. Successful hemodialysis was defined as no premature interruption of the 4-h session. We also analyzed adequacy (KT/V), dialyzer membrane status, cost, and organization from the nurse's viewpoint. Eighty-two percent of patients were on chronic IHD and 41% had a fistula. Three patients in the IHD-RCA arm were excluded for early vascular access failure or persistent oral anticoagulation. No statistically significant difference was observed for the primary outcome between the two techniques (96% vs. 83%, p = 0.11). With PIHDF, 2 in 5 sessions failed after 3 h. No statistically significant difference in KT/V was observed between groups (1.69 vs. 1.61, p = 0.27), but a significantly higher mean blood flow for PIHDF was reached (294 vs. 263 mL/min, p < 0.001). The visual coagulation score was significantly worse for PIHDF (p < 0.01). No difference in clinical tolerance was found between groups. Hospital costs were higher with IHD-RCA than with PIHD, m",
+"journal": {
+"iso_abbreviation": "Blood Purif",
+"title": "Blood purification"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "03"
+},
+"authors": [
+{
+"last_name": "Moranne",
+"fore_name": "Olivier",
+"affiliations": [
+"Service Néphrologie - Dialyses - Aphérèse, CHU de Nîmes, Carémeau, Nîmes, France.",
+"Institut Debrest d'Épidémiologie et de Santé Publique, 34090 Université de Montpellier, Campus Santé, IURC, Montpellier, France."
+]
+},
+{
+"last_name": "Gerbal",
+"fore_name": "Marion",
+"affiliations": [
+"Service Néphrologie - Dialyses - Aphérèse, CHU de Nîmes, Carémeau, Nîmes, France."
+]
+},
+{
+"last_name": "Chkair",
+"fore_name": "Sihame",
+"affiliations": [
+"Institut Debrest d'Épidémiologie et de Santé Publique, 34090 Université de Montpellier, Campus Santé, IURC, Montpellier, France.",
+"Service BESPIM, CHU de Nîmes, Carémeau, Nîmes, France."
+]
+},
+{
+"last_name": "Cariou",
+"fore_name": "Sylvain",
+"affiliations": [
+"Service Néphrologie - Dialyses - Aphérèse, CHU de Nîmes, Carémeau, Nîmes, France."
+]
+},
+{
+"last_name": "Prouvot",
+"fore_name": "Julien",
+"affiliations": [
+"Service Néphrologie - Dialyses - Aphérèse, CHU de Nîmes, Carémeau, Nîmes, France.",
+"Institut Debrest d'Épidémiologie et de Santé Publique, 34090 Université de Montpellier, Campus Santé, IURC, Montpellier, France."
+]
+},
+{
+"last_name": "Reboul",
+"fore_name": "Pascal",
+"affiliations": [
+"Service Néphrologie - Dialyses - Aphérèse, CHU de Nîmes, Carémeau, Nîmes, France."
+]
+},
+{
+"last_name": "Pambrun",
+"fore_name": "Emilie",
+"affiliations": [
+"Service Néphrologie - Dialyses - Aphérèse, CHU de Nîmes, Carémeau, Nîmes, France."
+]
+},
+{
+"last_name": "Chevallier",
+"fore_name": "Thierry",
+"affiliations": [
+"Institut Debrest d'Épidémiologie et de Santé Publique, 34090 Université de Montpellier, Campus Santé, IURC, Montpellier, France.",
+"Service BESPIM, CHU de Nîmes, Carémeau, Nîmes, France."
+]
+},
+{
+"last_name": "Messikh",
+"fore_name": "Zihad",
+"affiliations": [
+"Service Néphrologie - Dialyses - Aphérèse, CHU de Nîmes, Carémeau, Nîmes, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed"
+],
+"fr": "Un essai contrôlé randomisé compare l'hémodialyse intermittente avec anticoagulation régionale au citrate et l'HDF avec pré-dilution chez les patients à risque hémorragique.",
+"fr_long": "Les patients atteints d'insuffisance rénale et présentant un risque hémorragique élevé nécessitent des protocoles de dialyse adaptés sans héparine systémique. Cet essai clinique monocentrique a comparé l'hémodialyse avec citrate et une technique d'hémodiafiltration en ligne chez soixante patients. Les chercheurs ont mesuré le succès de la séance, l'adéquation de la dialyse et la perméabilité des membranes. L'étude aide à identifier la stratégie d'épuration extrarénale la plus sûre pour cette population fragile."
+},
+{
+"identifiers": {
+"pmid": "43129481",
+"doi": "10.1093/ehjcr/ytag839"
+},
+"title": "Joint assessment of myocardial scar, oedema, thrombus, and papillary muscle infarction with SPOT-MAPPING: a case report of serial follow-up in a STEMI patient.",
+"abstract": "Acute ST-segment elevation myocardial infarction (STEMI) results in myocardial injuries and carries a substantial risk of major adverse cardiac events, underscoring the importance of comprehensive risk stratification. Cardiovascular magnetic resonance (CMR) provides key biomarkers, including scar, oedema, left ventricular thrombus (LVT), and papillary muscle infarction (PMI), but typically requires multiple imaging sequences. SPOT-MAPPING is a recently introduced single-scan CMR technique that simultaneously acquires co-registered T2 maps and dual bright- and black-blood late gadolinium enhancement images. We describe the case of a patient with STEMI that underwent SPOT-MAPPING twice, with 5 months interval. A 63-year-old patient diagnosed with acute STEMI was admitted to our department for emergent coronary angiography and CMR imaging using SPOT-MAPPING at 1.5-T. Acute CMR identified apical LVT, intermediate-transmural myocardial scar, transmural oedema, and PMI. At follow-up, LVT was no longer present, oedema had resolved, and scar burden had decreased, consistent with expected post-infarct remodelling. This case highlights the potential and clinical utility of SPOT-MAPPING as a single-scan, co-registered CMR technique capable of simultaneously assessing multiple prognostic biomarkers after STEMI. In the acute phase, SPOT-MAPPING enabled clear visualization of myocardial oedema, infarct size and transmurality, PMI, and an apical LVT in one single acquisition. At 5-month fol",
+"journal": {
+"iso_abbreviation": "Eur Heart J Case Rep",
+"title": "European heart journal. Case reports"
+},
+"publication_date": {
+"year": "2026",
+"month": "11",
+"day": "16"
+},
+"authors": [
+{
+"last_name": "de Villedon de Naide",
+"fore_name": "Victor",
+"affiliations": [
+"IHU LIRYC, Heart Rhythm Disease Institute, Hôpital Xavier Arnozan, Université de Bordeaux-INSERM U1045, Avenue du Haut Lévêque, Pessac 33604, France.",
+"Department of Cardiovascular Imaging, Hôpital Cardiologique du Haut-Lévêque, CHU de Bordeaux, Avenue de Magellan, Pessac 33604, France."
+]
+},
+{
+"last_name": "Gerbaud",
+"fore_name": "Edouard",
+"affiliations": [
+"IHU LIRYC, Heart Rhythm Disease Institute, Hôpital Xavier Arnozan, Université de Bordeaux-INSERM U1045, Avenue du Haut Lévêque, Pessac 33604, France.",
+"Cardiology Intensive Care Unit, Hôpital Cardiologique du Haut-Lévêque, CHU de Bordeaux, Avenue de Magellan, Pessac 33604, France."
+]
+},
+{
+"last_name": "Stuber",
+"fore_name": "Matthias",
+"affiliations": [
+"IHU LIRYC, Heart Rhythm Disease Institute, Hôpital Xavier Arnozan, Université de Bordeaux-INSERM U1045, Avenue du Haut Lévêque, Pessac 33604, France.",
+"Department of Diagnostic and Interventional Radiology, Lausanne University Hospital and University of Lausanne, Rue du Bugnon 46, Lausanne 1011, Switzerland.",
+"Center for Biomedical Imaging (CIBM), Lausanne 1015, Switzerland."
+]
+},
+{
+"last_name": "Cochet",
+"fore_name": "Hubert",
+"affiliations": [
+"IHU LIRYC, Heart Rhythm Disease Institute, Hôpital Xavier Arnozan, Université de Bordeaux-INSERM U1045, Avenue du Haut Lévêque, Pessac 33604, France.",
+"Department of Cardiovascular Imaging, Hôpital Cardiologique du Haut-Lévêque, CHU de Bordeaux, Avenue de Magellan, Pessac 33604, France."
+]
+},
+{
+"last_name": "Bustin",
+"fore_name": "Aurélien",
+"affiliations": [
+"IHU LIRYC, Heart Rhythm Disease Institute, Hôpital Xavier Arnozan, Université de Bordeaux-INSERM U1045, Avenue du Haut Lévêque, Pessac 33604, France.",
+"Department of Cardiovascular Imaging, Hôpital Cardiologique du Haut-Lévêque, CHU de Bordeaux, Avenue de Magellan, Pessac 33604, France.",
+"Department of Diagnostic and Interventional Radiology, Lausanne University Hospital and University of Lausanne, Rue du Bugnon 46, Lausanne 1011, Switzerland."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed"
+],
+"fr": "Un examen par résonance magnétique unique évalue simultanément plusieurs lésions myocardiques chez un patient atteint d'infarctus.",
+"fr_long": "L'infarctus du myocarde comporte des risques majeurs nécessitant une stratification précise. L'imagerie par résonance magnétique fournit des biomarqueurs clés, mais requiert habituellement plusieurs séquences. La technique SPOT-MAPPING permet d'acquérir simultanément ces informations en un seul balayage. Les auteurs décrivent le suivi par cette méthode d'un patient traité pour un infarctus."
+},
+{
+"identifiers": {
+"pmid": "43127676",
+"doi": "10.1093/rheumatology/keag683",
+"openalex": "W7242541928"
+},
+"title": "Decoding the kidney in ANCA-associated glomerulonephritis: a multi-scale transcriptomic perspective",
+"abstract": "ANCA-associated glomerulonephritis (ANCA-GN) remains associated with a substantial risk of kidney failure, yet prognostication and treatment selection still lean on clinical phenotype, serotype, and histology, which capture structural injury more than its molecular drivers. Multi-omic technologies now interrogate the disease at complementary scales including bulk profiling, single-cell analysis, and most recently spatial transcriptomics and proteomics. Together, these approaches may enable a shift from conventional clinical classification towards molecularly defined disease endotypes, identifying patient subgroups characterized by distinct immunopathogenic mechanisms rather than by phenotype alone. Kidney-based analyses connect mechanism to outcome and nominate convergent candidate therapeutic axes (among them interferon, IL-23/Th17, GM-CSF and complement pathways), whereas non-invasive readouts remain the least mature layer, urinary data being largely proteomic and urinary transcriptomics essentially lacking. Ultimately, such molecular endotyping could provide the basis for precision medicine in ANCA-GN, in which novel therapies are developed and selected according to the dominant immunopathogenic pathways operating in an individual patient rather than applied uniformly across a heterogeneous disease entity. We synthesize these advances together with the methodological caveats (lesion heterogeneity, retrospective cohorts and the need for prospective validation) that must be ",
+"journal": {
+"iso_abbreviation": "Rheumatology",
+"title": "Rheumatology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "03"
+},
+"authors": [
+{
+"last_name": "Brilland",
+"fore_name": "Benoît",
+"affiliations": [
+", CHU Angers Service de Néphrologie-Dialyse-Transplantation , Angers, France",
+"Univ Angers, Nantes Université, Inserm, CNRS, CRCI2NA, SFR ICAT , Angers, France"
+]
+},
+{
+"last_name": "Krebs",
+"fore_name": "Christian F.",
+"affiliations": [
+"University Medical Center Hamburg-Eppendorf Hamburg Center for Kidney Health (HCKH), , Hamburg, Germany",
+"University Medical Center Hamburg-Eppendorf Hamburg Center for Translational Immunology (HCTI), , Hamburg, Germany",
+"University Medical Center Hamburg-Eppendorf III. Department of Medicine, , Hamburg, Germany"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Des technologies multiomiques analysent la glomérulonéphrite associée aux ANCA pour identifier de nouveaux sous-groupes de patients.",
+"fr_long": "La glomérulonéphrite associée aux ANCA présente un risque élevé d'insuffisance rénale. Le pronostic repose encore sur des critères cliniques et histologiques qui capturent mal les mécanismes moléculaires. Les technologies multi-omiques permettent d'analyser la maladie à différentes échelles complémentaires. Ces approches facilitent le passage vers une classification moléculaire pour mieux identifier les mécanismes immunopathologiques."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.euros.2026.09.012",
+"openalex": "W7242194891"
+},
+"title": "Lenvatinib plus Pembrolizumab Versus Sunitinib in Patients with Advanced Renal Cell Carcinoma with or without Bone Metastases: Analysis of the CLEAR Trial",
+"abstract": "Background In CLEAR, lenvatinib + pembrolizumab improved efficacy versus sunitinib in advanced renal cell carcinoma (aRCC) regardless of the number/site/size of baseline metastases. Objective We expand the comparison and report temporal changes in prognostic risk scores and additional health-related quality of life (HRQoL) data in patients with/without bone metastases. Design, setting, and participants Patients ( N = 1069) were randomized (1:1:1) to daily lenvatinib (20 mg) plus intravenous pembrolizumab (200 mg) Q3W, lenvatinib + everolimus (not reported), or daily sunitinib (50 mg; 4-wk on/2-wk off). Outcome measurements and statistical analysis Kaplan-Meier plots for progression-free survival (PFS)/overall survival (OS) are provided. Tumor response was determined by independent review (per Response Evaluation Criteria in Solid Tumors version 1.1). International Metastatic Renal Cell Carcinoma Database Consortium (IMDC) score changes 6 mo after treatment initiation were analyzed. HRQoL was assessed at baseline, day 1 of each 3-wk cycle and posttreatment. No adjustments for multiple testing/estimation were used. Results and limitations Median PFS with lenvatinib + pembrolizumab/sunitinib was 17.2/5.6 mo (hazard ratio [HR] = 0.50 [95% confidence interval {CI} = 0.33–0.77]) in patients with bone metastases and 27.6/9.9 mo (HR = 0.45 [95% CI = 0.36–0.57]) in patients without bone metastases. Median OS with lenvatinib + pembrolizumab/sunitinib was 36.9/31.5 mo (HR = 0.67 [95% CI",
+"journal": {
+"iso_abbreviation": "European Urology Open Science",
+"title": "European Urology Open Science"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "02"
+},
+"authors": [
+{
+"last_name": "Porta",
+"fore_name": "Camillo",
+"affiliations": [
+"Interdisciplinary Department of Medicine , University of Bari ''A. Moro' ' and Division of Medical Oncology , Policlinico Consorziale di Bari , Bari , Italy;"
+]
+},
+{
+"last_name": "Powles",
+"fore_name": "Thomas",
+"affiliations": [
+"Department of Oncology , The Royal Free NHS Trust , London , UK;"
+]
+},
+{
+"last_name": "Keizman",
+"fore_name": "Daniel",
+"affiliations": [
+"Department of Oncology , Tel-Aviv Sourasky Medical Center , Tel-Aviv , Israel;"
+]
+},
+{
+"last_name": "Procopio",
+"fore_name": "Giuseppe",
+"affiliations": [
+"Department of Medical Oncology , Fondazione IRCCS Istituto Nazionale Tumori Milano , Milan , Italy;"
+]
+},
+{
+"last_name": "Bedke",
+"fore_name": "Jens",
+"affiliations": [
+"Department of Urology and Eva Mayr-Stihl Cancer Center , Klinikum Stuttgart , Stuttgart , Germany;"
+]
+},
+{
+"last_name": "Hutson",
+"fore_name": "Thomas E.",
+"affiliations": [
+"Hematology and Medical Oncology , Texas Tech University Health Science Center School of Medicine , Lubbock , TX , USA;"
+]
+},
+{
+"last_name": "Oudard",
+"fore_name": "Stéphane Marie.",
+"affiliations": [
+"Department of Medical Oncology , Hôpital Européen Georges-Pompidou , University of Paris Cité , Paris , France;"
+]
+},
+{
+"last_name": "Staehler",
+"fore_name": "Michael D.",
+"affiliations": []
+},
+{
+"last_name": "Sabbatini",
+"fore_name": "Roberto",
+"affiliations": []
+},
+{
+"last_name": "Puente",
+"fore_name": "Javier",
+"affiliations": [
+"Medical Oncology Department , Hospital"
+]
+},
+{
+"last_name": "Grünwald",
+"fore_name": "Viktor",
+"affiliations": []
+},
+{
+"last_name": "Melichar",
+"fore_name": "Bohuslav",
+"affiliations": [
+"Department of Oncology , Faculty of Medicine and Dentistry , Palacky ´University , Olomouc , Czech Republic;"
+]
+},
+{
+"last_name": "Vaishampayan",
+"fore_name": "Ulka N.",
+"affiliations": [
+"Rogel Cancer Center , University of Michigan , Ann Arbor , MI , USA;"
+]
+},
+{
+"last_name": "Rha",
+"fore_name": "Sun Young",
+"affiliations": [
+"Yonsei Cancer Center , Yonsei University College of Medicine , Seoul , the Republic of Korea;"
+]
+},
+{
+"last_name": "Takagi",
+"fore_name": "Toshio",
+"affiliations": [
+"Department of Urology , Tokyo Women's Medical University , Tokyo ,"
+]
+},
+{
+"last_name": "Choueiri",
+"fore_name": "Toni K.",
+"affiliations": [
+"Dana-Farber Cancer Institute , Boston , MA , USA;",
+"ent of Medicine , USA;"
+]
+},
+{
+"last_name": "Rodriguez-Lopez",
+"fore_name": "Karla",
+"affiliations": []
+},
+{
+"last_name": "Ren",
+"fore_name": "Min",
+"affiliations": [
+"Biostatistics , Eisai Inc. , Nutley , NJ ,"
+]
+},
+{
+"last_name": "Brown",
+"fore_name": "Ian",
+"affiliations": [
+"Clinical Research , Eisai Ltd. , Hatfield , UK;",
+"Department of Urology , University Hospital of Michael D. Staehler h ,"
+]
+},
+{
+"last_name": "Okpara",
+"fore_name": "Chinyere E.",
+"affiliations": []
+},
+{
+"last_name": "Motzer",
+"fore_name": "Robert John",
+"affiliations": []
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo",
+"immuno",
+"onco"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'association lenvatinib et pembrolizumab est comparée au sunitinib chez des patients atteints d'un cancer du rein avancé.",
+"fr_long": "L'essai CLEAR a montré que l'association lenvatinib plus pembrolizumab améliore l'efficacité par rapport au sunitinib dans le cancer du rein avancé. Les chercheurs étendent ici la comparaison en analysant l'évolution des scores de risque pronostique et la qualité de vie. Des patients ont été randomisés pour recevoir soit l'association, soit le sunitinib. Les résultats mesurent l'impact de ces thérapies selon la présence ou non de métastases osseuses."
+},
+{
+"identifiers": {
+"pmid": "43131506",
+"doi": "10.1200/PO-26-00239"
+},
+"title": "SChISM Study: Circulating Cell-Free DNA Size Profiles as Predictors of Progression in Advanced Carcinoma Treated With Immune Checkpoint Inhibitors.",
+"abstract": "Circulating cell-free DNA (cfDNA) offers a promising noninvasive way to predict resistance to immune checkpoint inhibitors (ICIs), for which robust biomarkers are still lacking. The SChISM (Size CfDNA Immunotherapy Signature Monitoring) proof-of-concept study (ClinicalTrials.gov identifier: NCT05083494) collected baseline plasmatic cfDNA size profiles from 126 ICI-treated advanced carcinomas, quantified using the innovative, patented, and standardized BIABooster device (Adelis). Fragmentome-derived variables and standard clinical variables (including neutrophil-to-lymphocyte ratio) were analyzed for univariable associations with early progression (EP, progression at first imaging) and progression-free survival (PFS). Multivariable analysis was carried through both unsupervised and supervised learning. Twenty-eight variable selection methods combined with 11 models were benchmarked to derive a multivariable predictive model relying on a minimal subset of variables. Higher cfDNA concentration and high quantities of short fragments (160-220 base pairs [bp]) were associated with poor response and reduced PFS, unlike long fragments (>370 bp). The proportion of fragments longer than 1,650 bp exhibited the strongest association, with non-EP odds ratio = 0.28 (95% CI, 0.13 to 0.6) and PFS hazard ratio = 0.44 (95% CI, 0.33 to 0.58). Unsupervised learning identified four patient clusters significantly associated with EP (P = .004, Pearson's chi-square test) and PFS (P = .001, log-rank ",
+"journal": {
+"iso_abbreviation": "JCO Precis Oncol",
+"title": "JCO precision oncology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "03"
+},
+"authors": [
+{
+"last_name": "Nguyen Phuong",
+"fore_name": "Linh",
+"affiliations": [
+"COMPutational Pharmacology and Clinical Oncology, Centre Inria d'Université Côte d'Azur, Marseille, France.",
+"Cancer Research Center of Marseille, Aix Marseille Univ, CNRS, INSERM, Institut Paoli-Calmettes, Marseille, France."
+]
+},
+{
+"last_name": "Fina",
+"fore_name": "Frédéric",
+"affiliations": [
+"ID-Solutions Oncology, Marseille, France."
+]
+},
+{
+"last_name": "Greillier",
+"fore_name": "Laurent",
+"affiliations": [
+"COMPutational Pharmacology and Clinical Oncology, Centre Inria d'Université Côte d'Azur, Marseille, France.",
+"Cancer Research Center of Marseille, Aix Marseille Univ, CNRS, INSERM, Institut Paoli-Calmettes, Marseille, France.",
+"Multidisciplinary Oncology & Therapeutic Innovations Department, Assistance Publique-Hôpitaux de Marseille, Nord Hospital, Aix Marseille Univ, Marseille, France."
+]
+},
+{
+"last_name": "Bakhmach",
+"fore_name": "Anastasiia",
+"affiliations": [
+"COMPutational Pharmacology and Clinical Oncology, Centre Inria d'Université Côte d'Azur, Marseille, France.",
+"Cancer Research Center of Marseille, Aix Marseille Univ, CNRS, INSERM, Institut Paoli-Calmettes, Marseille, France."
+]
+},
+{
+"last_name": "Tomasini",
+"fore_name": "Pascale",
+"affiliations": [
+"Multidisciplinary Oncology & Therapeutic Innovations Department, Assistance Publique-Hôpitaux de Marseille, Nord Hospital, Aix Marseille Univ, Marseille, France."
+]
+},
+{
+"last_name": "Deville",
+"fore_name": "Jean-Laurent",
+"affiliations": [
+"Assistance Publique-Hôpitaux de Marseille, Timone Hospital, Aix Marseille Univ, Marseille, France."
+]
+},
+{
+"last_name": "Zakrajsek",
+"fore_name": "Romain",
+"affiliations": [
+"COMPutational Pharmacology and Clinical Oncology, Centre Inria d'Université Côte d'Azur, Marseille, France.",
+"Cancer Research Center of Marseille, Aix Marseille Univ, CNRS, INSERM, Institut Paoli-Calmettes, Marseille, France."
+]
+},
+{
+"last_name": "Della-Negra",
+"fore_name": "Lucie",
+"affiliations": [
+"COMPutational Pharmacology and Clinical Oncology, Centre Inria d'Université Côte d'Azur, Marseille, France.",
+"Cancer Research Center of Marseille, Aix Marseille Univ, CNRS, INSERM, Institut Paoli-Calmettes, Marseille, France."
+]
+},
+{
+"last_name": "Boutonnet",
+"fore_name": "Audrey",
+"affiliations": [
+"Adelis Technologies, Labège, France."
+]
+},
+{
+"last_name": "Ginot",
+"fore_name": "Frédéric",
+"affiliations": [
+"Adelis Technologies, Labège, France."
+]
+},
+{
+"last_name": "Garcia",
+"fore_name": "Jean-Charles",
+"affiliations": [
+"Adelis Technologies, Labège, France."
+]
+},
+{
+"last_name": "Benzekry",
+"fore_name": "Sébastien",
+"affiliations": [
+"COMPutational Pharmacology and Clinical Oncology, Centre Inria d'Université Côte d'Azur, Marseille, France.",
+"Cancer Research Center of Marseille, Aix Marseille Univ, CNRS, INSERM, Institut Paoli-Calmettes, Marseille, France."
+]
+},
+{
+"last_name": "Salas",
+"fore_name": "Sébastien",
+"affiliations": [
+"COMPutational Pharmacology and Clinical Oncology, Centre Inria d'Université Côte d'Azur, Marseille, France.",
+"Cancer Research Center of Marseille, Aix Marseille Univ, CNRS, INSERM, Institut Paoli-Calmettes, Marseille, France.",
+"Assistance Publique-Hôpitaux de Marseille, Timone Hospital, Aix Marseille Univ, Marseille, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo",
+"immuno",
+"onco"
+],
+"fr": "La taille de l'ADN libre circulant sert à prédire la progression tumorale sous inhibiteurs de points de contrôle immunitaire.",
+"got": "2026-12-04",
+"sources": [
+"PubMed",
+"OpenAlex"
+],
+"fr_long": "L'ADN libre circulant offre une méthode non invasive pour prédire la résistance aux immunothérapies. L'étude SChISM a collecté des profils de taille d'ADN plasmatique chez des patients atteints de carcinomes avancés traités par ces agents. Les échantillons ont été quantifiés à l'aide d'un dispositif standardisé novateur. Les variables issues de ces fragments ont ensuite été analysées pour évaluer leur association avec la progression précoce."
+},
+{
+"identifiers": {
+"pmid": "43129764",
+"doi": "10.1002/jha2.70427",
+"openalex": "W7242167250"
+},
+"title": "The Real‐World Burden of Myelofibrosis and Associated Transfusion Requirement in France",
+"abstract": "Objectives: This study assessed treatment patterns and outcomes for patients with myelofibrosis using real-world healthcare reimbursement data from France from January 2011 to December 2022. Methods: Analyses were performed for the overall myelofibrosis cohort (N = 3667) and for patients who were transfusion-dependent (TD; ≥ 3 RBCTs in 12 consecutive weeks)/transfusion-requiring (TR; ≥ 1 RBCT) (N = 1025) or transfusion-independent (TI; no RBCTs; N = 1832) within one year of myelofibrosis diagnosis. Reported comparisons were descriptive and unadjusted for confounding factors. Results: Delivery of myelofibrosis-specific treatments was low in the first (overall, 69.1%; TD/TR, 64.8%; TI, 71.6%) and second lines (overall, 29.2%; TD/TR, 17.6%; TI, 29.5%). Ruxolitinib was the most common first-line treatment (LOT1) in all groups (51.3%, 52.7% and 52.2% in the overall, TD/TR and TI groups, respectively). Overall, > 50% of patients died, and 59.1% of those without baseline anaemia developed anaemia during follow-up. Transfusion dependence was associated with significantly higher mortality (p < 0.0001; 46.9% in TD/TR group vs. 15.0% in TI group at 2 years) and incidence of acute myeloid leukaemia (p < 0.0001; 19.1% vs. 3.5% respectively at 2 years). Conclusions: These findings support the importance of establishing effective therapeutic strategies to manage anaemia risk and reduce clinical burden. Trial Registration: The authors have confirmed clinical trial registration is not needed ",
+"journal": {
+"iso_abbreviation": "eJHaem",
+"title": "eJHaem"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Slowley",
+"fore_name": "Alexander",
+"affiliations": [
+"Value, Evidence and Outcomes GSK  London UK"
+]
+},
+{
+"last_name": "Pribil",
+"fore_name": "Celine",
+"affiliations": [
+"GSK  Rueil‐Malmaison France"
+]
+},
+{
+"last_name": "Kerbouche",
+"fore_name": "Naima",
+"affiliations": [
+"GSK  Rueil‐Malmaison France"
+]
+},
+{
+"last_name": "Nachbaur",
+"fore_name": "Gaëlle",
+"affiliations": [
+"GSK  Rueil‐Malmaison France"
+]
+},
+{
+"last_name": "Quignot",
+"fore_name": "Nadia",
+"affiliations": [
+"Certara  Paris France"
+]
+},
+{
+"last_name": "Pesce",
+"fore_name": "Giancarlo",
+"affiliations": [
+"Certara  Milan Italy"
+]
+},
+{
+"last_name": "Jiang",
+"fore_name": "Heng",
+"affiliations": [
+"Certara  Paris France"
+]
+},
+{
+"last_name": "Amouzou",
+"fore_name": "Cacylde",
+"affiliations": [
+"GSK  Rueil‐Malmaison France"
+]
+},
+{
+"last_name": "Zhang",
+"fore_name": "Shiyuan",
+"affiliations": [
+"Value, Evidence and Outcomes GSK  Collegeville Pennsylvania USA"
+]
+},
+{
+"last_name": "d'Estrube",
+"fore_name": "Tim",
+"affiliations": [
+"Value, Evidence and Outcomes GSK  London UK"
+]
+},
+{
+"last_name": "Kiladjian",
+"fore_name": "Jean‐Jacques",
+"affiliations": [
+"Hôpital Saint‐Louis  Paris France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Une analyse des données de remboursement en France évalue la charge réelle et les besoins transfusionnels dans la myélofibrose.",
+"fr_long": "L'analyse a examiné les parcours de soins et le recours aux traitements de la myélofibrose à partir de données françaises de santé. La cohorte globale comprenait plus de 3600 patients, répartis selon leur dépendance aux transfusions sanguines. Les comparaisons réalisées étaient descriptives pour refléter la réalité de la prise en charge. Les résultats montrent un faible taux d'utilisation des thérapies spécifiques dès la première année."
+},
+{
+"identifiers": {
+"pmid": "43129765",
+"doi": "10.1002/jha2.70447",
+"openalex": "W7242194180"
+},
+"title": "Histiocytic Infiltration With BRAF V600E Mutation Revealing Clonal Association With Acute Myeloid Leukemia",
+"abstract": "Histiocytosis is a heterogeneous group of diseases classified into five groups since 2016 [ 1 ]. The type L histiocytosis includes Langherans cells histiocytosis, indeterminate cell histiocytosis and the Erdheim-Chester Disease (ECD) and can impact different organs such as the skin, the bones but also the bone marrow (BM). Type L histiocytosis corresponds to clonal disorders, involving mutations in the mitogen-activated protein kinase (MAPK) pathway. The BRAF V600E mutation is present in > 50% in the type L histiocytosis [ 2, 3 ], which probably is at the origin of this disease. Clonal hematopoiesis and myeloproliferative neoplasm are described from 10% to 40% of patients with ECD, [ 4 , 5 ] and some rare cases of acute myeloid leukemia (AML) are also reported, mostly in Langherans cells histiocytosis and in some ECD. A 41-year-old man, with no personal or family history of hemopathy, presented with 2 months of fever, weight loss, and pancytopenia (white blood cells: 2.13 × 10 9 /L; 30% of blast cells; neutrophils: 0.37 × 10 9 /L; hemoglobin: 64 g/L; platelets: 10 × 10 9 /L). BM aspirate showed 30% myeloid blasts whose phenotype was CD34 + CD38-CD123 ± , CD13 ± CD33 ± CD117 + / + f, HLADR ++ , CD36 ± CD71 ± , CD7-CD19-CD56-, MPO ± , CD15 ± and marks of fibrosis. Karyotype was normal. Targeted NGS identified BCOR, DNMT3A, RUNX1, U2AF1 , and BRAF (V600E) mutations (Figure 1 , panel A).",
+"journal": {
+"iso_abbreviation": "eJHaem",
+"title": "eJHaem"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Marsal",
+"fore_name": "Anaëlle",
+"affiliations": [
+"Department of Hematology, Lyon‐Sud Hospital Hospices Civils de Lyon  Lyon France"
+]
+},
+{
+"last_name": "Fossard",
+"fore_name": "Gaëlle",
+"affiliations": [
+"Department of Hematology, Lyon‐Sud Hospital Hospices Civils de Lyon  Lyon France"
+]
+},
+{
+"last_name": "Ducastelle-Leprêtre",
+"fore_name": "Sophie",
+"affiliations": [
+"Department of Hematology, Lyon‐Sud Hospital Hospices Civils de Lyon  Lyon France"
+]
+},
+{
+"last_name": "Fontaine",
+"fore_name": "Juliette",
+"affiliations": [
+"Department of Anatomopathology, Lyon‐Sud Hospital Hospices Civils de Lyon  Lyon France"
+]
+},
+{
+"last_name": "Benhalima",
+"fore_name": "Ilyes",
+"affiliations": [
+"Department of Molecular Biology, Lyon‐Sud Hospital Hospices Civils de Lyon  Lyon France"
+]
+},
+{
+"last_name": "Heiblig",
+"fore_name": "Maël",
+"affiliations": [
+"Department of Hematology, Lyon‐Sud Hospital Hospices Civils de Lyon  Lyon France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Une infiltration histiocytaire porteuse de la mutation BRAF V600E révèle une association clonale avec une leucémie myéloïde aiguë.",
+"fr_long": "L'histiocytose de type L regroupe des affections clonales impliquant souvent des mutations de la voie MAPK. La mutation BRAF V600E est présente dans plus de la moitié de ces cas et constitue l'origine probable de la pathologie. Des hémopathies clonales sont fréquemment décrites chez les patients atteints de la maladie d'Erdheim-Chester. Ce travail rapporte la découverte d'une infiltration histiocytaire révélant ce lien clonal."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1093/ndt/gfag160.085",
+"openalex": "W7242377546"
+},
+"title": "ERA26-RES-637 Proton pump inhibitors reduce upper gastrointestinal bleeding in hemodialysis patients initiating oral anticoagulation: a nationwide registry study",
+"abstract": "Background and aims Patients on hemodialysis are exposed to a high risk of upper gastrointestinal bleeding (UGIB), particularly when they are taking an oral anticoagulant. However, evidence in support of preventive strategies is scarce. Although proton pump inhibitors (PPIs) are widely used in this population, their effectiveness has not been confirmed. Using data from the French national renal epidemiology and information network (REIN) registry nationwide registry of patients undergoing chronic hemodialysis, we emulated a target trial to determine whether or not PPIs reduce the risk of UGIB events in patients who concomitantly initiate a PPI and an oral anticoagulant. Method Data on patients receiving dialysis were extracted from the REIN registry and linked to the French national health database. Adults on hemodialysis having initiated an oral anticoagulant between 1 January 2012 and 31 December 2023 were eligible. Patients were followed up for 12 months or until the first occurrence of any of the following events: the outcome of interest, death, kidney transplantation, discontinuation of hemodialysis, discontinuation of oral anticoagulant therapy, or loss to follow-up. The primary outcome was the occurrence of a first UGIB event, identified through the relevant International Classification of Diseases 10 (ICD-10) hospital discharge diagnosis codes. The risk of UGIB in PPI users versus non-PPI users was calculated using inverse probability of treatment weighting (IPTW) and",
+"journal": {
+"iso_abbreviation": "Nephrology Dialysis Transplantation",
+"title": "Nephrology Dialysis Transplantation"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Laville",
+"fore_name": "Solène M.",
+"affiliations": [
+"Amiens University Hospital, Pharmacology Department , AMIENS, France"
+]
+},
+{
+"last_name": "Couchoud",
+"fore_name": "Cécile",
+"affiliations": [
+"Renal Epidemiology and Information Network (REIN) registry, Agence de la Biomédecine , Saint Denis La Plaine, France"
+]
+},
+{
+"last_name": "Gauchon-Rousseau",
+"fore_name": "Célia",
+"affiliations": [
+"Macon Hospital Centre, Department of dialysis , Macon, France"
+]
+},
+{
+"last_name": "Michel",
+"fore_name": "P.A.",
+"affiliations": [
+"Tenon Hospital (APHP), Department of nephrology and dialysis , Paris, France"
+]
+},
+{
+"last_name": "Choukroun",
+"fore_name": "Gabriel J.",
+"affiliations": [
+"Department of nephrology, dialysis and transplantation, Amiens University Hospital , Amiens, France"
+]
+},
+{
+"last_name": "Liabeuf",
+"fore_name": "Sophie",
+"affiliations": [
+"Amiens University Hospital, Pharmacology Department , AMIENS, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Une étude de registre évalue si les inhibiteurs de la pompe à protons réduisent les saignements digestifs sous anticoagulants en hémodialyse.",
+"fr_long": "Les patients en hémodialyse présentent un risque élevé de saignement gastro-intestinal haut, surtout sous anticoagulant oral. Les stratégies préventives manquent de preuves solides et l'efficacité réelle des inhibiteurs de la pompe à protons restait à confirmer. Les chercheurs ont exploité les données du registre national français REIN pour émuler un essai cible. L'objectif était de déterminer l'effet de ces protecteurs gastriques chez les patients débutant un traitement anticoagulant."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.lpm.2026.104393",
+"openalex": "W7242438177"
+},
+"title": "Innovative multimodal approaches to chronic thromboembolic pulmonary hypertension (CTEPH) management",
+"abstract": "Chronic thromboembolic pulmonary hypertension (CTEPH) is a rare and potentially curable form of pulmonary hypertension resulting from persistent obstruction of the pulmonary arteries by organised thromboembolic material and variable secondary microvascular disease. Over the past two decades, advances in imaging, haemodynamic assessment, interventional techniques, and pulmonary hypertension–targeted medical therapies have profoundly changed the natural history of CTEPH. While pulmonary endarterectomy (PEA) remains the gold-standard treatment for operable CTEPH, balloon pulmonary angioplasty (BPA) and pulmonary hypertension–targeted medical therapy have become essential options for patients with inoperable disease and for those with persistent or recurrent pulmonary hypertension after surgery, providing durable clinical and haemodynamic benefits. Together, these advances have shifted CTEPH management from a single-modality paradigm toward an integrated multimodal approach.",
+"journal": {
+"iso_abbreviation": "La Presse Médicale",
+"title": "La Presse Médicale"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Jevnikar",
+"fore_name": "Mitja",
+"affiliations": [
+"Assistance Publique – Hôpitaux de Paris (AP-HP), Department of Respiratory and Intensive Care Medicine, Pulmonary Hypertension National Referral Center, FHU André Cournand, ERN-LUNG, Bicêtre Hospital, Le Kremlin-Bicêtre, France",
+"INSERM UMR_S 999, Pulmonary Hypertension: Pathophysiology and Novel Therapies, Marie Lannelongue Hospital, Le Plessis-Robinson, France",
+"Université Paris-Saclay, Faculty of Medicine, Le Kremlin-Bicêtre, France"
+]
+},
+{
+"last_name": "Andarelli",
+"fore_name": "J.N.",
+"affiliations": [
+"Department of Radiology, Marie Lannelongue Hospital, Le Plessis-Robinson, France"
+]
+},
+{
+"last_name": "Brénot",
+"fore_name": "Philippe",
+"affiliations": [
+"Department of Radiology, Marie Lannelongue Hospital, Le Plessis-Robinson, France"
+]
+},
+{
+"last_name": "Montani",
+"fore_name": "David",
+"affiliations": [
+"Assistance Publique – Hôpitaux de Paris (AP-HP), Department of Respiratory and Intensive Care Medicine, Pulmonary Hypertension National Referral Center, FHU André Cournand, ERN-LUNG, Bicêtre Hospital, Le Kremlin-Bicêtre, France",
+"INSERM UMR_S 999, Pulmonary Hypertension: Pathophysiology and Novel Therapies, Marie Lannelongue Hospital, Le Plessis-Robinson, France",
+"Université Paris-Saclay, Faculty of Medicine, Le Kremlin-Bicêtre, France"
+]
+},
+{
+"last_name": "Savale",
+"fore_name": "Laurent",
+"affiliations": [
+"Assistance Publique – Hôpitaux de Paris (AP-HP), Department of Respiratory and Intensive Care Medicine, Pulmonary Hypertension National Referral Center, FHU André Cournand, ERN-LUNG, Bicêtre Hospital, Le Kremlin-Bicêtre, France",
+"INSERM UMR_S 999, Pulmonary Hypertension: Pathophysiology and Novel Therapies, Marie Lannelongue Hospital, Le Plessis-Robinson, France",
+"Université Paris-Saclay, Faculty of Medicine, Le Kremlin-Bicêtre, France"
+]
+},
+{
+"last_name": "Dolidon",
+"fore_name": "Samuel",
+"affiliations": [
+"Department of Thoracic and Vascular Surgery and Heart–Lung Transplantation, Marie Lannelongue Hospital, Le Plessis-Robinson, France",
+"INSERM UMR_S 999, Pulmonary Hypertension: Pathophysiology and Novel Therapies, Marie Lannelongue Hospital, Le Plessis-Robinson, France"
+]
+},
+{
+"last_name": "Boucly",
+"fore_name": "Athénaïs",
+"affiliations": [
+"Assistance Publique – Hôpitaux de Paris (AP-HP), Department of Respiratory and Intensive Care Medicine, Pulmonary Hypertension National Referral Center, FHU André Cournand, ERN-LUNG, Bicêtre Hospital, Le Kremlin-Bicêtre, France",
+"INSERM UMR_S 999, Pulmonary Hypertension: Pathophysiology and Novel Therapies, Marie Lannelongue Hospital, Le Plessis-Robinson, France",
+"Université Paris-Saclay, Faculty of Medicine, Le Kremlin-Bicêtre, France"
+]
+},
+{
+"last_name": "Sitbon",
+"fore_name": "Olivier",
+"affiliations": [
+"Assistance Publique – Hôpitaux de Paris (AP-HP), Department of Respiratory and Intensive Care Medicine, Pulmonary Hypertension National Referral Center, FHU André Cournand, ERN-LUNG, Bicêtre Hospital, Le Kremlin-Bicêtre, France",
+"INSERM UMR_S 999, Pulmonary Hypertension: Pathophysiology and Novel Therapies, Marie Lannelongue Hospital, Le Plessis-Robinson, France",
+"Université Paris-Saclay, Faculty of Medicine, Le Kremlin-Bicêtre, France"
+]
+},
+{
+"last_name": "Meyrignac",
+"fore_name": "Olivier",
+"affiliations": [
+"Assistance Publique – Hôpitaux de Paris (AP-HP), Department of Radiology, Bicêtre Hospital, Le Kremlin-Bicêtre, France"
+]
+},
+{
+"last_name": "Mallak",
+"fore_name": "Iyad",
+"affiliations": [
+"Department of Radiology, Marie Lannelongue Hospital, Le Plessis-Robinson, France"
+]
+},
+{
+"last_name": "Mercier",
+"fore_name": "Olaf M",
+"affiliations": [
+"Department of Thoracic and Vascular Surgery and Heart–Lung Transplantation, Marie Lannelongue Hospital, Le Plessis-Robinson, France",
+"INSERM UMR_S 999, Pulmonary Hypertension: Pathophysiology and Novel Therapies, Marie Lannelongue Hospital, Le Plessis-Robinson, France"
+]
+},
+{
+"last_name": "Fadel",
+"fore_name": "Elie",
+"affiliations": [
+"Department of Thoracic and Vascular Surgery and Heart–Lung Transplantation, Marie Lannelongue Hospital, Le Plessis-Robinson, France",
+"INSERM UMR_S 999, Pulmonary Hypertension: Pathophysiology and Novel Therapies, Marie Lannelongue Hospital, Le Plessis-Robinson, France"
+]
+},
+{
+"last_name": "Humbert",
+"fore_name": "Marc J.C.",
+"affiliations": [
+"Assistance Publique – Hôpitaux de Paris (AP-HP), Department of Respiratory and Intensive Care Medicine, Pulmonary Hypertension National Referral Center, FHU André Cournand, ERN-LUNG, Bicêtre Hospital, Le Kremlin-Bicêtre, France",
+"INSERM UMR_S 999, Pulmonary Hypertension: Pathophysiology and Novel Therapies, Marie Lannelongue Hospital, Le Plessis-Robinson, France",
+"Université Paris-Saclay, Faculty of Medicine, Le Kremlin-Bicêtre, France"
+]
+},
+{
+"last_name": "Jaïs",
+"fore_name": "Xavier",
+"affiliations": [
+"Assistance Publique – Hôpitaux de Paris (AP-HP), Department of Respiratory and Intensive Care Medicine, Pulmonary Hypertension National Referral Center, FHU André Cournand, ERN-LUNG, Bicêtre Hospital, Le Kremlin-Bicêtre, France",
+"INSERM UMR_S 999, Pulmonary Hypertension: Pathophysiology and Novel Therapies, Marie Lannelongue Hospital, Le Plessis-Robinson, France",
+"Université Paris-Saclay, Faculty of Medicine, Le Kremlin-Bicêtre, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Des approches multimodales innovantes transforment la prise en charge de l'hypertension artérielle pulmonaire thromboembolique chronique.",
+"fr_long": "Cette affection rare résulte d'une obstruction persistante des artères pulmonaires par du matériel thromboembolique. Les progrès réalisés au cours des deux dernières décennies en imagerie et en pharmacothérapie ont profondément modifié son pronostic. La chirurgie reste le traitement de référence pour les formes opérables. L'angioplastie et les médicaments ciblés constituent désormais des alternatives essentielles pour les autres patients."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.banm.2026.07.017",
+"openalex": "W7242448544"
+},
+"title": "Le complexe Protéine Z/Inhibiteur dépendant de la Protéine Z : acteur ou marqueur de risque vasculaire ?",
+"abstract": "",
+"journal": {
+"iso_abbreviation": "Bulletin de l Académie Nationale de Médecine",
+"title": "Bulletin de l Académie Nationale de Médecine"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Vasse",
+"fore_name": "Marc",
+"affiliations": [
+"Faculté de pharmacie de Paris-Saclay, 17, avenue des Sciences, 91400 Orsay, France",
+"Service de biologie clinique, hôpital Foch, 92150 Suresnes, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "La recherche évalue si le complexe protéine Z et son inhibiteur constitue un marqueur de risque vasculaire.",
+"fr_long": "La recherche analyse le rôle biologique du complexe protéine Z et de son inhibiteur dans l'organisme. Les auteurs explorent son implication potentielle en tant que biomarqueur ou acteur direct des pathologies vasculaires. L'objectif est de clarifier sa pertinence clinique pour mieux évaluer le risque cardiovasculaire. Ces travaux apportent des éléments de compréhension sur les mécanismes physiopathologiques impliqués."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1093/ndt/gfag160.563",
+"openalex": "W7242464352"
+},
+"title": "ERA26-RES-2400 FU-4046, a new AHR antagonist, reverses uremic toxin-driven AhR activation by hemodialysis serum and associated endothelial thrombo-inflammation",
+"abstract": "Background and aims Activation of the aryl hydrocarbon receptor (AhR) by tryptophan-derived uremic toxins that accumulate in patients with chronic kidney disease contributes to vascular dysfunction and thrombosis, which increase cardiovascular complications and compromise the function of hemodialysis vascular access. Mechanistically, serum from hemodialysis patients exhibits a strong AhR activation potential due to elevated circulating levels of these uremic toxins, particularly indoxyl sulfate, which promotes a thrombo-inflammatory phenotype in vascular cells, notably endothelial cells. Consequently, targeting AhR represents a promising therapeutic strategy to reduce the high burden of cardiovascular complications in patients with end-stage kidney disease. FU-4046 was therefore developed as a potent and selective AhR antagonist with physicochemical and pharmacokinetic properties suitable for therapeutic use. In this study, we investigated the in vitro ability of FU-4046 to inhibit AhR activation induced by serum from hemodialysis patients, as well as AhR activation triggered by the indolic uremic toxin indoxyl sulfate in endothelial cells. Method The AhR activation potential of serum from hemodialysis patients was assessed using the third-generation HG2L7.5c1 CALUX (chemically activated luciferase expression) AhR-responsive reporter cell line with and without FU-4046 at concentration of 1 µm, 0.5 µm, and 0.1µm. AhR activation by indoxyl sulfate (200 µm) in cultured human end",
+"journal": {
+"iso_abbreviation": "Nephrology Dialysis Transplantation",
+"title": "Nephrology Dialysis Transplantation"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Burtey",
+"fore_name": "Stéphane",
+"affiliations": [
+"Aix Marseille University, INSERM, INRAE, C2VN , Marseille, France"
+]
+},
+{
+"last_name": "Chermiti",
+"fore_name": "Rania",
+"affiliations": [
+"Aix Marseille University, INSERM, INRAE, C2VN , Marseille, France"
+]
+},
+{
+"last_name": "Dou",
+"fore_name": "Laetitia",
+"affiliations": [
+"Aix Marseille University, INSERM, INRAE, C2VN , Marseille, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Un nouvel antagoniste de l'AhR réduit l'inflammation vasculaire liée aux toxines urémiques chez les patients dialysés.",
+"fr_long": "Les toxines urémiques accumulées en cas d'insuffisance rénale activent le récepteur AhR, provoquant des thromboses vasculaires. Les chercheurs ont analysé l'impact du sérum de patients hémodialysés sur l'activation de ce récepteur. Ils démontrent qu'un nouvel antagoniste de l'AhR parvient à inverser ces mécanismes de thrombo-inflammation endothéliale. Cette approche thérapeutique cible les complications cardiovasculaires associées aux traitements de suppléance rénale."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1093/ndt/gfag160.1346",
+"openalex": "W7242518572"
+},
+"title": "ERA26-RES-2254 Diagnostic tools from a prospective multicenter cohort of peripartum thrombotic microangiopathy syndromes with an exhaustive profiling",
+"abstract": "Background and aims Deciphering the cause of peripartum thrombotic microangiopathy (P-TMA) syndrome, defined on blood parameters, is challenging due to several states potential overlap: preeclamptic variant called hemolysis, elevated liver enzymes, and low platelet syndrome (HELLP), thrombotic thrombocytopenic purpura (TTP), complement-mediated TMA, and/or postpartum hemorrhage (PPH). Method In a prospective French multicenter cohort (2016–2019), 77 women with a severe P-TMA, with thrombopenia <70,000/mm3 were enrolled. A standardized panel included ADAMTS13, sFlt1/PlGF ratio, complement profiling, and genetics. Placental histology was analyzed when available. Results In the cohort, the median age was 33 years, multiple gestation 20%, PPH 37%. No patient had severe ADAMTS13 defining TTP (<10%). Placental histology (32/75) showed vascular malperfusion in 72% of the cases. Postpartum sFlt1/PlGF ≥110 ratio was associated with earlier delivery and lower birthweight but milder maternal hemolysis/coagulopathy and less severe AKI. Ratio ≤38 was associated with greater plasma utilization and persistent hypertension at 3 months. Complement variants, mostly in CFH and CFI genes, were identified in 9% of the cases (7/77) but only one case had a pathogenic CFI variant. Conclusion In addition to usual biological analyses and ADAMTS13 activity measurement, postpartum sFlt1/PlGF measurement and placental pathology collectively can increase diagnosis accuracy and improve counseling in severe",
+"journal": {
+"iso_abbreviation": "Nephrology Dialysis Transplantation",
+"title": "Nephrology Dialysis Transplantation"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Jamme",
+"fore_name": "Matthieu",
+"affiliations": [
+"Imperial College , London, UK"
+]
+},
+{
+"last_name": "Lombardi",
+"fore_name": "Yannis",
+"affiliations": [
+"Sorbonne Universite, Nephrology Department , Paris, France"
+]
+},
+{
+"last_name": "Rigouzzo",
+"fore_name": "Agnès",
+"affiliations": [
+"Sorbonne Universite, Anesthesiology Department, Trousseau Hospital , Paris, France"
+]
+},
+{
+"last_name": "Frémeaux‐Bacchi",
+"fore_name": "Véronique",
+"affiliations": [
+"Assistance Publique Hopitaux de Paris, HEGP, Immunologie , Paris, France"
+]
+},
+{
+"last_name": "Mesnard",
+"fore_name": "Laurent",
+"affiliations": [
+"Sorbonne Universite, Nephrology Department , Paris, France"
+]
+},
+{
+"last_name": "Peltier",
+"fore_name": "Julie",
+"affiliations": [
+"Nephrology and Hemodialysis Department, Fondation Santé des Etudiants de France , Paris ,"
+]
+},
+{
+"last_name": "Rincon",
+"fore_name": "Yosu Luque",
+"affiliations": [
+"Sorbonne Universite, Nephrology Department , Paris, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Une cohorte multicentrique analyse les outils diagnostiques des syndromes de microangiopathie thrombotique du peripartum.",
+"fr_long": "Le diagnostic différentiel des microangiopathies thrombotiques du peripartum reste difficile en raison du chevauchement de plusieurs pathologies obstétricales. Une cohorte française prospective a inclus 77 femmes présentant une forme sévère avec thrombopénie marquée. Les cliniciens ont appliqué un profilage standardisé incluant des marqueurs biologiques, du complément et de la génétique. L'analyse permet de mieux caractériser ces profils complexes pour améliorer la prise en charge clinique."
+},
+{
+"identifiers": {
+"pmid": "43128329",
+"doi": "10.1016/j.lanprc.2026.100210"
+},
+"title": "Global, regional, and national type 1 diabetes burden: a systematic analysis of the Global Burden of Disease Study 2023.",
+"abstract": "To obtain an overview of the global burden of type 1 diabetes, we estimated incidence, prevalence, mortality, and disability-adjusted life-years (DALYs) from 1990 to 2023 across sex-age groups, using the Global Burden of Diseases, Injuries, and Risk Factors Study (GBD) 2023 framework. GBD 2023 assessed 204 countries and territories. The Cause of Death Ensemble model estimated deaths due to type 1 diabetes based on vital registration data from 135 countries. A new Bayesian meta-regression modelling tool (DisMod-AT) was used to estimate incidence and prevalence, incorporating sources from 67 countries. Using mortality, the prevalence of sequelae, standard life expectancy, and disability weights, we calculated years of life lost (YLLs) and years lived with disability (YLDs) and summed them to obtain DALYs. A total of 8·56 million (95% uncertainty interval [UI] 7·36-10·0) people were living with type 1 diabetes in 2023, of whom 3·58 million (3·21-4·05) lived in high-income countries. More than half of the new cases were in individuals aged 20 years and older. Age-standardised incidence increased by 75·6% (28·5-171·1) in the high-income super-region from 1990 to 2023, with non-significant rises of 17-58% in four additional super-regions: north Africa and the Middle East; sub-Saharan Africa; southeast Asia, east Asia and Oceania; and central Europe, eastern Europe and central Asia. Over the same period, global age-standardised mortality decreased by 28·2% (4·6-43·2), with significa",
+"journal": {
+"iso_abbreviation": "Lancet Prim Care",
+"title": "The Lancet. Primary care"
+},
+"publication_date": {
+"year": "2026",
+"month": "11",
+"day": "1"
+},
+"authors": [],
+"source": "PubMed",
+"themes": [
+"athero"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed"
+],
+"fr": "Une analyse systématique mondiale évalue la charge globale et régionale du diabète de type 1 de 1990 à 2023.",
+"fr_long": "La charge mondiale du diabète de type 1 a été estimée en analysant l'incidence, la prévalence et la mortalité entre 1990 et 2023. L'étude exploite le cadre méthodologique de l'étude sur la charge mondiale de morbidité dans 204 pays et territoires. Des modèles statistiques et des outils de méta-régression ont permis de traiter les données de mortalité et d'enregistrement. Les résultats offrent une cartographie précise de l'évolution de cette pathologie à l'échelle internationale."
+},
+{
+"identifiers": {
+"pmid": "43133525",
+"doi": "10.1186/s12964-026-03143-0"
+},
+"title": "HIF1α as a central regulator in pulmonary fibrosis: a potential therapeutic target?",
+"abstract": "Pulmonary fibrosis represents a group of chronic disorders characterized by chronic fibrotic remodeling with limited therapeutic options. Despite heterogeneous etiologies, these disorders share convergent pathogenic mechanisms driven by persistent hypoxia within the fibrotic lung microenvironment. Hypoxia-inducible factor 1α (HIF1α) emerges as a central molecular integrator linking hypoxic stress to fibroblast activation, metabolic reprogramming, vascular dysfunction and chronic inflammation. In this review, we synthesize current mechanistic and disease-specific evidence supporting a pivotal role for HIF1α in pulmonary fibrosis. We describe how HIF1α orchestrates maladaptive repair responses across epithelial, endothelial, mesenchymal and immune cells, thereby sustaining self-amplifying profibrotic circuits. We further highlight how HIF1α activation, while context-dependent, represents a recurrent feature across distinct fibrotic lung diseases. Finally, we discuss current and emerging therapeutic strategies targeting HIF1α or its downstream pathways, emphasizing both their antifibrotic potential and challenges inherent to modulating hypoxia-responsive signaling in fibrotic lung diseases. Together, this review positions HIF1α as a unifying yet nuanced therapeutic target in pulmonary fibrosis.",
+"journal": {
+"iso_abbreviation": "Cell Commun Signal",
+"title": "Cell communication and signaling : CCS"
+},
+"publication_date": {
+"year": "2026",
+"month": "9",
+"day": "14"
+},
+"authors": [
+{
+"last_name": "Reytier",
+"fore_name": "Charlotte",
+"affiliations": [
+"Department of Immunology, Aix Marseille Univ, APHM, INSERM, INRAE, C2VN, Timone Hospital, Biogénopôle, Marseille, France. reytier.charlotte@gmail.com.",
+"Aix-Marseille Univ, INSERM1263, INRAE1260, C2VN, Marseille, France. reytier.charlotte@gmail.com."
+]
+},
+{
+"last_name": "Bermudez",
+"fore_name": "Julien",
+"affiliations": [
+"Department of Respiratory Medicine, Aix Marseille Univ, APHM, INSERM, INRAE, C2VN, North Hospital, Marseille, France."
+]
+},
+{
+"last_name": "de Pinho",
+"fore_name": "Quentin Gomes",
+"affiliations": [
+"Aix-Marseille Univ, INSERM1263, INRAE1260, C2VN, Marseille, France.",
+"Department of Internal Medicine, Aix Marseille Univ, APHM, INSERM, INRAE, C2VN, North Hospital, Marseille, France."
+]
+},
+{
+"last_name": "Heim",
+"fore_name": "Xavier",
+"affiliations": [
+"Department of Immunology, Aix Marseille Univ, APHM, INSERM, INRAE, C2VN, Timone Hospital, Biogénopôle, Marseille, France.",
+"Aix-Marseille Univ, INSERM1263, INRAE1260, C2VN, Marseille, France."
+]
+},
+{
+"last_name": "Joshkon",
+"fore_name": "Ahmad",
+"affiliations": [
+"Massalia Therapeutics, Marseille, France."
+]
+},
+{
+"last_name": "Zoaiter",
+"fore_name": "Malak",
+"affiliations": [
+"Aix-Marseille Univ, INSERM1263, INRAE1260, C2VN, Marseille, France."
+]
+},
+{
+"last_name": "Firoaguer",
+"fore_name": "Isaure",
+"affiliations": [
+"Aix-Marseille Univ, INSERM1263, INRAE1260, C2VN, Marseille, France."
+]
+},
+{
+"last_name": "Leroyer",
+"fore_name": "Aurelie",
+"affiliations": [
+"Aix-Marseille Univ, INSERM1263, INRAE1260, C2VN, Marseille, France."
+]
+},
+{
+"last_name": "Blot-Chabaud",
+"fore_name": "Marcel",
+"affiliations": [
+"Aix-Marseille Univ, INSERM1263, INRAE1260, C2VN, Marseille, France.",
+"Massalia Therapeutics, Marseille, France."
+]
+},
+{
+"last_name": "Bardin",
+"fore_name": "Nathalie",
+"affiliations": [
+"Department of Immunology, Aix Marseille Univ, APHM, INSERM, INRAE, C2VN, Timone Hospital, Biogénopôle, Marseille, France.",
+"Aix-Marseille Univ, INSERM1263, INRAE1260, C2VN, Marseille, France.",
+"Massalia Therapeutics, Marseille, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"athero"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed"
+],
+"fr": "La revue évalue le rôle central de HIF1α dans la fibrose pulmonaire comme cible thérapeutique potentielle.",
+"fr_long": "Les fibroses pulmonaires partagent des mécanismes pathogéniques convergents liés à l'hypoxie chronique au sein du micro-environnement tissulaire. Le facteur inductible par l'hypoxie HIF1α intègre ces stress hypoxiques pour activer les fibroblastes et l'inflammation. Les auteurs synthétisent les preuves mécanistiques soutenant un rôle pivot de cette protéine dans le remodelage fibrotique. L'identification de cette cible ouvre des perspectives thérapeutiques pour des pathologies aux options limitées."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1093/bioadv/vbag365",
+"openalex": "W7162802301"
+},
+"title": "mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol",
+"abstract": "Motivation The proto-Open Knowledge network is an NSF program to connect dozens of domain-specific knowledge graphs. However, graphs differ in their architechture (rdf vs. property graphs) making querying across graphs challenging. Results MCP Server Proto-OKN (mcp-proto-okn) is a Python-based Model Context Protocol server that enables AI assistants to discover, inspect, query and integrate scientific knowledge graphs through natural language. The server provides graph routing, schema inspection, SPARQL execution, ontology expansion, multi-graph querying, and transcript generation, lowering the barrier to cross-domain knowledge graph analysis for biomedical and scientific users. Availability and Implementation mcp-proto-okn is implemented in Python using the FastMCP framework and is available at https://github.com/sbl-sdsc/mcp-proto-okn. Documentation, client configuration instructions, and example analysis transcripts are provided in the GitHub repository. The benchmark harness, all corpora, and every recorded episode, including each prompt, tool call, submitted answer, timing and cost, are available at https://github.com/sbl-sdsc/mcp-proto-okn-benchmark",
+"journal": {
+"iso_abbreviation": "Bioinformatics Advances",
+"title": "Bioinformatics Advances"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "02"
+},
+"authors": [
+{
+"last_name": "Rose",
+"fore_name": "Peter W.",
+"affiliations": [
+"University of California San Diego San Diego Supercomputer Center, , La Jolla, CA 92093, USA"
+]
+},
+{
+"last_name": "Good",
+"fore_name": "Benjamin M.",
+"affiliations": [
+"The Scripps Research Institute , La Jolla, CA 92037, USA"
+]
+},
+{
+"last_name": "Saravia-Butler",
+"fore_name": "Amanda",
+"affiliations": [
+"NASA Ames Research Center Amentum, Space Biosciences Division, , Moffett Field, CA 94035, USA"
+]
+},
+{
+"last_name": "Nelson",
+"fore_name": "Charlotte",
+"affiliations": [
+"Mate Bioservices , Redwood City, CA 94065, USA"
+]
+},
+{
+"last_name": "Balhoff",
+"fore_name": "James P.",
+"affiliations": [
+"University of North Carolina at Chapel Hill Renaissance Computing Institute, , Chapel Hill, NC 27517, USA"
+]
+},
+{
+"last_name": "Kebede",
+"fore_name": "Yaphet",
+"affiliations": [
+"University of North Carolina at Chapel Hill Renaissance Computing Institute, , Chapel Hill, NC 27517, USA"
+]
+},
+{
+"last_name": "Whetzel",
+"fore_name": "Patricia L.",
+"affiliations": [
+"The Scripps Research Institute , La Jolla, CA 92037, USA"
+]
+},
+{
+"last_name": "Bizon",
+"fore_name": "Christopher",
+"affiliations": [
+"University of North Carolina at Chapel Hill Renaissance Computing Institute, , Chapel Hill, NC 27517, USA"
+]
+},
+{
+"last_name": "Su",
+"fore_name": "Andrew I.",
+"affiliations": [
+"The Scripps Research Institute , La Jolla, CA 92037, USA"
+]
+},
+{
+"last_name": "Baranzini",
+"fore_name": "Sergio E.",
+"affiliations": [
+"Weill Institute for Neurosciences, Department of Neurology, University of California San Francisco , San Francisco, CA 94158, USA"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"athero"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Un serveur basé sur l'intelligence artificielle permet l'accès en langage naturel aux graphes de connaissances scientifiques.",
+"fr_long": "L'interrogation de multiples graphes de connaissances biomédicales s'avère difficile en raison de la diversité de leurs architectures informatiques. Les concepteurs ont développé le serveur MCP Server Proto-OKN en Python pour connecter ces bases de données. L'outil permet aux assistants IA d'exécuter des requêtes et d'inspecter les schémas via le langage naturel. Cette solution facilite l'analyse transversale des données scientifiques pour les utilisateurs."
+},
+{
+"identifiers": {
+"pmid": "43132035",
+"doi": "10.1016/j.xcrm.2026.103194"
+},
+"title": "Gene dosage effects and tumor-immune co-evolution shape resistance to immune checkpoint blockade in melanoma.",
+"abstract": "The interplay between genomic, transcriptional, and microenvironmental features driving resistance to immune checkpoint blockade (ICB) remains poorly understood, in part because clone-level behaviors are difficult to resolve in patient tumors, where transcriptional plasticity and genetic alterations are tightly entangled. We perform multi-omic profiling, including single-nucleus RNA, T cell receptor, and whole-genome sequencing, of 42 biopsies from 34 patients with metastatic melanoma. Using Bayesian integrative models, we identify recurring features of ICB-sensitive and resistant clones, and characterize gene dosage effects on transcriptional output, to understand genetic and non-genetic bases for plasticity. We also uncover evolution of malignant and immune cells with ICB, capturing clinically relevant shifts in T cell and macrophage states over time. Co-evolving crosstalk among compartments defines clone-specific immune-evasion circuits, including CD58-CD2 axis erosion. This study provides a unified framework for disentangling intra- and inter-cellular genotype-phenotype interactions, suggesting that evolving immune dysfunction may ensue following prolonged ICB.",
+"journal": {
+"iso_abbreviation": "Cell Rep Med",
+"title": "Cell reports. Medicine"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "03"
+},
+"authors": [
+{
+"last_name": "Fan",
+"fore_name": "Joy Linyue",
+"affiliations": [
+"Department of Biomedical Engineering, Columbia University, New York, NY, USA; Irving Institute for Cancer Dynamics, Columbia University, New York, NY, USA."
+]
+},
+{
+"last_name": "Hoffer-Hawlik",
+"fore_name": "Kevin",
+"affiliations": [
+"Department of Biomedical Engineering, Columbia University, New York, NY, USA; Irving Institute for Cancer Dynamics, Columbia University, New York, NY, USA."
+]
+},
+{
+"last_name": "Melms",
+"fore_name": "Johannes C",
+"affiliations": [
+"Department of Medicine, Division of Hematology & Oncology, Columbia University Irving Medical Center, New York, NY, USA; Columbia Center for Translational Immunology, Columbia University Irving Medical Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Biermann",
+"fore_name": "Jana",
+"affiliations": [
+"Department of Medicine, Division of Hematology & Oncology, Columbia University Irving Medical Center, New York, NY, USA; Columbia Center for Translational Immunology, Columbia University Irving Medical Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Zhang",
+"fore_name": "Mingxuan",
+"affiliations": [
+"Irving Institute for Cancer Dynamics, Columbia University, New York, NY, USA; Department of Systems Biology, Columbia University Irving Medical Center, New York, NY, USA; Department of Molecular Pharmacology and Therapeutics, Columbia University Irving Medical Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Myers",
+"fore_name": "Joshua",
+"affiliations": [
+"Department of Biomedical Engineering, Columbia University, New York, NY, USA; Irving Institute for Cancer Dynamics, Columbia University, New York, NY, USA."
+]
+},
+{
+"last_name": "Kevlishvili",
+"fore_name": "Sopho",
+"affiliations": [
+"Department of Biomedical Engineering, Columbia University, New York, NY, USA; Irving Institute for Cancer Dynamics, Columbia University, New York, NY, USA; Department of Computer Science, Columbia University, New York, NY, USA."
+]
+},
+{
+"last_name": "Roy",
+"fore_name": "Severine",
+"affiliations": [
+"Department of Medical Oncology, Gustave Roussy and Paris-Saclay University, Villejuif, France."
+]
+},
+{
+"last_name": "Moya-Plana",
+"fore_name": "Antoine",
+"affiliations": [
+"Department of Medical Oncology, Gustave Roussy and Paris-Saclay University, Villejuif, France."
+]
+},
+{
+"last_name": "Tagore",
+"fore_name": "Somnath",
+"affiliations": [
+"Department of Medicine, Division of Hematology & Oncology, Columbia University Irving Medical Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Amin",
+"fore_name": "Amit Dipak",
+"affiliations": [
+"Department of Medicine, Division of Hematology & Oncology, Columbia University Irving Medical Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Caprio",
+"fore_name": "Lindsay A",
+"affiliations": [
+"Department of Medicine, Division of Hematology & Oncology, Columbia University Irving Medical Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Walsh",
+"fore_name": "Zachary H",
+"affiliations": [
+"Department of Medicine, Division of Hematology & Oncology, Columbia University Irving Medical Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Couts",
+"fore_name": "Kasey",
+"affiliations": [
+"University of Colorado Anschutz Medical Campus, Aurora, CO, USA."
+]
+},
+{
+"last_name": "Ribas",
+"fore_name": "Antoni",
+"affiliations": [
+"Department of Medicine, Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, CA, USA."
+]
+},
+{
+"last_name": "Shah",
+"fore_name": "Parin",
+"affiliations": [
+"Department of Medicine, Division of Hematology & Oncology, Columbia University Irving Medical Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Robert",
+"fore_name": "Caroline",
+"affiliations": [
+"Department of Medical Oncology, Gustave Roussy and Paris-Saclay University, Villejuif, France. Electronic address: caroline.robert@gustaveroussy.fr."
+]
+},
+{
+"last_name": "Azizi",
+"fore_name": "Elham",
+"affiliations": [
+"Department of Biomedical Engineering, Columbia University, New York, NY, USA; Irving Institute for Cancer Dynamics, Columbia University, New York, NY, USA; Department of Computer Science, Columbia University, New York, NY, USA; Data Science Institute, Columbia University, New York, NY, USA; Herbert Irving Comprehensive Cancer Center, Columbia University, New York, NY, USA. Electronic address: elham@azizilab.com."
+]
+},
+{
+"last_name": "Izar",
+"fore_name": "Benjamin",
+"affiliations": [
+"Department of Medicine, Division of Hematology & Oncology, Columbia University Irving Medical Center, New York, NY, USA; Columbia Center for Translational Immunology, Columbia University Irving Medical Center, New York, NY, USA; Herbert Irving Comprehensive Cancer Center, Columbia University, New York, NY, USA; Program for Mathematical Genomics, Columbia University, New York, NY, USA. Electronic address: bi2175@cumc.columbia.edu."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed"
+],
+"fr": "Le profilage multi-omique de tumeurs de mélanome analyse les mécanismes de résistance aux immunothérapies.",
+"fr_long": "Les facteurs génomiques et transcriptomiques favorisant la résistance aux inhibiteurs de points de contrôle immunitaires restent mal compris. Les chercheurs ont réalisé un profilage multi-omique de 42 biopsies issues de patients atteints de mélanome métastatique. En combinant le séquençage et des modèles bayésiens, ils identifient les caractéristiques des clones cellulaires sensibles ou résistants. L'analyse met en lumière les effets de dosage génique impliqués dans ces échappements thérapeutiques."
+},
+{
+"identifiers": {
+"pmid": "43131761",
+"doi": "10.1016/j.ejca.2026.118210"
+},
+"title": "Real-world management and outcomes of patients with unresectable cutaneous squamous cell carcinoma treated with systemic therapy: Insights from the French CAREPI Study Group.",
+"abstract": "Although anti-programmed-death-(ligand)-1 (anti-PD-(L)1) therapies are approved for advanced cutaneous squamous cell carcinoma (aCSCC), real-world evidence on treatment patterns, outcomes and prognostic factors remains limited. To assess the real-world efficacy and safety of aCSCC therapies according to treatment type (anti-PD-(L)1 vs non-anti-PD-(L)1) and identify predictive factors of survival. This retrospective-prospective multicenter French study included patients with unresectable locally advanced or metastatic CSCC receiving first-line systemic therapy. Survival outcomes were assessed using the Kaplan-Meier method and Cox models. Among 662 patients (median age, 82 years), 74% were men, 77% had head and neck (HN) primary tumours, 30% had performance status (PS) ≥ 2 and 25% were immunocompromised. Most received first line anti-PD-(L)1 therapy (n = 584) whereas 78 received anti-EGFR therapy and/or chemotherapy; the latter group included more transplant recipients (38% vs 3%). Overall response rates were similar between treatment groups (50.5% vs 41.0%, p = 0.209) while median duration of response was longer with PD-(L)1 (23 vs. 9 months, p = 0.046). Overall, median progression-free survival (PFS) and overall survival (OS) were 11 and 24 months. Non-HN primary tumors, PS≥ 2, and immunocompromised status independently predicted poorer PFS/OS. Anti-PD-(L)1 therapy improved PFS, while age≥ 82years predicted worse OS. Only 59% of patients with progression received second-line ",
+"journal": {
+"iso_abbreviation": "Eur J Cancer",
+"title": "European journal of cancer (Oxford, England : 1990)"
+},
+"publication_date": {
+"year": "2026",
+"month": "11",
+"day": "30"
+},
+"authors": [
+{
+"last_name": "Tzoumpa",
+"fore_name": "Sofia",
+"affiliations": [
+"Department of Dermatology, Avicenne University Hospital, AP-HP, University Paris Sorbonne Nord, Bobigny, France; Université Paris Cité, Inserm, HealthFex, Paris F-75006, France."
+]
+},
+{
+"last_name": "Leroy",
+"fore_name": "Maxime",
+"affiliations": [
+"Biostatistics Department, Lille University Hospital, CHU Lille, Lille, France."
+]
+},
+{
+"last_name": "Scheer",
+"fore_name": "Isabelle",
+"affiliations": [
+"Department of Dermatology, Avicenne University Hospital, AP-HP, University Paris Sorbonne Nord, Bobigny, France."
+]
+},
+{
+"last_name": "Quereux",
+"fore_name": "Gaëlle",
+"affiliations": [
+"Nantes University, Nantes University Hospital, Department of Dermatology, CIC 1413, Inserm UMR 1302/EMR6001 INCIT, Nantes, France."
+]
+},
+{
+"last_name": "Jeudy",
+"fore_name": "Géraldine",
+"affiliations": [
+"Department of Dermatology, Dijon University Hospital, Dijon, France."
+]
+},
+{
+"last_name": "Zehou",
+"fore_name": "Ouidad",
+"affiliations": [
+"Department of Dermatology, Henri-Mondor University Hospital, AP-HP, Créteil, France."
+]
+},
+{
+"last_name": "Beylot-Barry",
+"fore_name": "Marie",
+"affiliations": [
+"Department of Dermatology, Bordeaux University Hospital, Inserm 1312, Bordeaux, France."
+]
+},
+{
+"last_name": "Gaudy-Marqueste",
+"fore_name": "Caroline",
+"affiliations": [
+"Aix-Marseille University, AP-HM, Dermatology and skin cancer department, La Timone Hospital, Marseille, France."
+]
+},
+{
+"last_name": "Montaudié",
+"fore_name": "Henri",
+"affiliations": [
+"Department of Dermatology, Nice University Hospital, Archet Hospital, Nice, France."
+]
+},
+{
+"last_name": "Amini-Adle",
+"fore_name": "Mona",
+"affiliations": [
+"Department of Onco-Dermatology, Léon Bérard Center, Lyon, France."
+]
+},
+{
+"last_name": "Dereure",
+"fore_name": "Olivier",
+"affiliations": [
+"Department of Dermatology, Saint-Eloi University Hospital, INSERM UI1058, University of Montpellier, Montpellier, France."
+]
+},
+{
+"last_name": "Peuvrel",
+"fore_name": "Lucie",
+"affiliations": [
+"Department of Onco-Dermatology, ICO, Saint-Herblain, France."
+]
+},
+{
+"last_name": "Grange",
+"fore_name": "Florent",
+"affiliations": [
+"Department of Dermatology, Valence University Hospital, Valence, France."
+]
+},
+{
+"last_name": "Mansard",
+"fore_name": "Sandrine",
+"affiliations": [
+"Department of Dermatology, Clermond-Ferrand University Hospital, Clermont-Ferrand, France."
+]
+},
+{
+"last_name": "Granel-Brocard",
+"fore_name": "Florence",
+"affiliations": [
+"Department of Dermatology, Nancy Hospital, Nancy, France."
+]
+},
+{
+"last_name": "Aubin",
+"fore_name": "François",
+"affiliations": [
+"Department of Dermatology, Besançon University Hospital, Marie et Louis Pasteur University, Inserm 1098, Besançon, France."
+]
+},
+{
+"last_name": "Marchand",
+"fore_name": "Antoine",
+"affiliations": [
+"Department of Dermatology, Orléans University Hospital, Orléans, France."
+]
+},
+{
+"last_name": "Duval-Modeste",
+"fore_name": "Anne-Bénédicte",
+"affiliations": [
+"Department of Dermatology, Rouen University Hospital, Rouen, France."
+]
+},
+{
+"last_name": "Bens",
+"fore_name": "Guido",
+"affiliations": [
+"Department of Dermatology, Blois University Hospital, Blois, France."
+]
+},
+{
+"last_name": "Beneton",
+"fore_name": "Nathalie",
+"affiliations": [
+"Department of Dermatology, Le Mans University Hospital, Le Mans, France."
+]
+},
+{
+"last_name": "Lebbé",
+"fore_name": "Céleste",
+"affiliations": [
+"Department of Dermatology, Saint-Louis University Hospital, AP-HP, Paris, France."
+]
+},
+{
+"last_name": "Mortier",
+"fore_name": "Laurent",
+"affiliations": [
+"Department of Dermatology, Lille University Hospital, Lille, France."
+]
+},
+{
+"last_name": "Maubec",
+"fore_name": "Eve",
+"affiliations": [
+"Department of Dermatology, Avicenne University Hospital, AP-HP, University Paris Sorbonne Nord, Bobigny, France; Université Paris Cité, Inserm, HealthFex, Paris F-75006, France. Electronic address: eve.maubec@aphp.fr."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno",
+"onco"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed",
+"OpenAlex"
+],
+"fr": "Une étude française évalue en vie réelle l'efficacité des traitements systémiques du carcinome épidermoïde cutané avancé.",
+"fr_long": "Les données en vie réelle concernant la prise en charge des carcinomes épidermoïdes cutanés non résécables restent limitées malgré l'arrivée des immunothérapies. Cette étude française rétrospective et prospective multicentrique a inclus 662 patients recevant une thérapie systémique de première ligne. Les auteurs ont analysé la survie globale selon le type de traitement administré et identifié des facteurs pronostiques. Ces résultats précisent les bénéfices cliniques observés dans une cohorte de patients âgés."
+},
+{
+"identifiers": {
+"pmid": "43128204",
+"doi": "10.3324/haematol.2026.301540",
+"openalex": "W7242446971"
+},
+"title": "Real-world study of 7035 autologous and 1744 allogeneic stem cell transplantations for follicular lymphoma: a report from the Lymphoma Working Party of the European Society for Blood and Marrow Transplantation",
+"abstract": "",
+"journal": {
+"iso_abbreviation": "Haematologica",
+"title": "Haematologica"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "03"
+},
+"authors": [
+{
+"last_name": "Serroukh",
+"fore_name": "Yasmina I. M.",
+"affiliations": [
+"Erasmus MC Cancer Institute, University Medical Center Rotterdam, Department of Hematology, Rotterdam. y.serroukh@erasmusmc.nl"
+]
+},
+{
+"last_name": "Fekom",
+"fore_name": "Mathilde",
+"affiliations": [
+"European Bone Marrow Transplantation Lymphoma Working Party, Paris"
+]
+},
+{
+"last_name": "Khvedelidze",
+"fore_name": "Irma",
+"affiliations": [
+"European Bone Marrow Transplantation Lymphoma Working Party, Paris"
+]
+},
+{
+"last_name": "Carpenter",
+"fore_name": "Ben",
+"affiliations": [
+"University College London Hospital, London"
+]
+},
+{
+"last_name": "Ghesquières",
+"fore_name": "Hervé",
+"affiliations": [
+"Hospices Civils de Lyon, Lyon"
+]
+},
+{
+"last_name": "Gabellier",
+"fore_name": "Ludovic",
+"affiliations": [
+"CHU Montpellier, Montpellier"
+]
+},
+{
+"last_name": "Bay",
+"fore_name": "Jacques‐Olivier",
+"affiliations": [
+"CHU ESTAING, Clermont-Ferrand"
+]
+},
+{
+"last_name": "Devillier",
+"fore_name": "Raynier",
+"affiliations": [
+"Aix-Marseille Univ, Institut Paoli-Calmettes, Marseille"
+]
+},
+{
+"last_name": "Musso",
+"fore_name": "Maurizio",
+"affiliations": [
+"Ospedale La Maddalena, Palermo"
+]
+},
+{
+"last_name": "Chevallier",
+"fore_name": "Patrice",
+"affiliations": [
+"CHU Nantes, Nantes"
+]
+},
+{
+"last_name": "Forcade",
+"fore_name": "Édouard",
+"affiliations": [
+"CHU Bordeaux, Pessac"
+]
+},
+{
+"last_name": "Huynh",
+"fore_name": "Anne",
+"affiliations": [
+"CHU - Institut Universitaire du Cancer Toulouse, Toulouse"
+]
+},
+{
+"last_name": "Peniket",
+"fore_name": "Andy",
+"affiliations": [
+"Oxford Radcliffe, Oxford"
+]
+},
+{
+"last_name": "Trněný",
+"fore_name": "Marek",
+"affiliations": [
+"Charles University Hospital, Prague"
+]
+},
+{
+"last_name": "Bacon",
+"fore_name": "Christopher Laurence",
+"affiliations": [
+"Hope Directorate St James's hospital, Dublin"
+]
+},
+{
+"last_name": "Paneesha",
+"fore_name": "Shankara",
+"affiliations": [
+"Birmingham Centre for Cellular Therapy and Transplant, Birmingham"
+]
+},
+{
+"last_name": "Clark",
+"fore_name": "Andrew",
+"affiliations": [
+"Glasgow Royal Infirmary, London"
+]
+},
+{
+"last_name": "Collin",
+"fore_name": "Matthew P.",
+"affiliations": [
+"Royal Victoria Infirmary, Newcastle"
+]
+},
+{
+"last_name": "Gedde‐Dahl",
+"fore_name": "Tobias",
+"affiliations": [
+"Oslo University Hospital, Rikshospitalet, Oslo"
+]
+},
+{
+"last_name": "McDonald",
+"fore_name": "Andrew",
+"affiliations": [
+"Alberts cellular therapy, Pretoria"
+]
+},
+{
+"last_name": "Kyriakou",
+"fore_name": "Charalampia A.",
+"affiliations": [
+"University College London Hospital, London"
+]
+},
+{
+"last_name": "Saidy",
+"fore_name": "Anna Ossami",
+"affiliations": [
+"Helios Klinikum Berlin-Buch, Berlin"
+]
+},
+{
+"last_name": "Glaß",
+"fore_name": "Bertram",
+"affiliations": [
+"Helios Klinikum Berlin-Buch, Berlin"
+]
+},
+{
+"last_name": "Castagna",
+"fore_name": "Luca",
+"affiliations": [
+"AOR Villa Sofia Cervello, Palermo"
+]
+},
+{
+"last_name": "Montoto",
+"fore_name": "Silvia",
+"affiliations": [
+"St Bartholomew's Hospital, Barts Health NHS Trust, London"
+]
+},
+{
+"last_name": "Bazarbachi",
+"fore_name": "Ali A.",
+"affiliations": [
+"Bone Marrow Transplantation Program, Department of Internal Medicine, American University of Beirut, Beirut"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"immuno",
+"bio"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Analyse en vie réelle de plus de 8700 greffes de cellules souches pour lymphome folliculaire.",
+"fr_long": "La recherche analyse les données de plus de sept mille greffes autologues et de dix-sept cents greffes allogéniques de cellules souches. Les auteurs évaluent les résultats de ces interventions pour le traitement du lymphome folliculaire en situation réelle. Le rapport provient du groupe de travail sur les lymphomes de la Société européenne de greffe de moelle osseuse. Ces travaux permettent de mieux comprendre l'efficacité de ces greffes à grande échelle."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.bioactmat.2026.09.031",
+"openalex": "W7242190034"
+},
+"title": "Liposomes in the clinic: Potential for treating Alzheimer's disease",
+"abstract": "Liposomes represent one of the most promising nanosystems for brain-targeted drug delivery, owing to their high biocompatibility with biological membranes, structural versatility, and capacity to encapsulate a broad range of therapeutic compounds. Although they have been extensively investigated in preclinical research, particularly within the oncology field, the clinical patent landscape reveals a notable imbalance across other therapeutic areas. This review systematically analyzes global patents and clinical trials involving liposomes, with a particular focus on their potential application in neurodegenerative diseases, especially Alzheimer's disease. Comprehensive searches of international clinical trial registries were conducted to identify current trends, gaps, and emerging opportunities in the field. Analysis of international registries showed that nanomedicine-related studies account for only 0.8% of all clinical trials targeting central nervous system disorders, demonstrating their low penetration into advanced development. We discuss the underlying factors contributing to this disparity, including market dynamics, technological challenges, and regulatory uncertainties, and propose strategies to advance the clinical translation of liposome-based therapeutics for unmet neurological needs.",
+"journal": {
+"iso_abbreviation": "Bioactive Materials",
+"title": "Bioactive Materials"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "02"
+},
+"authors": [
+{
+"last_name": "Silveira",
+"fore_name": "Pedro Leardin",
+"affiliations": [
+"LIBio, Université de Lorraine, Nancy, F-54000, France"
+]
+},
+{
+"last_name": "Elkhoury",
+"fore_name": "Kamil",
+"affiliations": [
+"Department of Chemical and Biological Engineering, American University of Sharjah, P.O. Box 26666, Sharjah, United Arab Emirates"
+]
+},
+{
+"last_name": "Omidvari",
+"fore_name": "Elaheh",
+"affiliations": [
+"LIBio, Université de Lorraine, Nancy, F-54000, France"
+]
+},
+{
+"last_name": "Desobry",
+"fore_name": "Stéphane",
+"affiliations": [
+"LIBio, Université de Lorraine, Nancy, F-54000, France"
+]
+},
+{
+"last_name": "Arab‐Tehrany",
+"fore_name": "Elmira",
+"affiliations": [
+"LIBio, Université de Lorraine, Nancy, F-54000, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"immuno",
+"onco"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Évaluation du potentiel thérapeutique des liposomes pour le traitement de la maladie d'Alzheimer.",
+"fr_long": "Les liposomes constituent des vecteurs nanométriques prometteurs pour administrer des médicaments au niveau cérébral grâce à leur biocompatibilité. Bien qu'ils soient largement étudiés en oncologie, leur application clinique dans d'autres domaines reste inégale. Les auteurs analysent les brevets mondiaux et les essais cliniques concernant l'utilisation des liposomes dans les maladies neurodégénératives. L'objectif est de mettre en lumière leur intérêt spécifique pour traiter la maladie d'Alzheimer."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.cancergen.2026.12.006",
+"openalex": "W7216528186"
+},
+"title": "Rare Germline Variation Spectrum and Pleural Mesothelioma Susceptibility: Whole-Exome Analysis of Prediagnostic EPIC samples",
+"abstract": "",
+"journal": {
+"iso_abbreviation": "Cancer Genetics",
+"title": "Cancer Genetics"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Herman",
+"fore_name": "Elton Jalis",
+"affiliations": [
+"University of Turin"
+]
+},
+{
+"last_name": "Debernardi",
+"fore_name": "Carla",
+"affiliations": [
+"University of Turin"
+]
+},
+{
+"last_name": "Hafeez",
+"fore_name": "Khadija Sana",
+"affiliations": [
+"University of Turin"
+]
+},
+{
+"last_name": "Devito",
+"fore_name": "Sara",
+"affiliations": [
+"University of Turin"
+]
+},
+{
+"last_name": "Lim",
+"fore_name": "Tze Yin",
+"affiliations": [
+"University of Turin",
+"Columbia University"
+]
+},
+{
+"last_name": "Russo",
+"fore_name": "Alessia",
+"affiliations": [
+"University of Turin"
+]
+},
+{
+"last_name": "Allione",
+"fore_name": "Alessandra",
+"affiliations": [
+"University of Turin"
+]
+},
+{
+"last_name": "Weiderpass",
+"fore_name": "Elisabete",
+"affiliations": [
+"Centre international de recherche sur le cancer"
+]
+},
+{
+"last_name": "Agudo",
+"fore_name": "Antonio",
+"affiliations": [
+"Institut Català d'Oncologia"
+]
+},
+{
+"last_name": "Vecchia",
+"fore_name": "Marta La",
+"affiliations": [
+"Università degli Studi del Piemonte Orientale “Amedeo Avogadro”"
+]
+},
+{
+"last_name": "Dianzani",
+"fore_name": "Irma",
+"affiliations": [
+"Università degli Studi del Piemonte Orientale “Amedeo Avogadro”",
+"University of Turin"
+]
+},
+{
+"last_name": "Cabrera-Castro",
+"fore_name": "Natalia",
+"affiliations": [
+"Instituto Murciano de Investigación Biosanitaria",
+"Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública"
+]
+},
+{
+"last_name": "Simeon",
+"fore_name": "Vittorio",
+"affiliations": [
+"University of Campania \"Luigi Vanvitelli\""
+]
+},
+{
+"last_name": "Tumino",
+"fore_name": "Rosario",
+"affiliations": [
+"Associazione Iblea per la Ricerca Epidemiologica E.T.S."
+]
+},
+{
+"last_name": "Guevara",
+"fore_name": "Marcela",
+"affiliations": [
+"Instituto de Salud Pública y Laboral de Navarra",
+"Navarre Institute of Health Research",
+"Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública"
+]
+},
+{
+"last_name": "Peruchet‐Noray",
+"fore_name": "Laia",
+"affiliations": [
+"Imperial College London"
+]
+},
+{
+"last_name": "Zabala",
+"fore_name": "Ana Jiménez",
+"affiliations": [
+"Basque Government",
+"Biogipuzkoa Health Research Institute"
+]
+},
+{
+"last_name": "Vineis",
+"fore_name": "Paolo",
+"affiliations": [
+"MRC Centre for Environment and Health",
+"Imperial College London"
+]
+},
+{
+"last_name": "Casalone",
+"fore_name": "Elisabetta",
+"affiliations": [
+"University of Turin"
+]
+},
+{
+"last_name": "Matullo",
+"fore_name": "Giuseppe",
+"affiliations": [
+"Azienda Ospedaliera Citta' della Salute e della Scienza di Torino",
+"University of Turin"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"immuno",
+"onco"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Analyse par exome entier du spectre des variations germinales rares et de la susceptibilité au mésothéliome pleural.",
+"fr_long": "La recherche explore les facteurs génétiques prédisposant au développement du mésothéliome pleural. Les scientifiques ont réalisé une analyse par séquençage de l'exome entier sur des échantillons prédiagnostiques de la cohorte EPIC. L'objectif est d'identifier des variations germinales rares associées à un risque accru de cancer. Ces découvertes aident à mieux cerner la susceptibilité individuelle face à cette pathologie."
+},
+{
+"identifiers": {
+"pmid": "43132069",
+"doi": "10.1016/S2352-3026(26)00132-8"
+},
+"title": "Recommendations on the use of tyrosine-kinase inhibitors and donor lymphocyte infusions following allogeneic haematopoietic cell transplantation for chronic myeloid leukaemia: an international consensus of best practice on behalf of the Chronic Malignancies Working Party of the EBMT.",
+"abstract": "Over two and a half decades have passed since allogeneic haematopoietic cell transplantation was shown to be a highly effective treatment for chronic myeloid leukaemia, with the first demonstration of the potent graft-versus-leukaemia effect of donor lymphocyte infusions (DLIs) in chronic myeloid leukaemia in a landmark study in 1990. Similarly, targeted therapy with tyrosine-kinase inhibitors (TKIs) was first established in chronic myeloid leukaemia more than 20 years ago, including in the post-transplantation setting. Despite these historic milestones, the timing and use of DLIs and TKIs post allogeneic haematopoietic cell transplantation in chronic myeloid leukaemia remains heterogeneous across centres, with no international guidelines to harmonise management approaches in either of these modalities post-transplantation. A group of 23 international experts was convened by the Chronic Malignancies Working Party of the European Society for Blood and Marrow Transplant (EBMT), including haematologists, transplantation physicians, and experts in molecular biology with experience in chronic myeloid leukaemia, to contribute to this consensus Review. The group met in February and November, 2024. Three core aspects were covered: (1) the use of TKIs and DLI post-transplantation in the first chronic phase of chronic myeloid leukaemia; (2) molecular monitoring approaches; and (3) clinical indications for prophylactic, pre-emptive, and therapeutic use of TKI and DLI for blast-phase chr",
+"journal": {
+"iso_abbreviation": "Lancet Haematol",
+"title": "The Lancet. Haematology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "1"
+},
+"authors": [
+{
+"last_name": "de Lavallade",
+"fore_name": "Hugues",
+"affiliations": [
+"Department of Haematology, Guy's and St Thomas' NHS Foundation Trust, London, UK. Electronic address: h.delavallade@nhs.net."
+]
+},
+{
+"last_name": "Armstrong",
+"fore_name": "Chris",
+"affiliations": [
+"Department of Haematology and Stem Cell Transplant, St James's Hospital, Dublin, Ireland."
+]
+},
+{
+"last_name": "Polverelli",
+"fore_name": "Nicola",
+"affiliations": [
+"Unit of Bone Marrow Transplantation and Cellular Therapies, Division of Hematology, Department of Oncology, Fondazione IRCSS Policlinico San Matteo, Pavia, Italy."
+]
+},
+{
+"last_name": "Aljurf",
+"fore_name": "Mahmoud",
+"affiliations": [
+"King Faisal Specialist Hospital and Research Center, Riyadh, Saudi Arabia."
+]
+},
+{
+"last_name": "Apperley",
+"fore_name": "Jane F",
+"affiliations": [
+"Centre for Haematology, Imperial College London, London UK."
+]
+},
+{
+"last_name": "Cross",
+"fore_name": "Nicholas C P",
+"affiliations": [
+"Faculty of Medicine, University of Southampton, Southampton, UK."
+]
+},
+{
+"last_name": "Drozd-Sokolowska",
+"fore_name": "Joanna",
+"affiliations": [
+"Department of Haematology, Transplantation and Internal Medicine, University Clinical Centre, Medical University of Warsaw, Warsaw, Poland."
+]
+},
+{
+"last_name": "Duarte",
+"fore_name": "Fernando Barroso",
+"affiliations": [
+"Universidade Federal do Ceará, Fortaleza, Brazil."
+]
+},
+{
+"last_name": "Funke",
+"fore_name": "Vaneuza",
+"affiliations": [
+"Universidade Federal do Paraná, Curitiba, Brazil."
+]
+},
+{
+"last_name": "Gurnari",
+"fore_name": "Carmelo",
+"affiliations": [
+"Department of Biomedicine and Prevention, University of Rome Tor Vergata, Rome, Italy; Translational Hematology and Oncology Research Department, Taussig Cancer Center, Cleveland Clinic, Cleveland, OH, USA."
+]
+},
+{
+"last_name": "Hamad",
+"fore_name": "Nada",
+"affiliations": [
+"Department of Hematology, Kinghorn Cancer Centre, St Vincent's Health Network, Sydney, NSW, Australia."
+]
+},
+{
+"last_name": "Hernandez-Boluda",
+"fore_name": "Juan Carlos",
+"affiliations": [
+"Department of Hematology, Hospital Clínico Universitario, University of Valencia, Valencia, Spain."
+]
+},
+{
+"last_name": "Jabbour",
+"fore_name": "Elias",
+"affiliations": [
+"Leukemia Department, University of Texas MD Anderson Cancer Center, Houston, TX, USA."
+]
+},
+{
+"last_name": "Kröger",
+"fore_name": "Nicolaus",
+"affiliations": [
+"Department of Stem Cell Transplantation, University Medical Center Hamburg-Eppendorf, Hamburg, Germany."
+]
+},
+{
+"last_name": "Nicolini",
+"fore_name": "Franck E",
+"affiliations": [
+"Department of Clinical Hematology, Centre Léon Bérard, Lyon, France; Cancer Research Centre of Lyon, INSERM U1052, Lyon, France."
+]
+},
+{
+"last_name": "Elena",
+"fore_name": "Chiara",
+"affiliations": [
+"Unit of Bone Marrow Transplantation and Cellular Therapies, Division of Hematology, Department of Oncology, Fondazione IRCSS Policlinico San Matteo, Pavia, Italy."
+]
+},
+{
+"last_name": "Olavarria",
+"fore_name": "Eduardo",
+"affiliations": [
+"Imperial College Healthcare NHS Trust, Imperial College London, London, UK."
+]
+},
+{
+"last_name": "Ortí",
+"fore_name": "Guillermo",
+"affiliations": [
+"Department of Hematology, Hospital Universitari Vall d'Hebron, Barcelona, Spain."
+]
+},
+{
+"last_name": "Raj",
+"fore_name": "Kavita",
+"affiliations": [
+"Department of Haematology and Stem Cell Transplantation, University College London Hospitals NHS Foundation Trust, London, UK."
+]
+},
+{
+"last_name": "Robin",
+"fore_name": "Marie",
+"affiliations": [
+"Department of Hematology and Bone Marrow Transplantation, Hôpital Saint-Louis, Assistance Publique-Hôpitaux de Paris, Paris, France; University Paris Cité, Paris, France."
+]
+},
+{
+"last_name": "Soverini",
+"fore_name": "Simona",
+"affiliations": [
+"Department of Medical and Surgical Sciences, University of Bologna, Bologna, Italy."
+]
+},
+{
+"last_name": "Chalandon",
+"fore_name": "Yves",
+"affiliations": [
+"Division of Hematology, Geneva University Hospitals, Geneva, Switzerland; Faculty of Medicine, University of Geneva, Geneva, Switzerland."
+]
+},
+{
+"last_name": "McLornan",
+"fore_name": "Donal P",
+"affiliations": [
+"Department of Haematology and Stem Cell Transplantation, University College London Hospitals NHS Foundation Trust, London, UK."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"onco"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed"
+],
+"fr": "Recommandations internationales sur l'utilisation des inhibiteurs de tyrosine-kinase et des perfusions de lymphocytes après greffe pour leucémie myéloïde chronique.",
+"fr_long": "La greffe de cellules souches et les thérapies ciblées par inhibiteurs de tyrosine-kinase sont des piliers thérapeutiques de la leucémie myéloïde chronique. Vingt-cinq ans après les premières démonstrations de l'effet anti-leucémique des lymphocytes du donneur, le calendrier optimal de ces traitements reste hétérogène. Un groupe de travail international a donc établi des recommandations de bonnes pratiques pour harmoniser leur utilisation post-greffe. Le document définit les stratégies post-transplantation pour optimiser la prise en charge des patients."
+},
+{
+"identifiers": {
+"pmid": "43009995",
+"doi": "10.1186/s12943-026-02769-5"
+},
+"title": "The bright side of the stroma: the tumor-suppressive roles of cancer-associated fibroblasts.",
+"abstract": "In the past decades, cancer-associated fibroblasts (CAFs) have emerged as central regulators of the tumor microenvironment (TME). CAFs have been implicated in extracellular matrix (ECM) remodeling, cytokine secretion and the establishment of the desmoplastic niche that supports tumor progression. Consequently, for long time, therapeutic strategies have focused on CAF depletion. However, accumulating evidence have demonstrated that indiscriminate targeting of CAFs can accelerate tumor progression, revealing their functional heterogeneity and a previously underappreciated tumor-restraining role. In this review, we examine the evolving paradigm of CAF biology, highlighting emerging tumor-suppressive CAF subtypes and their underlying mechanisms. We discuss how these findings challenge conventional therapeutic strategies and propose, based on this improved CAF stratification, a conceptual shift toward CAF exploitation rather than elimination. Ultimately, harnessing CAF anti-tumoral properties may open new avenues for more effective and context-specific cancer therapies.",
+"journal": {
+"iso_abbreviation": "Mol Cancer",
+"title": "Molecular cancer"
+},
+"publication_date": {
+"year": "2026",
+"month": "8",
+"day": "13"
+},
+"authors": [
+{
+"last_name": "Chastel",
+"fore_name": "Tommy",
+"affiliations": [
+"Tumor Microenvironment and Resistance to Treatment Laboratory, Institut de Recherche en Cancérologie de Montpellier, INSERM U1194, University of Montpellier, Montpellier, France."
+]
+},
+{
+"last_name": "Schmitt",
+"fore_name": "Lena-Marie",
+"affiliations": [
+"Tumor Microenvironment and Resistance to Treatment Laboratory, Institut de Recherche en Cancérologie de Montpellier, INSERM U1194, University of Montpellier, Montpellier, France.",
+"Institut de Génomique Fonctionnelle, Université de Montpellier, CNRS, INSERM, Montpellier, France."
+]
+},
+{
+"last_name": "Augenstein",
+"fore_name": "Constanze Leonie",
+"affiliations": [
+"Tumor Microenvironment and Resistance to Treatment Laboratory, Institut de Recherche en Cancérologie de Montpellier, INSERM U1194, University of Montpellier, Montpellier, France."
+]
+},
+{
+"last_name": "Tomasini",
+"fore_name": "Richard",
+"affiliations": [
+"Cancer Research Centre of Marseille, INSERM U1068, CNRS UMR7258, Institut Paoli-Calmettes, Aix-Marseille Université, Marseille, France."
+]
+},
+{
+"last_name": "Turtoi",
+"fore_name": "Andrei",
+"affiliations": [
+"Tumor Microenvironment and Resistance to Treatment Laboratory, Institut de Recherche en Cancérologie de Montpellier, INSERM U1194, University of Montpellier, Montpellier, France. andrei.turtoi@inserm.fr.",
+"Gunma University Initiative for Advanced Research (GIAR), Gunma University, 3-39-22 Showamachi, Maebashi, Gunma, 371-8511, Japan. andrei.turtoi@inserm.fr."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"onco"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed"
+],
+"fr": "Examen du rôle suppresseur de tumeur des fibroblastes associés au cancer dans le micro-environnement tumoral.",
+"fr_long": "Les fibroblastes associés au cancer sont des régulateurs centraux de la matrice extracellulaire et de la progression tumorale. Longtemps ciblés pour être éliminés, les essais ont montré que leur suppression aveugle pouvait accélérer la maladie. Les auteurs analysent le nouveau paradigme de la biologie de ces cellules en mettant en évidence leurs fonctions antitumorales inattendues. Cette revue clarifie l'hétérogénéité fonctionnelle de ces fibroblastes dans le micro-environnement."
+},
+{
+"identifiers": {
+"pmid": "42983524",
+"doi": "10.1186/s12943-026-02757-9"
+},
+"title": "CRISPR screens reveal MCT1-driven metabolic escape from SMAD3 inhibition as a therapeutic vulnerability.",
+"abstract": "Resistance to therapy remains a critical challenge in cancer. This is exemplified by TGF-β pathway inhibitors which, despite broad clinical testing, have failed to deliver survival benefit. More precise SMAD3 targeting has shown preclinical promise, yet resistance mechanisms to SMAD3 inhibition remain entirely unknown. Using complementary genome-wide CRISPR activation and knockout screens, we discover that cancer cells escape SMAD3 inhibition through metabolic reprogramming. Strikingly, this escape is driven not by transcriptional bypass but by the lactate transporter MCT1, with the effect preserved across BRAF-mutated melanoma, KRAS-mutated lung adenocarcinoma, and mouse melanoma. Mechanistically, SMAD3 inhibition creates energetic stress that cancer cells exploit through MCT1. By conferring metabolic flexibility and switching toward glycolysis under drug pressure, MCT1 increases anabolic activity to drive lipid and cholesterol synthesis. Pharmacological and genetic MCT1 inhibition synergizes strongly with SMAD3 blockade to impair tumor viability in BRAF-mutated melanoma, while suppressing drug-tolerant cell emergence in BRAF inhibitor-resistant cells. Critically, this synergy extends to preclinical models, where co-inhibition of SMAD3 and MCT1 potently reduces tumor growth in vivo. Given the additional and well-established role of MCT1 in shaping the tumor immune microenvironment via lactate transport, these results position MCT1 as both a metabolic and immunological target",
+"journal": {
+"iso_abbreviation": "Mol Cancer",
+"title": "Molecular cancer"
+},
+"publication_date": {
+"year": "2026",
+"month": "8",
+"day": "07"
+},
+"authors": [
+{
+"last_name": "Matvere",
+"fore_name": "Antti",
+"affiliations": [
+"Univ Rennes, INSERM, OSS (Oncogenesis Stress Signaling), CLCC Eugene Marquis, UMR_S 1242, Rennes, France. antti.matvere@gmail.com."
+]
+},
+{
+"last_name": "Menchon",
+"fore_name": "Gregory",
+"affiliations": [
+"Univ Rennes, INSERM, OSS (Oncogenesis Stress Signaling), CLCC Eugene Marquis, UMR_S 1242, Rennes, France."
+]
+},
+{
+"last_name": "Martinetti",
+"fore_name": "Laetitia",
+"affiliations": [
+"Univ Rennes, INSERM, OSS (Oncogenesis Stress Signaling), CLCC Eugene Marquis, UMR_S 1242, Rennes, France."
+]
+},
+{
+"last_name": "Menant",
+"fore_name": "Amelie",
+"affiliations": [
+"Univ Rennes, INSERM, OSS (Oncogenesis Stress Signaling), CLCC Eugene Marquis, UMR_S 1242, Rennes, France.",
+"Univ Rennes, CNRS, INSERM, BIOSIT UAR 3480, US_S 018, Rennes, Oncotrial, 35000, France."
+]
+},
+{
+"last_name": "Callac",
+"fore_name": "Loan",
+"affiliations": [
+"Univ Rennes, INSERM, OSS (Oncogenesis Stress Signaling), CLCC Eugene Marquis, UMR_S 1242, Rennes, France."
+]
+},
+{
+"last_name": "Ferrari",
+"fore_name": "Hugo",
+"affiliations": [
+"Univ Rennes, INSERM, OSS (Oncogenesis Stress Signaling), CLCC Eugene Marquis, UMR_S 1242, Rennes, France.",
+"Univ Rennes, CNRS, INSERM, BIOSIT UAR 3480, US_S 018, Rennes, Oncotrial, 35000, France."
+]
+},
+{
+"last_name": "Jarry",
+"fore_name": "Ulrich",
+"affiliations": [
+"Univ Rennes, CNRS, INSERM, BIOSIT UAR 3480, US_S 018, Rennes, Oncotrial, 35000, France.",
+"Biotrial Pharmacology, Unité de Pharmacologie Préclinique, Rennes, France."
+]
+},
+{
+"last_name": "Gourdel",
+"fore_name": "Mathilde",
+"affiliations": [
+"Nantes Université, CHU Nantes, Inserm CNRS, SFR Santé, Inserm UMS 016, Nantes, France."
+]
+},
+{
+"last_name": "Bore",
+"fore_name": "Aurelien",
+"affiliations": [
+"CRISPR'it, Platform for Genetic Screens, Institut Curie, PSL Research University, CNRS UMR3215, INSERM U934Cedex 05, Paris, F-75248, France."
+]
+},
+{
+"last_name": "Chassignolle",
+"fore_name": "Morgane",
+"affiliations": [
+"Biotrial Pharmacology, Unité de Pharmacologie Préclinique, Rennes, France."
+]
+},
+{
+"last_name": "Le Bars",
+"fore_name": "Victor",
+"affiliations": [
+"Univ Rennes, CNRS, IGDR UMR 6290, IGDRion, University of Rennes, Rennes, France."
+]
+},
+{
+"last_name": "Cadieu",
+"fore_name": "Edouard",
+"affiliations": [
+"Univ Rennes, CNRS, IGDR UMR 6290, IGDRion, University of Rennes, Rennes, France."
+]
+},
+{
+"last_name": "Derrien",
+"fore_name": "Thomas",
+"affiliations": [
+"Univ Rennes, CNRS, IGDR UMR 6290, IGDRion, University of Rennes, Rennes, France."
+]
+},
+{
+"last_name": "Aubry",
+"fore_name": "Marc",
+"affiliations": [
+"Univ Rennes, INSERM, OSS (Oncogenesis Stress Signaling), CLCC Eugene Marquis, UMR_S 1242, Rennes, France."
+]
+},
+{
+"last_name": "Gilot",
+"fore_name": "David",
+"affiliations": [
+"Univ Rennes, INSERM, OSS (Oncogenesis Stress Signaling), CLCC Eugene Marquis, UMR_S 1242, Rennes, France.",
+"Assays, Profiling & Cell Sciences, Discovery Sciences, R&D, AstraZeneca, Gothenburg, Sweden."
+]
+},
+{
+"last_name": "Pedeux",
+"fore_name": "Remy",
+"affiliations": [
+"Univ Rennes, INSERM, OSS (Oncogenesis Stress Signaling), CLCC Eugene Marquis, UMR_S 1242, Rennes, France. remy.pedeux@univ-rennes.fr.",
+"Univ Rennes, CNRS, INSERM, BIOSIT UAR 3480, US_S 018, Rennes, Oncotrial, 35000, France. remy.pedeux@univ-rennes.fr."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"onco"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed"
+],
+"fr": "Découverte par criblage CRISPR d'une résistance métabolique à l'inhibition de SMAD3 médiée par MCT1.",
+"fr_long": "Les inhibiteurs de la voie TGF-beta échouent souvent en clinique en raison de résistances thérapeutiques aux mécanismes encore mal connus. En utilisant des criblages CRISPR pangénomiques, les chercheurs ont montré que les cellules cancéreuses contournent l'inhibition de SMAD3 par une reprogrammation métabolique. Cet échappement est piloté par le transporteur de lactate MCT1 dans plusieurs types de cancers. Les résultats identifient ainsi une vulnérabilité thérapeutique exploitable."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1002/jcc5.70108",
+"openalex": "W7242523022"
+},
+"title": "Musculoskeletal Manifestations in Inflammatory Bowel Disease: A Case‐Based Approach to Diagnosis and Management",
+"abstract": "Musculoskeletal manifestations are the most frequent extra‐intestinal manifestations of inflammatory bowel disease (IBD), affecting approximately one‐third of patients, yet they remain under‐recognised and are often diagnosed late. For the gastroenterologist, the practical difficulty lies less in awareness of spondyloarthritis than in deciding which patient with back pain or a swollen joint warrants rheumatological referral and how urgently. This educational review addresses that question through two clinical scenarios (one axial, one peripheral), each worked through in the sequence followed in clinical practice: directed history‐taking, focused examination, investigations and the referral decision. Each case is followed by a structured discussion of the differential diagnoses most likely to mislead, including mechanical low back pain, Modic type 1 changes, degenerative sacroiliac lesions, crystal‐induced arthropathies, osteoarthritis, insufficiency fractures and nociplastic pain, any of which may coexist with genuine inflammatory disease. Validated screening questionnaires, a focused examination checklist, referral pathways graded by urgency, learning points and practical tips distil the material into guidance that can be applied directly in the IBD clinic.",
+"journal": {
+"iso_abbreviation": "JCC Plus",
+"title": "JCC Plus"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "03"
+},
+"authors": [
+{
+"last_name": "Letarouilly",
+"fore_name": "Jean-Guillaume",
+"affiliations": [
+"University Lille Inserm U1286—INFINITE—Institute for Translational Research in Inflammation CHU Lille FHU PRECISE Service de rhumatologie  Lille France"
+]
+},
+{
+"last_name": "Fogel",
+"fore_name": "O.",
+"affiliations": [
+"Université Paris Cité and Université Sorbonne Paris Nord Inserm INRAE Centre for Research in Epidemiology and Statistics Service de rhumatologie Hôpital Cochin AP‐HP  Paris France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Approche clinique pour le diagnostic et la prise en charge des manifestations musculosquelettiques des maladies inflammatoires de l'intestin.",
+"fr_long": "Les manifestations musculosquelettiques touchent un tiers des patients atteints de maladies inflammatoires de l'intestin, mais restent souvent diagnostiquées tardivement. Les gastro-entérologues doivent fréquemment décider d'adresser ou non ces patients en rhumatologie selon des critères précis. Cette revue éducative aborde la question à travers des scénarios cliniques axiaux et périphériques. L'article détaille l'interrogatoire, l'examen physique et la démarche d'orientation pour chaque cas."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1038/s41598-026-78016-0",
+"openalex": "W7242321672"
+},
+"title": "Functional analysis of DNA polymerase θ variants found in human cancers",
+"abstract": "Numerous variants of uncertain significance have been identified in genes critical for DNA repair, and it is important to identify variants that alter function. For example, germline mutations in genes critical for DNA repair are associated with predisposition to several types of cancer. DNA polymerase theta (Pol θ, encoded by POLQ) functions in theta-mediated end-joining to repair DNA double-strand breaks. Targeted sequencing of POLQ in two independent studies of esophageal squamous cell carcinoma and bilateral breast cancer revealed predicted deleterious germline variants at the same highly conserved residue within the DNA polymerase domain, Ala 2464. This residue is located within a long α-helix of the “fingers” domain that is in close contact with the template strand. Assays using cellular knock-in models expressing the p.Ala2464Val and p.Ala2464Thr variants showed that both variants confer normal TMEJ activity. Measured by five distinct DNA polymerase assays, the purified p.Ala2464Val and p.Ala2464Thr variants have activities indistinguishable from wild-type. In contrast, a p.Arg2466Ala mutation of a nearby residue that contacts the phosphate adjacent to the templating base, was strongly defective in Pol θ-specific activity. This work illustrates that variants predicted to be pathogenic by machine learning models, used as examples in this study, do not necessarily have abnormal activity and provides a basis for assays that could contribute to determining the significance",
+"journal": {
+"iso_abbreviation": "Scientific Reports",
+"title": "Scientific Reports"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "02"
+},
+"authors": [
+{
+"last_name": "Prodhomme",
+"fore_name": "Mélanie K.",
+"affiliations": [
+"Department of Epigenetics and Molecular Carcinogenesis, MD Anderson Cancer Center, Houston, 77054, USA"
+]
+},
+{
+"last_name": "Andreis",
+"fore_name": "Tiago Finger",
+"affiliations": [
+"Universidade Federal do Rio Grande do Sul, Porto Alegre, 90040, Brazil"
+]
+},
+{
+"last_name": "Ko",
+"fore_name": "Josephine Mun Yee",
+"affiliations": [
+"Department of Clinical Oncology, University of Hong Kong, Hong Kong, People’s Republic of China"
+]
+},
+{
+"last_name": "Returan",
+"fore_name": "Mark",
+"affiliations": [
+"Department of Epigenetics and Molecular Carcinogenesis, MD Anderson Cancer Center, Houston, 77054, USA"
+]
+},
+{
+"last_name": "Oladapo",
+"fore_name": "Dorcas",
+"affiliations": [
+"Department of Epigenetics and Molecular Carcinogenesis, MD Anderson Cancer Center, Houston, 77054, USA"
+]
+},
+{
+"last_name": "Labrousse",
+"fore_name": "Guillaume",
+"affiliations": [
+"Institut Universitaire du Cancer-Toulouse, Oncopole, Toulouse, 31059, France"
+]
+},
+{
+"last_name": "Hamraei",
+"fore_name": "Niki M.",
+"affiliations": [
+"Curriculum in Genetics and Molecular Biology, Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill, Chapel Hill, 27599, USA"
+]
+},
+{
+"last_name": "Averill",
+"fore_name": "April M.",
+"affiliations": [
+"Department of Microbiology and Molecular Genetics, The University of Vermont, Vermont, 05405, USA"
+]
+},
+{
+"last_name": "Guerin",
+"fore_name": "Adele",
+"affiliations": [
+"Department of Epigenetics and Molecular Carcinogenesis, MD Anderson Cancer Center, Houston, 77054, USA"
+]
+},
+{
+"last_name": "Franchet",
+"fore_name": "Camille",
+"affiliations": [
+"Department of Pathology, CHU Toulouse, Toulouse, 31059, France",
+"Institut Universitaire du Cancer-Toulouse, Oncopole, Toulouse, 31059, France"
+]
+},
+{
+"last_name": "Tissier",
+"fore_name": "Agnès",
+"affiliations": [
+"Centre de Recherche en Cancérologie de Marseille, Aix Marseille University, CNRS Inserm, Institut Paoli-Calmettes, Marseille, 13009, France"
+]
+},
+{
+"last_name": "Brandalize",
+"fore_name": "Ana Paula Carneiro",
+"affiliations": [
+"Faculty of Medicine, Federal University of Paraná, Paraná, 80.060-240, Brazil"
+]
+},
+{
+"last_name": "Brousset",
+"fore_name": "Pierre",
+"affiliations": [
+"Department of Pathology, CHU Toulouse, Toulouse, 31059, France",
+"Institut Universitaire du Cancer-Toulouse, Oncopole, Toulouse, 31059, France"
+]
+},
+{
+"last_name": "Lung",
+"fore_name": "Maria Li",
+"affiliations": [
+"Department of Clinical Oncology, University of Hong Kong, Hong Kong, People’s Republic of China"
+]
+},
+{
+"last_name": "Ashton‐Prolla",
+"fore_name": "Patrícia",
+"affiliations": [
+"INCT Prev-Onco, Porto Alegre, 90035-007, Brazil",
+"Laboratório de Medicina Genômica, Hospital de Clínicas de Porto Alegre, Porto Alegre, 90035-903, Brazil",
+"Universidade Federal do Rio Grande do Sul, Porto Alegre, 90040, Brazil"
+]
+},
+{
+"last_name": "Ramsden",
+"fore_name": "Dale A.",
+"affiliations": [
+"Curriculum in Genetics and Molecular Biology, Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill, Chapel Hill, 27599, USA"
+]
+},
+{
+"last_name": "Doublié",
+"fore_name": "Sylvie",
+"affiliations": [
+"Department of Microbiology and Molecular Genetics, The University of Vermont, Vermont, 05405, USA"
+]
+},
+{
+"last_name": "Wood",
+"fore_name": "Richard Dean",
+"affiliations": [
+"Department of Epigenetics and Molecular Carcinogenesis, MD Anderson Cancer Center, Houston, 77054, USA"
+]
+},
+{
+"last_name": "Hoffmann",
+"fore_name": "Jean‐Sébastien",
+"affiliations": [
+"Department of Pathology, CHU Toulouse, Toulouse, 31059, France",
+"Institut Universitaire du Cancer-Toulouse, Oncopole, Toulouse, 31059, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "Analyse fonctionnelle de variants de l'ADN polymérase theta identifiés dans des cancers humains.",
+"fr_long": "De nombreux variants de signification inconnue touchent les gènes essentiels à la réparation de l'ADN, augmentant la prédisposition au cancer. L'ADN polymérase theta, codée par le gène POLQ, joue un rôle clé dans la réparation des cassures double brin. Des analyses de séquençage ciblé ont révélé des variants germinales délétères au niveau du résidu Ala 2464 dans des cancers de l'œsophage et du sein. L'étude analyse la fonction de ces mutations pour mieux comprendre leur impact oncogénique."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.3390/jpm16120610",
+"openalex": "W7242309302"
+},
+"title": "Pathohistological Mechanisms of Laryngopharyngeal Reflux Disease Symptoms: A State-of-the-Art Review",
+"abstract": "Background: Laryngopharyngeal reflux disease (LPRD) is associated with non-specific laryngeal, pharyngeal, nasal, otological, and ocular symptoms that are rarely explained mechanistically. This review aimed to explain LPRD symptoms using current histopathophysiological research conducted on respiratory and ocular tissues. Methods: A state-of-the-art review of human biopsy, in vitro, animal, and translational studies was conducted using an adapted PRISMA framework to explain the most prevalent LPRD symptoms. Results: Current evidence supports an enzyme-mediated inflammatory process in the respiratory and ocular mucosa, driven by a refluxate that is primarily weakly acidic or alkaline and contains pepsin, bile salts, and elastase. Pepsin can act extracellularly and, after endocytosis by epithelial cells, intracellularly, damaging mitochondria even at neutral pH. Depletion of carbonic anhydrase III and mucins, E-cadherin proteolysis, and dilated intercellular spaces may account for laryngopharyngeal dryness, dysphonia, sticky mucus, throat clearing, and pain. Sensitization of laryngeal C-fibers and laryngopharyngeal sensory deficits may underlie cough, globus, and dysphagia. In nasal epithelial cells, pepsin increases MUC5AC, HSP70, and pro-inflammatory cytokines, which may explain postnasal drip and nasal obstruction. Microtrauma, inflammation, and dehydration of the vocal fold cover may alter its viscoelastic properties and contribute to dysphonia. Tear pepsin and conjunctival",
+"journal": {
+"iso_abbreviation": "Journal of Personalized Medicine",
+"title": "Journal of Personalized Medicine"
+},
+"publication_date": {
+"year": "2026",
+"month": "11",
+"day": "30"
+},
+"authors": [
+{
+"last_name": "Lechien",
+"fore_name": "Jerome Rene",
+"affiliations": [
+"Department of Otolaryngology and Head and Neck Surgery, Elsan Hospital, 92150 Paris, France",
+"Department of Otolaryngology and Head and Neck Surgery, Foch Hospital, Paris Saclay University, 92150 Paris, France",
+"Department of Surgery, Faculty of Medicine, UMONS Research Institute for Health Sciences and Technology, University of Mons (UMons), 7000 Mons, Belgium",
+"Research Committee, Young Otolaryngologists of the International Federation of Otorhinolaryngological Societies, 92150 Paris, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "La recherche analyse les mécanismes histopathologiques expliquant les symptômes de la maladie du reflux laryngopharyngé.",
+"fr_long": "La maladie du reflux laryngopharyngé provoque divers symptômes non spécifiques difficiles à expliquer par de simples mécanismes. Les auteurs ont mené une revue de la littérature utilisant des données de biopsies humaines et d'études animales. Ils démontrent que les symptômes découlent d'un processus inflammatoire médié par des enzymes. Ce mécanisme est induit par un reflux principalement faiblement acide ou alcalin touchant les muqueuses respiratoires et oculaires."
+},
+{
+"identifiers": {
+"pmid": "42988855",
+"doi": "10.1038/s41409-026-03072-z"
+},
+"title": "Correction: T-cell replete haploidentical transplantation compared to mismatched unrelated allogeneic transplantation with post-transplantation cyclophosphamide in patients with secondary acute myeloid leukemia in first complete remission: a study from the ALWP/EBMT.",
+"abstract": "",
+"journal": {
+"iso_abbreviation": "Bone Marrow Transplant",
+"title": "Bone marrow transplantation"
+},
+"publication_date": {
+"year": "2026",
+"month": "11",
+"day": "05"
+},
+"authors": [
+{
+"last_name": "Kayser",
+"fore_name": "Sarah",
+"affiliations": [
+"Department of Hematology, Oncology and Cancer Immunology, Charité-Universitätsmedizin Berlin, Corporate member of Freie Universität Berlin and Humboldt-Universität zu Berlin, Berlin, Germany."
+]
+},
+{
+"last_name": "Nagler",
+"fore_name": "Arnon",
+"affiliations": [
+"Division of Hematology, Sheba Medical Center, Tel Hashomer and Tel Aviv University, Tel Aviv, Israel. arnon.nagler@sheba.health.gov.il."
+]
+},
+{
+"last_name": "Ferhat",
+"fore_name": "Allain Thibeault",
+"affiliations": [
+"EBMT Paris Study Office; Department of Haematology, Saint Antoine Hospital; INSERM UMR 938, Sorbonne University, Paris, France."
+]
+},
+{
+"last_name": "Sanz",
+"fore_name": "Jaime",
+"affiliations": [
+"Departament de Medicina Universitat de Valencia, Hematology Department, Hospital Universitari i Politècnic La Fe, De Valencia, Spain."
+]
+},
+{
+"last_name": "Devillier",
+"fore_name": "Raynier",
+"affiliations": [
+"Transplantation and cellular immunotherapy program, Department of Hematology, Institut Paoli Calmettes, Management Sport Cancer Lab, Aix Marseille Univ, Marseille, France."
+]
+},
+{
+"last_name": "Koc",
+"fore_name": "Yener",
+"affiliations": [
+"Medicana International Hospital Istanbul, Istanbul, Turkey."
+]
+},
+{
+"last_name": "Raiola",
+"fore_name": "Anna Maria",
+"affiliations": [
+"IRCCS Ospedale Policlinico San Martino, Genova, Italy."
+]
+},
+{
+"last_name": "Busca",
+"fore_name": "Alessandro",
+"affiliations": [
+"S.S. Trapianto di Cellule Staminali, Torino, Italy."
+]
+},
+{
+"last_name": "Kulagin",
+"fore_name": "Alexander",
+"affiliations": [
+"RM Gorbacheva Research Institute, Pavlov University, St. Petersburg, Russian Federation."
+]
+},
+{
+"last_name": "Vydra",
+"fore_name": "Jan",
+"affiliations": [
+"Institute of Hematology and Blood Transfusion, Prague, Czechia."
+]
+},
+{
+"last_name": "Itala-Remes",
+"fore_name": "Maija",
+"affiliations": [
+"Turku University Hospital, Turku, Finland."
+]
+},
+{
+"last_name": "Bramanti",
+"fore_name": "Stefania",
+"affiliations": [
+"Istituto Clinico Humanitas, Milano, Italy."
+]
+},
+{
+"last_name": "Grillo",
+"fore_name": "Giovanni",
+"affiliations": [
+"Department of Hematology and Bone Marrow Transplantation GOM Niguarda, Milano, Italy."
+]
+},
+{
+"last_name": "Gulbas",
+"fore_name": "Zafer",
+"affiliations": [
+"Anadolu Medical Center Hospital, Kocaeli, Turkey."
+]
+},
+{
+"last_name": "Pavlu",
+"fore_name": "Jiri",
+"affiliations": [
+"Imperial College London at Hammersmith Hospital, London, UK."
+]
+},
+{
+"last_name": "Rovira",
+"fore_name": "Montserrat",
+"affiliations": [
+"BMT Unit, Hematology Department, Hospital Clínic, Barcelona, Spain."
+]
+},
+{
+"last_name": "Sica",
+"fore_name": "Simona",
+"affiliations": [
+"Dipartimento di Scienze di Laboratorio ed Ematologiche-Fondazione Policlinico Universitario Agostino Gemelli-IRCCS, Sezione di Ematologia, Dipartimento di Scienze Radiologiche ed Ematologiche, Università Cattolica del Sacro Cuore, Roma, Italy."
+]
+},
+{
+"last_name": "Rambaldi",
+"fore_name": "Alessandro",
+"affiliations": [
+"Department of Oncology-Hematology, University of Milan and Azienda Socio Sanitaria Territoriale Papa Giovanni XXIII, Bergamo, Italy."
+]
+},
+{
+"last_name": "Brissot",
+"fore_name": "Eolia",
+"affiliations": [
+"Department of Hematology and Cell Therapy, Hospital Saint-Antoine, Sorbonne University, Paris, France."
+]
+},
+{
+"last_name": "Bazarbachi",
+"fore_name": "Ali",
+"affiliations": [
+"Bone Marrow Transplantation Program, Department of Internal Medicine, American University of Beirut, Beirut, Lebanon."
+]
+},
+{
+"last_name": "Mohty",
+"fore_name": "Mohamad",
+"affiliations": [
+"EBMT Paris Study Office; Department of Haematology, Saint Antoine Hospital; INSERM UMR 938, Sorbonne University, Paris, France.",
+"Department of Haematology, Saint Antoine Hospital; INSERM UMR 938, Sorbonne University, Paris, France."
+]
+},
+{
+"last_name": "Ciceri",
+"fore_name": "Fabio",
+"affiliations": [
+"Ospedale San Raffaele, Haematology and BMT, Milano, Italy."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"bio"
+],
+"got": "2026-12-04",
+"sources": [
+"PubMed"
+],
+"fr": "Cette publication présente une correction concernant une étude sur la transplantation allogénique chez des patients atteints de leucémie myéloïde aiguë.",
+"fr_long": "Un article de correction a été publié pour une étude comparative. Celle-ci évaluait la greffe haploidentical comparée à la transplantation non appariée avec du cyclophosphamide post-greffe. La population concernée comprenait des patients atteints d'une leucémie myéloïde aiguë secondaire en première rémission complète. Aucun autre détail méthodologique ou résultat n'est fourni dans ce texte."
+},
+{
+"identifiers": {
+"pmid": "43130252",
+"doi": "10.1128/jvi.01679-26",
+"openalex": "W4414261111"
+},
+"title": "RABV L protein plays a role in immune escape through its methyltransferase activity",
+"abstract": "Viruses in the Mononegavirales order encode a large protein that orchestrates replication, transcription, and capping of viral RNA. This protein, comprising over 2,000 amino acids, contains an RNA-dependent RNA polymerase, a capping domain, and a methyltransferase (MTase) domain involved in methylating of the cap structure. The MTase domain features a conserved K-D-K-E catalytic tetrad typical of 2'O-methyltransferases, which enable viral mRNA cap methylation at both the N7 and 2'O positions. However, the role of this MTase in other epitranscriptomic modifications of rabies virus (RABV) and cellular RNAs remains poorly characterized. To further explore the role of mRNA cap methylation in the immune evasion strategies of RABV, we investigated the functional contribution of the K-D-K-E motif of the MTase domain, using the Tha isolate of RABV as a model. Using reverse genetics, we demonstrated that the mutation K1830R in the K-D-K-E tetrad of Tha MTase domain induces changes in the methylation landscape of viral mRNAs and intriguingly of host mRNAs. In addition, viruses harboring K1830R mutation are more sensitive to interferon-α and exhibit a less pathogenic phenotype in vitro and in vivo compared with the wild-type virus. Altogether, these results suggest that the regulation of viral and cellular RNA methylation landscapes plays a crucial role in controlling RABV infection. Although the exact role of these epitranscriptomic modifications is not yet fully understood, some of th",
+"journal": {
+"iso_abbreviation": "Journal of Virology",
+"title": "Journal of Virology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "03"
+},
+"authors": [
+{
+"last_name": "Castet",
+"fore_name": "Marilys",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Unit Lyssavirus Epidemiology and Neuropathology, Paris, France",
+"Institut Pasteur, Université Paris Cité, Lyssavirus Epidemiology and Neuropathology Unit, F-7505 Paris, France"
+]
+},
+{
+"last_name": "Aouadi",
+"fore_name": "Wahiba",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Unit Lyssavirus Epidemiology and Neuropathology, Paris, France",
+"Institut Pasteur, Université Paris Cité, Lyssavirus Epidemiology and Neuropathology Unit, F-7505 Paris, France"
+]
+},
+{
+"last_name": "Alvarez",
+"fore_name": "Flavio",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Unit Lyssavirus Epidemiology and Neuropathology, Paris, France"
+]
+},
+{
+"last_name": "Kergoat",
+"fore_name": "Lauriane",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Unit Lyssavirus Epidemiology and Neuropathology, Paris, France",
+"Institut Pasteur, Université Paris Cité, Lyssavirus Epidemiology and Neuropathology Unit, F-7505 Paris, France"
+]
+},
+{
+"last_name": "Bulteau",
+"fore_name": "Ambre",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Unit Lyssavirus Epidemiology and Neuropathology, Paris, France",
+"Institut Pasteur, Université Paris Cité, Lyssavirus Epidemiology and Neuropathology Unit, F-7505 Paris, France"
+]
+},
+{
+"last_name": "Legendre",
+"fore_name": "Rachel",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Plate-forme Technologique Biomics, Paris, France",
+"Institut Pasteur, Université Paris Cité, Plate-forme Technologique Biomics, F-75015 Paris, France"
+]
+},
+{
+"last_name": "Ouazahrou",
+"fore_name": "Rania",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Bioinformatics and Biostatistics Hub, Paris, France",
+"Institut Pasteur, Université Paris Cité, Plate-forme Technologique Biomics, Paris, France",
+"Institut Pasteur, Université Paris Cité, Plate-forme Technologique Biomics, F-75015 Paris, France"
+]
+},
+{
+"last_name": "Feige",
+"fore_name": "Lena",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Unit Lyssavirus Epidemiology and Neuropathology, Paris, France",
+"Institut Pasteur, Université Paris Cité, Lyssavirus Epidemiology and Neuropathology Unit, F-7505 Paris, France"
+]
+},
+{
+"last_name": "Varet",
+"fore_name": "Hugo",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Plate-forme Technologique Biomics, Paris, France",
+"Institut Pasteur, Université Paris Cité, Plate-forme Technologique Biomics, F-75015 Paris, France"
+]
+},
+{
+"last_name": "Attina",
+"fore_name": "Aurore",
+"affiliations": [
+"IRMB, Université Montpellier, INSERM, CHU Montpellier, CNRS, Montpellier, France",
+"IRMB, Univ Montpellier, INSERM, CHU Montpellier, CNRS, Montpellier, France"
+]
+},
+{
+"last_name": "Hirtz",
+"fore_name": "Christophe",
+"affiliations": [
+"IRMB, Université Montpellier, INSERM, CHU Montpellier, CNRS, Montpellier, France",
+"IRMB, Univ Montpellier, INSERM, CHU Montpellier, CNRS, Montpellier, France"
+]
+},
+{
+"last_name": "David",
+"fore_name": "Alexandre",
+"affiliations": [
+"IGF, Université Montpellier, CNRS, INSERM, CHU Montpellier, Montpellier, France",
+"CHU Montpellier = Montpellier University Hospital (371, avenue du Doyen Gaston Giraud 34295 MONTPELLIER cedex 5 - France)",
+"IGF, Univ. Montpellier, CNRS, INSERM, CHU Montpellier, Montpellier, France"
+]
+},
+{
+"last_name": "Decroly",
+"fore_name": "Étienne",
+"affiliations": [
+"AFMB lab, Aix-Marseille Université, CNRS, UMR 7257, Marseille, France",
+"AFMB lab, Aix-Marseille Université, CNRS, UMR 7257, Case 925, 13 Avenue de Luminy, 13288 Marseille Cedex 09"
+]
+},
+{
+"last_name": "Bourhy",
+"fore_name": "Hervé",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Unit Lyssavirus Epidemiology and Neuropathology, Paris, France",
+"Institut Pasteur, Université Paris Cité, Lyssavirus Epidemiology and Neuropathology Unit, F-7505 Paris, France"
+]
+},
+{
+"last_name": "Larrous",
+"fore_name": "Florence",
+"affiliations": [
+"Institut Pasteur, Université Paris Cité, Unit Lyssavirus Epidemiology and Neuropathology, Paris, France",
+"Institut Pasteur, Université Paris Cité, Lyssavirus Epidemiology and Neuropathology Unit, F-7505 Paris, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"bio"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'étude explore le rôle de l'activité méthyltransférase de la protéine L du virus de la rage dans l'échappement immunitaire.",
+"fr_long": "Les virus du groupe Mononegavirales possèdent une large protéine orchestrant la réplication, la transcription et le coiffage des ARN. Cette protéine contient notamment un domaine méthyltransférase impliqué dans la méthylation de la coiffe virale. Le rôle exact de ce domaine dans les modifications épitranscriptomiques du virus de la rage restait mal connu. Les auteurs ont examiné la fonction de cette activité pour mieux comprendre son impact sur la biologie virale."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.3390/biomedicines14122844",
+"openalex": "W7242520215"
+},
+"title": "Postbiotic-Induced Modulation of Immune Phenotype and Thymic Epigenetic Remodeling in Aged Mice",
+"abstract": "Background/Objectives: Aging is characterized by thymic involution, immunosenescence, and chronic low-grade inflammation. This study investigated whether inanimate heat-inactivated Rouxiella badensis subsp. acadiensis (SV-53)-derived postbiotic modulates age-associated immune phenotypes and epigenetic alterations. Methods: Seven-month-old male and female BALB/c mice received SV-53 in drinking water over a three-month intervention. Thymic phenotypes, cytokines involved in immune regulation, and microRNA expression were assessed. Thymic DNA methylation also was profiled using enzymatic methyl-sequencing, and Sirt1 and Cdkn2a (p16INK4a) expression was quantified by RT-qPCR. Results: SV-53 intake was associated with sex- and tissue-dependent changes in thymic and splenic T-cell differentiation towards memory phenotypes, including PD-1 and KLRG-1 expression. Cytokine responses varied by sex and immune compartment, with increased IFN-γ and reduced IL-1β in the thymus of males and females, accompanied by additional compartment-specific changes in inflammatory mediators. Intestinal mucosal immunity was also modulated, with increased secretory IgA and decreased intestinal IgG in males. Several immune-regulatory microRNAs, including miR-21 and miR-146a, showed reduced expression in thymic tissue. In the thymus, female-associated differentially methylated regions showed enrichment of immune-related processes, including lymphocyte differentiation and T-cell receptor signaling, although p",
+"journal": {
+"iso_abbreviation": "Biomedicines",
+"title": "Biomedicines"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "03"
+},
+"authors": [
+{
+"last_name": "Balcells",
+"fore_name": "Maria Florencia",
+"affiliations": [
+"School of Nutrition Sciences, Faculty of Health Sciences, University of Ottawa, Ottawa, ON K1N 6N5, Canada"
+]
+},
+{
+"last_name": "Kaur",
+"fore_name": "Manmeet",
+"affiliations": [
+"Cellular and Molecular in Medicine Department, Faculty of Medicine, University of Ottawa, Ottawa, ON K1H 8L6, Canada"
+]
+},
+{
+"last_name": "Kambli",
+"fore_name": "Darshan Babu",
+"affiliations": [
+"Cellular and Molecular in Medicine Department, Faculty of Medicine, University of Ottawa, Ottawa, ON K1H 8L6, Canada"
+]
+},
+{
+"last_name": "Robichaud",
+"fore_name": "Raphaël",
+"affiliations": [
+"Faculty of Medicine and Health Sciences, University of Sherbrooke, Sherbrooke, QC J1H 5N4, Canada"
+]
+},
+{
+"last_name": "Yasavoli‐Sharahi",
+"fore_name": "Hamed",
+"affiliations": [
+"Princess Margaret Cancer Center, University Health Network, Toronto, ON M5G 2C4, Canada"
+]
+},
+{
+"last_name": "Ortiz",
+"fore_name": "Fernando",
+"affiliations": [
+"Flow Cytometry and Cell Sorting Core Facility, The Ottawa Hospital Research Institute, Ottawa, ON K1H 8L6, Canada"
+]
+},
+{
+"last_name": "Maldonado-Galdeano",
+"fore_name": "Carolina",
+"affiliations": [
+"Centro de Referencia Para Lactobacilos (CERELA), San Miguel de Tucumán, Tucumán T4000ILC, Argentina"
+]
+},
+{
+"last_name": "Perdigón",
+"fore_name": "Gabriela",
+"affiliations": [
+"Centro de Referencia Para Lactobacilos (CERELA), San Miguel de Tucumán, Tucumán T4000ILC, Argentina"
+]
+},
+{
+"last_name": "Bosco",
+"fore_name": "Nabil",
+"affiliations": [
+"Lesaffre Institute of Science and Technology, 59700 Marcq-en-Barœul, France"
+]
+},
+{
+"last_name": "Matar",
+"fore_name": "Chantal",
+"affiliations": [
+"Cellular and Molecular in Medicine Department, Faculty of Medicine, University of Ottawa, Ottawa, ON K1H 8L6, Canada",
+"School of Nutrition Sciences, Faculty of Health Sciences, University of Ottawa, Ottawa, ON K1N 6N5, Canada"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"bio"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'étude évalue l'effet d'un postbiotique sur le phénotype immunitaire et le remodelage épigénétique thymique chez des souris âgées.",
+"fr_long": "Le vieillissement s'accompagne d'une involution thymique, d'une immunonosénéscence et d'une inflammation chronique. Les chercheurs ont administré un postbiotique dérivé de Rouxiella badensis à des souris âgées pendant trois mois. Ils ont mesuré les phénotypes thymiques, les cytokines et l'expression de micro-ARNs. Les résultats montrent une modulation des paramètres immunitaires et épigénétiques associés à l'âge."
+},
+{
+"identifiers": {
+"pmid": "43122539",
+"doi": "10.1093/ibd/izag252",
+"openalex": "W7242337124"
+},
+"title": "Mirikizumab long-term efficacy and safety in patients with Crohn’s disease: 3-year VIVID-2 open-label extension interim results",
+"abstract": "BACKGROUND: VIVID-2 is an ongoing open-label extension study of mirikizumab in patients with moderately to severely active Crohn's disease. The aim of the interim study was to assess efficacy and safety of mirikizumab at 3 years according to endoscopic response at week 52. METHODS: Patients randomized to mirikizumab in VIVID-1 who were endoscopic responders at week 52 continued 300 mg subcutaneous mirikizumab every 4 weeks; week 52 endoscopic nonresponders were reinduced with 900 mg intravenous mirikizumab at weeks 52, 56, and 60, followed by every-4-week subcutaneous dosing. Endpoints included clinical remission, corticosteroid-free (CSF) clinical remission, bowel urgency (BU) clinically meaningful improvement (CMI), and BU remission. Safety analyses included events occurring during the first 100 weeks of VIVID-2. Missing data were handled using observed case (OC) and modified nonresponder imputation approaches. RESULTS: The efficacy population was 432 patients (251 week 52 endoscopic responders and 181 week 52 endoscopic nonresponders). Among week 52 endoscopic responders (modified nonresponder imputation %/OC%), 76.8%/87.9% achieved clinical remission, 75.7%/86.8% achieved CSF clinical remission (69.4%, 84.3%, and 86.6% OC at years 1, 2, and 3, respectively), 66.1%/75.0% achieved BU CMI, and 47.2%/53.8% achieved BU remission at week 152. Among week 52 endoscopic nonresponders, 62.0%/78.8% achieved clinical remission, 59.9%/76.1% achieved CSF clinical remission, 48.0%/62.5%",
+"journal": {
+"iso_abbreviation": "Inflammatory Bowel Diseases",
+"title": "Inflammatory Bowel Diseases"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "02"
+},
+"authors": [
+{
+"last_name": "Laharie",
+"fore_name": "David",
+"affiliations": [
+"Service d‘Hépato-gastroentérologie et Oncologie Digestive, Hôpital Haut-Lévêque, CHU de Bordeaux, Université de Bordeaux , Bordeaux, 33600, France"
+]
+},
+{
+"last_name": "Clemow",
+"fore_name": "David B.",
+"affiliations": [
+"Eli Lilly and Company Immunology, , Indianapolis, IN 46285, United States"
+]
+},
+{
+"last_name": "Sands",
+"fore_name": "Bruce E.",
+"affiliations": [
+"Dr. Henry D. Janowitz Division of Gastroenterology, Icahn School of Medicine at Mount Sinai , New York, NY 10029, United States"
+]
+},
+{
+"last_name": "Hozak",
+"fore_name": "Rebecca R.",
+"affiliations": [
+"Eli Lilly and Company Immunology, , Indianapolis, IN 46285, United States"
+]
+},
+{
+"last_name": "Barnes",
+"fore_name": "Edward L.",
+"affiliations": [
+"Division of Gastroenterology and Hepatology, Department of Medicine, University of North Carolina , Chapel Hill, NC 27599, United States"
+]
+},
+{
+"last_name": "D’Haens",
+"fore_name": "Geert",
+"affiliations": [
+"Department of Gastroenterology, Amsterdam UMC , Amsterdam, AZ 1105, the Netherlands"
+]
+},
+{
+"last_name": "Braun",
+"fore_name": "Marta",
+"affiliations": [
+"Eli Lilly and Company Immunology, , Indianapolis, IN 46285, United States"
+]
+},
+{
+"last_name": "Gupta",
+"fore_name": "Prashant",
+"affiliations": [
+"Eli Lilly and Company Immunology, , Indianapolis, IN 46285, United States"
+]
+},
+{
+"last_name": "Hisamatsu",
+"fore_name": "Tadakazu",
+"affiliations": [
+"Department of Gastroenterology and Hepatology, Kyorin University School of Medicine , Tokyo, 181-8611, Japan"
+]
+},
+{
+"last_name": "R",
+"fore_name": "Arul Gandhi",
+"affiliations": [
+"Eli Lilly and Company Immunology, , Indianapolis, IN 46285, United States"
+]
+},
+{
+"last_name": "Kelly",
+"fore_name": "Colleen R.",
+"affiliations": [
+"Department of Medicine, Brigham and Women’s Hospital , Boston, MA 02115, United States"
+]
+},
+{
+"last_name": "Lopes",
+"fore_name": "Michelle Ugolini",
+"affiliations": [
+"Eli Lilly and Company Immunology, , Indianapolis, IN 46285, United States"
+]
+},
+{
+"last_name": "Moses",
+"fore_name": "Richard",
+"affiliations": [
+"Eli Lilly and Company Immunology, , Indianapolis, IN 46285, United States"
+]
+},
+{
+"last_name": "Regueiro",
+"fore_name": "Miguel D.",
+"affiliations": [
+"Department of Gastroenterology, Hepatology and Nutrition, Cleveland Clinic , Cleveland, OH 44195, United States"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"bio"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'essai évalue l'efficacité et la tolérance à long terme du mirikizumab sur trois ans dans la maladie de Crohn.",
+"fr_long": "VIVID-2 est une étude d'extension ouverte évaluant le mirikizumab chez des patients atteints de la maladie de Crohn modérée à sévère. Les patients répondeurs à la semaine 52 ont poursuivi un traitement sous-cutané régulier tandis que les non-répondeurs ont reçu une réinduction intraveineuse. L'évaluation intermédiaire a mesuré la rémission clinique et sans corticoïdes. Les données confirment le profil d'efficacité et de sécurité à trois ans."
+},
+{
+"identifiers": {
+"pmid": "43118929",
+"doi": "10.1016/j.immuni.2026.11.004",
+"openalex": "W4409217407"
+},
+"title": "Retroelement-specific tissue-resident CD8+ T cells control skin repair and predisposition to inflammation",
+"abstract": "T cells that reside in barrier tissues contribute to pathogen defense and shape tissue physiology. Here, we examined the nature of antigens recognized by skin-resident T cells. Exposure to exogenous stressors, including non-inflammatory detergents, promoted the accumulation of skin-resident CD8+ T cells bearing gene expression signatures associated with type 17 immunity. These cells were tightly controlled by local regulatory T cells and promoted both wound repair and psoriasiform inflammation in a context-dependent manner. CD8+ T cell responses to sterile stressors suggested self-reactivity, including reactivity toward endogenous retroelements (EREs). Langerhans cells were required for CD8+ T cell accumulation in the skin and uniquely exhibited high ERE expression that increased further upon exogenous stress. CD8+ T cells reactive to LINE-1 elements were detectable at baseline and became a substantial fraction of skin T cell responses induced by both subclinical and pathogenic stress. Thus, tissue-restricted retroelement-specific T cells actively contribute to the peripheral T cell repertoire, with implications for tissue immune contexture and inflammation.",
+"journal": {
+"iso_abbreviation": "Immunity",
+"title": "Immunity"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Wells",
+"fore_name": "Alexandria C.",
+"affiliations": [
+"Metaorganism Immunity Section, Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA. Electronic address: alw551@pitt.edu"
+]
+},
+{
+"last_name": "Link",
+"fore_name": "Verena M.",
+"affiliations": [
+"Metaorganism Immunity Section, Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA"
+]
+},
+{
+"last_name": "Lima-Junior",
+"fore_name": "Djalma Souza",
+"affiliations": [
+"Metaorganism Immunity Section, Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA; Immune Health Laboratory (IRL2029), French National Centre for Scientific Research (CNRS) and Ribeirão Preto Medical School (FMRP) of the São Paulo University (USP), Brazil; National Institute of Science and Technology for Research in Infectious and Chronic Diseases of the Mucosa and Skin, Brazil"
+]
+},
+{
+"last_name": "Smelkinson",
+"fore_name": "Margery G.",
+"affiliations": [
+"Biological Imaging, Research Technology Branch, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA"
+]
+},
+{
+"last_name": "Krishnamurthy",
+"fore_name": "Siddharth R.",
+"affiliations": [
+"Metaorganism Immunity Section, Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA"
+]
+},
+{
+"last_name": "Chi",
+"fore_name": "Liang",
+"affiliations": [
+"Metaorganism Immunity Section, Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA"
+]
+},
+{
+"last_name": "Segrist",
+"fore_name": "Elisha",
+"affiliations": [
+"Metaorganism Immunity Section, Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA"
+]
+},
+{
+"last_name": "Rivera",
+"fore_name": "Claudia A.",
+"affiliations": [
+"Metaorganism Immunity Section, Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA"
+]
+},
+{
+"last_name": "Teijeiro",
+"fore_name": "Ana",
+"affiliations": [
+"Metaorganism Immunity Section, Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA"
+]
+},
+{
+"last_name": "Bouladoux",
+"fore_name": "Nicolas Jean",
+"affiliations": [
+"Metaorganism Immunity Section, Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA"
+]
+},
+{
+"last_name": "Belkaid",
+"fore_name": "Yasmine",
+"affiliations": [
+"Metaorganism Immunity Section, Laboratory of Host Immunity and Microbiome, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA. Electronic address: yasmine.belkaid@pasteur.fr"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"bio"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "La recherche montre que les lymphocytes T CD8 résidents cutanés spécifiques des rétroéléments contrôlent la réparation cutanée et l'inflammation.",
+"fr_long": "Les lymphocytes T résidents des tissus barrières contribuent à la défense contre les pathogènes et à la physiologie tissulaire. L'équipe a analysé la nature des antigènes reconnus par ces cellules dans la peau après exposition à des stress exogènes. Ces stress ont favorisé l'accumulation de lymphocytes T CD8 exprimant des signatures de type 17. Ces cellules favorisent à la fois la cicatrisation et l'inflammation psoriasique selon le contexte."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.resmer.2026.101344",
+"openalex": "W7242292426"
+},
+"title": "Blood eosinophils and COPD exacerbations: The Palomb cohort.",
+"abstract": "Background Eosinophilic inflammation is associated with exacerbations in COPD. This study investigates the relation between blood eosinophil thresholds and exacerbations, from a real-life multicentered prospective study of COPD patients. Material and methods 3,265 patients recruited in France by almost 30 pulmonologists from 2014 to 2025. Blood eosinophil measurements obtained at baseline. Multivariable analyses were used to establish the relation between exacerbations and blood eosinophil count (BEC) thresholds. Receiver Operating Characteristics (ROC) curves were assessed. Results BEC were available for 1,323 patients. 34.5% were women, 26.3% had ≥2 exacerbations. A total 38.7% had BEC <150 cells/µL, 26.2% between 150 – 300 cells/µL and 35.1% had BEC ≥300 cells/µL. In multivariable analysis, 1 exacerbation (vs 0) was associated with BEC between 150-300 (vs <150) (aOR=1.47; CI 95% [1.03 – 2.10]), ≥190 (aOR=1.34; CI 95% [1.01 – 1.78]), ≥150 (aOR=1.38; CI 95% [1.04 – 1.85]) and ≥100 cells/µL (aOR=1.43; CI 95% [1.03 – 2.01]). Having ≥2 exacerbations (vs 0) was associated with BEC ≥300 (vs <150) (aOR=1.46; CI 95% [1.03 – 2.09]), ≥190 (aOR=1.37; CI 95% [1.01 – 1.86]), ≥150 (aOR=1.41; CI 95% [1.03 – 1.94]) and ≥100 cells/µL (aOR=1.57; CI 95% [1.09 – 2.27]). No reliable BEC threshold was identified to discriminate patients with ≥2 exacerbations (AUC=0.515). Conclusion In a real-life cohort, COPD exacerbations were associated with blood eosinophils, especially with lower thresholds.",
+"journal": {
+"iso_abbreviation": "Respiratory Medicine and Research",
+"title": "Respiratory Medicine and Research"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Jestin-Guyon",
+"fore_name": "Nolwenn",
+"affiliations": [
+"Bordeaux University, INSERM, Bordeaux Population Health Research Center, team: EPICENE, UMR1219, Bordeaux, France"
+]
+},
+{
+"last_name": "Bernady",
+"fore_name": "Alain",
+"affiliations": [
+"Department of Pulmonology, Cardio-respiratory Medical Center Toki Eder, Combo-les-Bains, France"
+]
+},
+{
+"last_name": "Berteaud",
+"fore_name": "Émilie",
+"affiliations": [
+"Bordeaux University, INSERM, Bordeaux Population Health Research Center, team: EPICENE, UMR1219, Bordeaux, France"
+]
+},
+{
+"last_name": "Betancourt-Rial",
+"fore_name": "Z.",
+"affiliations": [
+"Bordeaux University, INSERM, Bordeaux Population Health Research Center, team: EPICENE, UMR1219, Bordeaux, France"
+]
+},
+{
+"last_name": "Moinard",
+"fore_name": "Jean",
+"affiliations": [
+"Department of Pulmonology, Polyclinic Bordeaux Nord, Bordeaux, France"
+]
+},
+{
+"last_name": "Falque",
+"fore_name": "Laurent",
+"affiliations": [
+"Department of Pulmonology, Medical Center Bordeaux Rive Droite, Lormont, France"
+]
+},
+{
+"last_name": "Guillou",
+"fore_name": "Frederic Le",
+"affiliations": [
+"Medical Office, La Rochelle, France"
+]
+},
+{
+"last_name": "Molimard",
+"fore_name": "Mathieu",
+"affiliations": [
+"Department of Clinical Pharmacology, Pellegrin University Hospital, Bordeaux, France"
+]
+},
+{
+"last_name": "Nguyen",
+"fore_name": "Laurent",
+"affiliations": [
+"Department of Pulmonology, Saint Augustin Clinic, Bordeaux, France"
+]
+},
+{
+"last_name": "Nocent",
+"fore_name": "Cécilia",
+"affiliations": [
+"Department of Pulmonology, Hospital Center Côte Basque, Bayonne, France"
+]
+},
+{
+"last_name": "Ozier",
+"fore_name": "Annaïg",
+"affiliations": [
+"Department of Pulmonology, Saint Augustin Clinic, Bordeaux, France"
+]
+},
+{
+"last_name": "Staali",
+"fore_name": "Mohammed",
+"affiliations": [
+"Department of Pulmonology, Avicenne Rehabilitation Center, Libourne, France"
+]
+},
+{
+"last_name": "Rahérison",
+"fore_name": "Chantal",
+"affiliations": [
+"Bordeaux University, INSERM, Bordeaux Population Health Research Center, team: EPICENE, UMR1219, Bordeaux, France",
+"Department of Pulmonology, Guadeloupe University Hospital, Pointe-à-Pitre, West French Indies"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"bio"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'étude évalue la relation entre les seuils d'éosinophiles sanguins et les exacerbations de BPCO dans une cohorte multicentrique.",
+"fr_long": "L'inflammation éosinophilique est liée aux exacerbations de la broncho-pneumopathie chronique obstructive. Cette étude prospective menée en France a inclus plus de 3000 patients pour analyser les seuils de numération des éosinophiles sanguins. Les chercheurs ont utilisé des analyses multivariées et des courbes ROC sur un sous-groupe de patients. Les résultats précisent l'association entre ces taux cellulaires et la fréquence des exacerbations."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.rhum.2026.10.179",
+"openalex": "W7242374591"
+},
+"title": "Polyarthrite rhumatoïde réfractaire : discordance entre activité clinique et inflammation synoviale",
+"abstract": "",
+"journal": {
+"iso_abbreviation": "Revue du Rhumatisme",
+"title": "Revue du Rhumatisme"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Lesturgie-Talarek",
+"fore_name": "Manon",
+"affiliations": [
+"Rhumatologie, hôpital Cochin, Paris, France"
+]
+},
+{
+"last_name": "Larousserie",
+"fore_name": "F.",
+"affiliations": [
+"Anatomopathologie, hôpital Cochin, AP–HP, Paris, France"
+]
+},
+{
+"last_name": "Thévenin",
+"fore_name": "F.",
+"affiliations": [
+"Radiologie, hôpital Cochin, Paris, France"
+]
+},
+{
+"last_name": "Ghossan",
+"fore_name": "Roba",
+"affiliations": [
+"Rhumatologie, hôpital Cochin, Paris, France"
+]
+},
+{
+"last_name": "Hilliquin",
+"fore_name": "Stéphane",
+"affiliations": [
+"Rhumatologie, hôpital Cochin, Paris, France"
+]
+},
+{
+"last_name": "Fogel",
+"fore_name": "O.",
+"affiliations": [
+"Rhumatologie, hôpital Cochin, Paris, France"
+]
+},
+{
+"last_name": "Allanore",
+"fore_name": "Y.",
+"affiliations": [
+"Rhumatologie, hôpital Cochin, Paris, France"
+]
+},
+{
+"last_name": "Avouac",
+"fore_name": "J.",
+"affiliations": [
+"Rhumatologie, hôpital Cochin, Paris, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"bio"
+],
+"got": "2026-12-04",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'article analyse la discordance entre l'activité clinique et l'inflammation synoviale dans la polyarthrite rhumatoïde réfractaire.",
+"fr_long": "La prise en charge de la polyarthrite rhumatoïde réfractaire présente des défis diagnostiques et thérapeutiques majeurs. Cet article examine la contradiction parfois observée entre les scores d'activité clinique mesurés chez le patient et le niveau réel d'inflammation synoviale. Le résumé disponible ne détaille pas les méthodes spécifiques ni les conclusions chiffrées de cette analyse."
+},
 {
 "identifiers": {
 "pmid": "43066907",
@@ -419,7 +4129,8 @@
 ],
 "got": "2026-12-03",
 "sources": [
-"PubMed"
+"PubMed",
+"OpenAlex"
 ],
 "fr": "Analyse de la reprise des traitements anticoagulants après une intervention chirurgicale programmée.",
 "fr_long": "Environ dix pour cent des patients sous anticoagulants nécessitent chaque année une intervention invasive programmée. Si la gestion préopératoire est bien codifiée, les protocoles de reprise postopératoire restent incertains et comportent des risques hémorragiques majeurs. Le moment de la reprise doit désormais équilibrer le risque thromboembolique et l'impact sur les saignements. De nouvelles données suggèrent de différer la reprise de l'anticoagulation et de limiter les indications de relais."
@@ -7793,7 +11504,9 @@
 "got": "2026-12-03",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Un agriculteur de 62 ans atteint d'une pneumonie et d'une atélectasie a reçu une antibiothérapie prolongée.",
+"fr_long": "Les pneumonies acquises en communauté nécessitent souvent des choix thérapeutiques rapides malgré des incertitudes diagnostiques initiales. L'observation clinique décrit le parcours de soin d'un agriculteur rural confronté à des complications pulmonaires sévères. Les cliniciens ont administré une antibiothérapie prolongée après une exploration par imagerie médicale. Ce cas souligne l'importance d'une adaptation thérapeutique rapide face à des présentations cliniques complexes."
 },
 {
 "identifiers": {
@@ -12452,7 +16165,9 @@
 "got": "2026-12-03",
 "sources": [
 "PubMed"
-]
+],
+"fr": "La Société internationale d'athérosclérose publie un consensus sur l'évaluation et la gestion du risque cardiovasculaire lié à l'hypertriglycéridémie.",
+"fr_long": "La prévalence de l'hypertriglycéridémie augmente à cause de l'obésité et du diabète, accroissant le risque cardiovasculaire. L'évaluation repose sur des tests sanguins mesurant les lipoprotéines riches en triglycérides souvent sous-diagnostiquées. Le groupe d'experts détaille les approches thérapeutiques combinant modifications du mode de vie et traitements médicamenteux. Ce texte fournit des recommandations pratiques pour améliorer la prise en charge clinique de ces patients."
 },
 {
 "identifiers": {
@@ -15881,7 +19596,9 @@
 "got": "2026-12-03",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "L'histone déméthylase KDM6B régule les macrophages périvasculaires pour préserver l'équilibre adipogénique.",
+"fr_long": "Le tissu adipeux blanc protège contre les maladies métaboliques grâce à des programmes épigénétiques encore mal compris. Les chercheurs ont analysé le rôle de la déméthylase KDM6B dans le maintien des macrophages périvasculaires chez la souris et l'humain. L'inactivation de KDM6B reprogramme ces cellules immunitaires, entraînant une altération de l'adipogenèse. Ces résultats mettent en lumière de nouvelles cibles cellulaires pour traiter les troubles métaboliques."
 },
 {
 "identifiers": {
@@ -18192,11 +21909,13 @@
 ],
 "source": "PubMed",
 "themes": [
-"immuno"
+"immuno",
+"bio"
 ],
 "got": "2026-12-03",
 "sources": [
-"PubMed"
+"PubMed",
+"OpenAlex"
 ],
 "fr": "Évaluation de la dose, de l'efficacité et de la sécurité du nivolumab associé au relatlimab dans le mélanome avancé.",
 "fr_long": "L'essai RELATIVITY-020 évalue le traitement par nivolumab combiné au relatlimab chez des patients atteints de mélanome avancé. La cohorte E s'est concentrée spécifiquement sur l'évaluation des doses de cette association thérapeutique. Les résultats fournissent des données cruciales sur l'efficacité antitumorale et le profil de sécurité de la combinaison. Ces informations permettent d'optimiser la prise en charge des patients en oncologie thoracique et cutanée."
@@ -23649,7 +27368,10 @@
 ],
 "source": "OpenAlex",
 "themes": [
-"immuno"
+"immuno",
+"hemo",
+"onco",
+"bio"
 ],
 "got": "2026-12-03",
 "sources": [
@@ -24649,7 +28371,9 @@
 "got": "2026-12-03",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Caractérisation phytochimique et évaluation des propriétés de protection cutanée d'un extrait de Xanthium strumarium.",
+"fr_long": "Le stress oxydatif induit par les UV provoque des dommages cutanés impliquant inflammation et altération de la mélanogénèse. Les auteurs ont analysé la composition chimique de l'extrait de Xanthium strumarium en combinant spectrométrie de masse et tests in vitro. Les analyses ont permis d'identifier plusieurs composés phytochimiques dotés d'activités biologiques antioxydantes. Cette démarche valorise des sources naturelles pour le développement de nouveaux agents photoprotecteurs."
 },
 {
 "identifiers": {
@@ -25577,7 +29301,9 @@
 "got": "2026-12-03",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Le phénotypage lymphocytaire T identifie un état CD8+ CD57+ associé à une progression rapide dans le lymphome diffus à grandes cellules B.",
+"fr_long": "Le lymphome diffus à grandes cellules B présente une forte hétérogénéité liée aux interactions entre la tumeur et le système immunitaire. L'équipe a utilisé la cytométrie en flux pour analyser à haute résolution les cellules tumorales et les lymphocytes T infiltrants. La cohorte de découverte a révélé qu'un enrichissement en lymphocytes T CD8+ CD57+ corrélait avec une évolution clinique plus défavorable. Cette signature cellulaire affine le pronostic des patients atteints de cette hémopathie."
 },
 {
 "identifiers": {
@@ -35004,7 +38730,8 @@
 ],
 "source": "PubMed",
 "themes": [
-"bio"
+"bio",
+"immuno"
 ],
 "got": "2026-12-03",
 "sources": [
@@ -39688,7 +43415,9 @@
 "got": "2026-12-03",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Évaluation de l'efficacité des anticorps bispécifiques CD3xCD20 dans le lymphome indolent transformé en rechute ou réfractaire.",
+"fr_long": "Le lymphome non hodgkinien indolent transformé possède un pronostic traditionnellement sombre en cas de rechute ou de résistance thérapeutique. Les immunothérapies par anticorps bispécifiques, comme l'épcoritamab et le glofitamab, offrent de nouvelles perspectives en oncologie. Une cohorte multicentrique a évalué l'efficacité et la tolérance de ces molécules chez des patients en échec thérapeutique préalable. Les résultats confirment l'intérêt de cette stratégie alternative pour des populations aux options thérapeutiques limitées."
 },
 {
 "identifiers": {

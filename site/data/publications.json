@@ -1,7 +1,3730 @@
 {
-"generated": "2026-12-08",
+"generated": "2026-12-09",
 "erreurs": [],
 "articles": [
+{
+"identifiers": {
+"pmid": "43008757",
+"doi": "10.1016/S2352-4642(26)00240-3"
+},
+"title": "Incidence and predictors of suboptimal functional outcomes despite successful reperfusion in paediatric stroke: a cohort study from the Save ChildS Pro registry.",
+"abstract": "Successful vessel reperfusion with persistent clinical deficit occurs in 40-60% of adults undergoing mechanical thrombectomy but has never been characterised in childhood stroke. We aimed to determine the incidence and predictors of so-called futile recanalisation, in which the occluded artery is reopened but the patient does not recover good function, in paediatric mechanical thrombectomy for acute ischaemic stroke. We retrospectively analysed prospectively collected data from the Save ChildS Pro registry, an international, multicentre, observational registry that included children aged 28 days to 18 years presenting with acute ischaemic stroke across 45 centres in 12 countries between Jan 1, 2020, and Aug 31, 2023. Patients who underwent endovascular thrombectomy and had successful recanalisation (expanded Treatment in Cerebral Infarction [eTICI] grade ≥2b) were included. The primary outcome was suboptimal functional outcome despite successful recanalisation, defined as a modified Rankin Scale (mRS) score greater than 2 at 90 days, on a scale from 0 (no symptoms) to 6 (death) on which 0-2 denotes functional independence; three additional thresholds (mRS score >1, Pediatric Stroke Outcome Measure [PSOM] >1·0, and PSOM >0·5) were analysed as sensitivity analyses. Adjusted associations between candidate predictors (age, baseline Pediatric National Institutes of Health Stroke Scale [PedNIHSS] score, baseline Alberta Stroke Program Early CT Score [ASPECTS], and final eTICI grade",
+"journal": {
+"iso_abbreviation": "Lancet Child Adolesc Health",
+"title": "The Lancet. Child & adolescent health"
+},
+"publication_date": {
+"year": "2026",
+"month": "11",
+"day": "10"
+},
+"authors": [
+{
+"last_name": "Dmytriw",
+"fore_name": "Adam A",
+"affiliations": [
+"Oxford Neurovascular and Neuroradiology Unit, Nuffield Department of Surgical Sciences, Medical Sciences Division, University of Oxford, Oxford, UK; Neuroendovascular Program, Massachusetts General Hospital and Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA; Neurointerventional and Neuroanalytics Consortium (NAN-C), School of Medicine, Toronto Metropolitan University, Toronto, ON, Canada. Electronic address: adam.dmytriw@nds.ox.ac.uk."
+]
+},
+{
+"last_name": "Kiani",
+"fore_name": "Iman",
+"affiliations": [
+"Neurointerventional and Neuroanalytics Consortium (NAN-C), School of Medicine, Toronto Metropolitan University, Toronto, ON, Canada; Students' Scientific Research Center, Tehran University of Medical Sciences, Tehran, Iran."
+]
+},
+{
+"last_name": "Bhatia",
+"fore_name": "Kartik",
+"affiliations": [
+"Children's Hospital at Westmead Clinic School, Faculty of Medicine and Health, University of Sydney, Sydney, NSW, Australia."
+]
+},
+{
+"last_name": "Abruzzo",
+"fore_name": "Todd",
+"affiliations": [
+"Department of Neurosurgery, Barrow Neurological Institute, Phoenix, AZ, USA; Department of Radiology, Phoenix Children's Hospital, Phoenix, AZ, USA."
+]
+},
+{
+"last_name": "Pabst",
+"fore_name": "Lisa",
+"affiliations": [
+"Division of Pediatric Neurology, Department of Pediatrics, University of Utah School of Medicine, Salt Lake City, UT, USA."
+]
+},
+{
+"last_name": "Fraser",
+"fore_name": "Stuart",
+"affiliations": [
+"Division of Child and Adolescent Neurology, Department of Pediatrics, The University of Texas McGovern Medical School, Houston, TX, USA."
+]
+},
+{
+"last_name": "Chung",
+"fore_name": "Melissa G",
+"affiliations": [
+"Division of Critical Care Medicine and Division of Pediatric Neurology, Department of Pediatrics, Nationwide Children's Hospital and The Ohio State University, Columbus, OH, USA."
+]
+},
+{
+"last_name": "Lo",
+"fore_name": "Warren",
+"affiliations": [
+"Department of Pediatrics and Department of Neurology, Nationwide Children's Hospital and The Ohio State University, Columbus, OH, USA."
+]
+},
+{
+"last_name": "Othman",
+"fore_name": "Ahmed",
+"affiliations": [
+"Department of Neuroradiology, University Medical Center of the Johannes Gutenberg University, Mainz, Germany; Department of Diagnostic and Interventional Neuroradiology, Hannover Medical School, Hannover, Germany."
+]
+},
+{
+"last_name": "Steinmetz",
+"fore_name": "Sebastian",
+"affiliations": [
+"Department of Neuroradiology, University Medical Center of the Johannes Gutenberg University, Mainz, Germany."
+]
+},
+{
+"last_name": "Jensen-Kondering",
+"fore_name": "Ulf",
+"affiliations": [
+"Department of Radiology and Neuroradiology, University Medical Center Schleswig-Holstein, Kiel, Germany; Department of Neuroradiology, University Medical Center Schleswig-Holstein, Lübeck, Germany."
+]
+},
+{
+"last_name": "Schob",
+"fore_name": "Stefan",
+"affiliations": [
+"Department of Radiology and Neuroradiology, University Hospital Halle, Halle, Germany."
+]
+},
+{
+"last_name": "Kaiser",
+"fore_name": "Daniel P O",
+"affiliations": [
+"Institute of Neuroradiology, Medical Faculty and University Hospital Carl Gustav Carus, Dresden University of Technology, Dresden, Germany."
+]
+},
+{
+"last_name": "Marik",
+"fore_name": "Wolfgang",
+"affiliations": [
+"Department of Neuroradiology, Medical University of Vienna, Vienna, Austria."
+]
+},
+{
+"last_name": "Wendl",
+"fore_name": "Christina",
+"affiliations": [
+"Institute of Radiology, University Hospital Regensburg, Regensburg, Germany."
+]
+},
+{
+"last_name": "Kleffner",
+"fore_name": "Ilka",
+"affiliations": [
+"Department of Neurology, University Hospital Knappschaftskrankenhaus, Ruhr University Bochum, Bochum, Germany."
+]
+},
+{
+"last_name": "Henkes",
+"fore_name": "Hans",
+"affiliations": [
+"Neuroradiological Clinic, Katharinenhospital, Klinikum Stuttgart, Stuttgart, Germany."
+]
+},
+{
+"last_name": "Kraehling",
+"fore_name": "Hermann",
+"affiliations": [
+"Clinic for Radiology, Department for Interventional Neuroradiology, University of Münster, Münster, Germany."
+]
+},
+{
+"last_name": "Dan Linh Nguyen-Kim",
+"fore_name": "Thi",
+"affiliations": [
+"Department of Radiology and Neuroradiology, Stadtspital Zürich, Zürich, Switzerland."
+]
+},
+{
+"last_name": "Chapot",
+"fore_name": "René",
+"affiliations": [
+"Department of Neuroradiology, Alfried-Krupp-Krankenhaus, Essen, Germany."
+]
+},
+{
+"last_name": "Yilmaz",
+"fore_name": "Umut",
+"affiliations": [
+"Department of Neuroradiology, Saarland University Hospital, Homburg, Germany."
+]
+},
+{
+"last_name": "Wang",
+"fore_name": "Furene",
+"affiliations": [
+"Department of Paediatrics, Khoo Teck Puat-National University Children's Medical Institute, National University Hospital, Singapore."
+]
+},
+{
+"last_name": "Hafeez",
+"fore_name": "Muhammad Ubaid",
+"affiliations": [
+"Department of Neurology, Baylor College of Medicine, Houston, TX, USA."
+]
+},
+{
+"last_name": "Requejo",
+"fore_name": "Flavio",
+"affiliations": [
+"Department of Neuroradiology, Hospital de Pediatría J P Garrahan, Buenos Aires, Argentina."
+]
+},
+{
+"last_name": "Limbucci",
+"fore_name": "Nicola",
+"affiliations": [
+"Department of Interventional Neuroradiology, Careggi University Hospital, Florence, Italy."
+]
+},
+{
+"last_name": "Kauffmann",
+"fore_name": "Birgit",
+"affiliations": [
+"Department of Pediatrics and Adolescent Medicine, Eltern-Kind-Zentrum Prof Hess, Klinikum Bremen Mitte, Bremen, Germany."
+]
+},
+{
+"last_name": "Möhlenbruch",
+"fore_name": "Markus",
+"affiliations": [
+"Department of Neuroradiology, Heidelberg University Hospital, Heidelberg, Germany."
+]
+},
+{
+"last_name": "Nikoubashman",
+"fore_name": "Omid",
+"affiliations": [
+"Department of Neuroradiology, Aachen University, Aachen, Germany."
+]
+},
+{
+"last_name": "Schellinger",
+"fore_name": "Peter D",
+"affiliations": [
+"Department of Neurology and Neurogeriatrics, University Clinic of the Ruhr-Universität Bochum, Minden, Germany."
+]
+},
+{
+"last_name": "Hasan",
+"fore_name": "Zuha",
+"affiliations": [
+"Neuroendovascular Program, Massachusetts General Hospital and Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA."
+]
+},
+{
+"last_name": "Dugar",
+"fore_name": "Franja",
+"affiliations": [
+"Department of Radiology and Neuroradiology, Stadtspital Zürich, Zürich, Switzerland."
+]
+},
+{
+"last_name": "Musolino",
+"fore_name": "Patricia",
+"affiliations": [
+"Department of Neurology, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA."
+]
+},
+{
+"last_name": "Alawieh",
+"fore_name": "Ali",
+"affiliations": [
+"Department of Neurosurgery, Emory University School of Medicine, Atlanta, GA, USA."
+]
+},
+{
+"last_name": "Wilson",
+"fore_name": "Jenny",
+"affiliations": [
+"Division of Pediatric Neurology, Oregon Health and Science University, Portland, OR, USA."
+]
+},
+{
+"last_name": "Grieb",
+"fore_name": "Dominik",
+"affiliations": [
+"Department of Radiology and Neuroradiology, Sana Kliniken Duisburg, Duisburg, Germany; Department of Diagnostic and Interventional Neuroradiology, Hannover Medical School, Hannover, Germany."
+]
+},
+{
+"last_name": "Gersing",
+"fore_name": "Alexandra S",
+"affiliations": [
+"Department of Neuroradiology, LMU University Hospital, LMU Munich, Munich, Germany."
+]
+},
+{
+"last_name": "Liebig",
+"fore_name": "Thomas",
+"affiliations": [
+"Department of Neuroradiology, LMU University Hospital, LMU Munich, Munich, Germany."
+]
+},
+{
+"last_name": "Olivieri",
+"fore_name": "Martin",
+"affiliations": [
+"Pediatric Thrombosis and Hemostasis Unit, Dr von Hauner Children's Hospital, LMU Munich, Munich, Germany."
+]
+},
+{
+"last_name": "Schwabova",
+"fore_name": "Jaroslava Paulasova",
+"affiliations": [
+"Department of Paediatric Neurology, Comprehensive Stroke Center, Second Faculty of Medicine, Charles University and Motol University Hospital, Prague, Czech Republic; Department of Neurology, Comprehensive Stroke Center, Second Faculty of Medicine, Charles University and Motol University Hospital, Prague, Czech Republic."
+]
+},
+{
+"last_name": "Tomek",
+"fore_name": "Ales",
+"affiliations": [
+"Department of Neurology, Comprehensive Stroke Center, Second Faculty of Medicine, Charles University and Motol University Hospital, Prague, Czech Republic."
+]
+},
+{
+"last_name": "Papanagiotou",
+"fore_name": "Panagiotis",
+"affiliations": [
+"Department of Diagnostic and Interventional Neuroradiology, Hospital Bremen-Mitte/Bremen-Ost, Bremen, Germany; First Department of Radiology, School of Medicine, National and Kapodistrian University of Athens, Areteion Hospital, Athens, Greece."
+]
+},
+{
+"last_name": "Boulouis",
+"fore_name": "Grégoire",
+"affiliations": [
+"Diagnostic and Interventional Neuroradiology, CIC-IT 1415, Imaging Brain and Neuropsychiatry (iBraiN), UMR INSERM U1253, Tours University Hospital, Université de Tours, Tours, France; French Center for Pediatric Stroke, Paris, France."
+]
+},
+{
+"last_name": "Naggara",
+"fore_name": "Olivier",
+"affiliations": [
+"French Center for Pediatric Stroke, Paris, France; Department of Pediatric Radiology, Necker Sick Children's Hospital Université Paris Cité, Paris, France."
+]
+},
+{
+"last_name": "Fox",
+"fore_name": "Christine K",
+"affiliations": [
+"Department of Neurology and Department of Pediatrics, University of California San Francisco, San Francisco, CA, USA."
+]
+},
+{
+"last_name": "Orlov",
+"fore_name": "Kirill",
+"affiliations": [
+"Research Center of Endovascular Neurosurgery, Federal Center of Brain Research and Neuro Technologies of FMBA, Moscow, Russia."
+]
+},
+{
+"last_name": "Kuznetsova",
+"fore_name": "Alexandra",
+"affiliations": [
+"Division of Neuroradiology and Division of Neurointervention, Hospital for Sick Children, University of Toronto, Toronto, ON, Canada."
+]
+},
+{
+"last_name": "Parra-Farinas",
+"fore_name": "Carmen",
+"affiliations": [
+"Division of Neuroradiology and Division of Neurointervention, Hospital for Sick Children, University of Toronto, Toronto, ON, Canada."
+]
+},
+{
+"last_name": "Muthusami",
+"fore_name": "Prakash",
+"affiliations": [
+"Division of Neuroradiology and Division of Neurointervention, Hospital for Sick Children, University of Toronto, Toronto, ON, Canada."
+]
+},
+{
+"last_name": "Regenhardt",
+"fore_name": "Robert W",
+"affiliations": [
+"Department of Neurology, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA."
+]
+},
+{
+"last_name": "Martinez",
+"fore_name": "Mesha L",
+"affiliations": [
+"Department of Radiology, Texas Children's Hospital, Baylor College of Medicine, Houston, TX, USA."
+]
+},
+{
+"last_name": "Brechbühl",
+"fore_name": "Daniel",
+"affiliations": [
+"Division of Neuropaediatrics, Development and Rehabilitation, Department of Paediatrics, Inselspital, Bern University Hospital, University of Bern, Bern, Switzerland; Graduate School for Health Sciences, University of Bern, Bern, Switzerland; Department of Neurology, Johns Hopkins School of Medicine, Baltimore, MD, USA."
+]
+},
+{
+"last_name": "Steinlin",
+"fore_name": "Maja",
+"affiliations": [
+"Graduate School for Health Sciences, University of Bern, Bern, Switzerland."
+]
+},
+{
+"last_name": "Sun",
+"fore_name": "Lisa R",
+"affiliations": [
+"Department of Neurology, Johns Hopkins School of Medicine, Baltimore, MD, USA."
+]
+},
+{
+"last_name": "Hassan",
+"fore_name": "Ameer E",
+"affiliations": [
+"Department of Neurology, University of Texas Rio Grande Valley, Harlingen, TX, USA."
+]
+},
+{
+"last_name": "Kemmling",
+"fore_name": "André",
+"affiliations": [
+"Department of Neuroradiology, University of Marburg, Marburg, Germany."
+]
+},
+{
+"last_name": "Lee",
+"fore_name": "Sarah",
+"affiliations": [
+"Division of Child Neurology, Department of Neurology, Stanford University, Stanford, CA, USA."
+]
+},
+{
+"last_name": "Fullerton",
+"fore_name": "Heather J",
+"affiliations": [
+"Department of Neurology and Department of Pediatrics, University of California San Francisco, San Francisco, CA, USA."
+]
+},
+{
+"last_name": "Fiehler",
+"fore_name": "Jens",
+"affiliations": [
+"Department of Diagnostic and Interventional Neuroradiology, University Medical Center Hamburg-Eppendorf, Hamburg, Germany."
+]
+},
+{
+"last_name": "Psychogios",
+"fore_name": "Marios-Nikos",
+"affiliations": [
+"Department of Neuroradiology, University Hospital Basel, Basel, Switzerland."
+]
+},
+{
+"last_name": "Wildgruber",
+"fore_name": "Moritz",
+"affiliations": [
+"Department of Radiology, LMU University Hospital, Munich, Germany."
+]
+},
+{
+"last_name": "Sporns",
+"fore_name": "Peter B",
+"affiliations": [
+"Department of Radiology and Neuroradiology, Stadtspital Zürich, Zürich, Switzerland; Department of Diagnostic and Interventional Neuroradiology, University Medical Center Hamburg-Eppendorf, Hamburg, Germany; Department of Neuroradiology, University Hospital Basel, Basel, Switzerland."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-09",
+"sources": [
+"PubMed"
+],
+"fr": "Détermination de la fréquence et des facteurs prédictifs de la recanalisation futile chez les enfants traités pour un AVC ischémique.",
+"fr_long": "La recanalisation futile se produit lorsque l'artère occluse est rouverte sans récupération fonctionnelle adéquate chez les patients. Les auteurs ont analysé rétrospectivement les données du registre international Save ChildS Pro pour évaluer ce phénomène en pédiatrie. Ils ont examiné les enfants âgés de 28 jours à 18 ans ayant subi une thrombectomie mécanique pour un AVC ischémique aigu. Ces travaux permettent de mieux caractériser les complications fonctionnelles malgré une reperfusion vasculaire réussie chez l'enfant."
+},
+{
+"identifiers": {
+"pmid": "43158068",
+"doi": "10.1093/eurheartj/ehag916"
+},
+"title": "Cardiovascular Safety at the Heart of Cancer Care: a European Society of Cardiology-Cardiovascular Round Table Report.",
+"abstract": "Advances in oncologic therapies have improved survival of patients with cancer; however, cardiovascular toxicity has emerged as a major determinant of long-term outcomes. Contemporary anticancer treatments are associated with complex, multifaceted, and sometimes delayed cardiovascular effects, which may not have been fully captured by previous oncology and cardio-oncology trial designs or adequately reflected in current monitoring strategies. These challenges were addressed during the European Society of Cardiology (ESC) Cardiovascular Round Table (CRT) on Cardio-Oncology, which convened experts from academia, regulatory bodies, industry, and patient advocates. Discussions, structured around plenary and breakout sessions, focused on persistent gaps in cardiovascular risk assessment, surveillance, and endpoint harmonization across clinical studies and real-world practice. Key priorities included the development of personalized cardiovascular risk stratification approaches integrating clinical data, advanced imaging, serum biomarkers, artificial intelligence and machine learning-enabled digital health tools, as well as improved representation of patients with pre-existing cardiovascular disease in cancer trials and vice-versa. Additional needs included the adoption of a common, standardized minimum cardiovascular dataset to support comparability across studies and systematic involvement of cardio-oncology experts in haemato-oncology trial design. Another recurring theme was the",
+"journal": {
+"iso_abbreviation": "Eur Heart J",
+"title": "European heart journal"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "09"
+},
+"authors": [
+{
+"last_name": "Lopez-Fernandez",
+"fore_name": "Teresa",
+"affiliations": [
+"Cardiology Department, Cardio-Oncology Unit. La Paz University Hospital, IdiPAZ Research Institute, Paseo de la Castellana, 261, 28046, Madrid, Spain."
+]
+},
+{
+"last_name": "Linde",
+"fore_name": "Cecilia",
+"affiliations": [
+"Heart, Vascular and Neurology Theme, Heart Failure Section, Karolinska University Hospital, Stockholm, Sweden.",
+"Department of Medicine, Cardiology Unit, Karolinska Institutet, Stockholm, Sweden."
+]
+},
+{
+"last_name": "Price",
+"fore_name": "Susanna",
+"affiliations": [
+"Heart, Lung and Critical Care Division, Royal Brompton Hospital, National Heart & Lung Institute, Imperial College London, London, UK."
+]
+},
+{
+"last_name": "Camilli",
+"fore_name": "Massimiliano",
+"affiliations": [
+"Department of Cardiovascular Medicine, Fondazione Policlinico Universitario A. Gemelli IRCCS, L.go A. Gemelli, Rome, Italy.",
+"Department of Cardiovascular and Pulmonary Sciences, Catholic University of the Sacred Heart, Rome, Italy."
+]
+},
+{
+"last_name": "Ameri",
+"fore_name": "Pietro",
+"affiliations": [
+"Department of Internal Medicine, University of Genova, Genova, Italy.",
+"Translational Cardiovascular Unit, AOM-IRCCS Ospedale Policlinico San Martino, Genova, Italy."
+]
+},
+{
+"last_name": "Archibald",
+"fore_name": "Steve J",
+"affiliations": [
+"School of Biomedical Engineering and Imaging Sciences, Faculty of Life Sciences and Medicine, Kings College University, London, UK."
+]
+},
+{
+"last_name": "Aznar",
+"fore_name": "Marianne C",
+"affiliations": [
+"Division of Cancer Sciences, School of Medical Sciences, Faculty of Biology Medicine and Health, University of Manchester, Manchester, UK.",
+"The Christie Hospital NHS Foundation Trust, Manchester, UK."
+]
+},
+{
+"last_name": "Bergler-Klein",
+"fore_name": "Jutta",
+"affiliations": [
+"Department of Internal Medicine II, Division of Cardiology, Medical University of Vienna, Vienna, Austria."
+]
+},
+{
+"last_name": "Boriani",
+"fore_name": "Giuseppe",
+"affiliations": [
+"Department of Biomedical, Metabolic and Neural Sciences, University of Modena and Reggio Emilia, Policlinico di Modena, Modena, Italy."
+]
+},
+{
+"last_name": "Brioli",
+"fore_name": "Annamaria",
+"affiliations": [
+"Clinic for Hematology, Hemostasis, Oncology and Cell Therapy, Hannover Medical School, Hannover, Germany."
+]
+},
+{
+"last_name": "Bucciarelli-Ducci",
+"fore_name": "Chiara",
+"affiliations": [
+"School of Biomedical Engineering and Imaging Sciences, Faculty of Life Sciences and Medicine, Kings College University, London, UK.",
+"Royal Brompton and Harefield Hospitals, Guys & St Thomas NHS Trust, London, UK."
+]
+},
+{
+"last_name": "Crea",
+"fore_name": "Filippo",
+"affiliations": [
+"Center of Excellence of Cardiovascular Sciences, Ospedale Isola Tiberina-Gemelli Isola, Rome, Italy."
+]
+},
+{
+"last_name": "de Azambuja",
+"fore_name": "Evandro",
+"affiliations": [
+"Institut Jules Bordet, Hôpital Universitaire de Bruxelles (H.U.B), Université Libre de Bruxelles (ULB), Brussels, Belgium."
+]
+},
+{
+"last_name": "De Melis",
+"fore_name": "Mirko",
+"affiliations": [
+"Medtronic Bakken Research Centre, Maastricht, The Netherlands."
+]
+},
+{
+"last_name": "Delgado",
+"fore_name": "Victoria",
+"affiliations": [
+"Heart Institute, Hospital Universitari Germans Trias i Pujol, Badalona, Spain."
+]
+},
+{
+"last_name": "Farmakis",
+"fore_name": "Dimitrios",
+"affiliations": [
+"Heart Failure Unit, Department of Cardiology, Athens University Hospital Attikon, National and Kapodistrian University of Athens School of Medicine, Athens, Greece."
+]
+},
+{
+"last_name": "Fuereder",
+"fore_name": "Thorsten",
+"affiliations": [
+"Division of Oncology, Department of Medicine I, Medical University of Vienna, Vienna, Austria."
+]
+},
+{
+"last_name": "Gomez-Outes",
+"fore_name": "Antonio",
+"affiliations": [
+"Spanish Agency of Medicines and Medical Devices (AEMPS), Madrid, Spain."
+]
+},
+{
+"last_name": "Guarneri",
+"fore_name": "Valentina",
+"affiliations": [
+"Medical Oncology 2, Veneto Institute of Oncology IOV-IRCCS, Padua, Italy.",
+"Department of Surgery, Oncology and Gastroenterology, University of Padova, Padova, Italy."
+]
+},
+{
+"last_name": "Gulati",
+"fore_name": "Geeta",
+"affiliations": [
+"Department of Cardiology, Oslo University Hospital Ulleval, Oslo, Norway.",
+"K.G. Jebsen Centre for Cardiac Biomarkers, Institute of Clinical Medicine, Faculty of Medicine, University of Oslo, Oslo, Norway."
+]
+},
+{
+"last_name": "Herrmann",
+"fore_name": "Joerg",
+"affiliations": [
+"Department of Cardiovascular Medicine, Mayo Clinic, Rochester, MN, USA."
+]
+},
+{
+"last_name": "Irs",
+"fore_name": "Alar",
+"affiliations": [
+"Heart Clinic of the Tartu University Hospital, Tartu, Estonia.",
+"State Agency of Medicines, Tartu, Estonia."
+]
+},
+{
+"last_name": "Lüscher",
+"fore_name": "Thomas Felix",
+"affiliations": [
+"Heart Division, Royal Brompton and Harefield Hospitals, Sydney Street, London, UK.",
+"National Heart and Lung Institute, Imperial College, Guy Scadding Building, London, UK.",
+"School of Cardiovascular and Metabolic Medicine & Sciences, King's College London, London, UK.",
+"Center for Molecular Cardiology, University of Zurich, Schlieren, Switzerland."
+]
+},
+{
+"last_name": "Macedo",
+"fore_name": "Ariane Vieira Scarlatelli",
+"affiliations": [
+"Faculty of Medical Sciences of Santa Casa de São Paulo, São Paulo, Brazil."
+]
+},
+{
+"last_name": "Mirabel",
+"fore_name": "Mariana",
+"affiliations": [
+"Cardiology Department, Institut Médico-Chirurgical Montsouris, Paris, France."
+]
+},
+{
+"last_name": "Novo",
+"fore_name": "Giuseppina",
+"affiliations": [
+"Department of Health Promotion, Mother and Child Care, Internal Medicine and Medical Specialties (PROMISE) \"G. D'Alessandro\", University of Palermo, Palermo, Italy.",
+"Division of Cardiology, University Hospital \"Paolo Giaccone\", Palermo, Italy."
+]
+},
+{
+"last_name": "Samset",
+"fore_name": "Eigil",
+"affiliations": [
+"GE HealthCare, Cardiology Solutions, Oslo, Norway.",
+"ProCardio Center for Research-Based Innovation, Department of Cardiology, Oslo University Hospital, Oslo, Norway.",
+"Department of Informatics, University of Oslo, Oslo, Norway."
+]
+},
+{
+"last_name": "Sebe",
+"fore_name": "Attila",
+"affiliations": [
+"Haematology, Cell and Gene Therapy, Paul-Ehrlich-Institut, Langen, Germany."
+]
+},
+{
+"last_name": "Stephens",
+"fore_name": "Richard",
+"affiliations": [
+"Royal Brompton Hospital, London, UK."
+]
+},
+{
+"last_name": "Thavendiranathan",
+"fore_name": "Paaladinesh",
+"affiliations": [
+"Department of Medicine, Division of Cardiology, Ted Rogers Program in Cardiotoxicity Prevention, Peter Munk Cardiac Centre, University Health Network, Toronto, Ontario, Canada.",
+"Faculty of Medicine, University of Toronto, Toronto, Ontario, Canada."
+]
+},
+{
+"last_name": "Tocchetti",
+"fore_name": "Carlo Gabriele",
+"affiliations": [
+"Cardio-Pulmonary Onco-Immunology, Department of Internal Medicine and Clinical Complexity, Department of Translational Medical Sciences (DISMET), Center for Basic and Clinical Immunology Research (CISI), Interdepartmental Center for Clinical and Translational Research (CIRCET), Interdepartmental Hypertension Research Center (CIRIAPA), Federico II University, Naples, Italy."
+]
+},
+{
+"last_name": "Van der Meer",
+"fore_name": "Peter",
+"affiliations": [
+"University of Groningen, Department of Cardiology, University Medical Centre Groningen, Groningen, The Netherlands."
+]
+},
+{
+"last_name": "Vrijlandt",
+"fore_name": "Patrick",
+"affiliations": [
+"Dutch Medicines Evaluation Board, Utrecht, The Netherlands.",
+"Department of Clinical Pharmacy and Pharmacology, University of Groningen, University Medical Centre Groningen, Groningen, The Netherlands."
+]
+},
+{
+"last_name": "Ziegler",
+"fore_name": "André",
+"affiliations": [
+"Roche Diagnostics, Rotkreuz, Switzerland."
+]
+},
+{
+"last_name": "Torre",
+"fore_name": "Ilaria",
+"affiliations": [
+"Department of Cardiology, Cristo Re Hospital, Rome, Italy."
+]
+},
+{
+"last_name": "Kraus",
+"fore_name": "Bettina J",
+"affiliations": [
+"Boehringer Ingelheim International GmbH, Ingelheim, Germany.",
+"Department of Internal Medicine 1, University Hospital Würzburg, Würzburg, Germany."
+]
+},
+{
+"last_name": "Lyon",
+"fore_name": "Alexander R",
+"affiliations": [
+"Cardio-Oncology Service and Cardio-Oncology Centre of Excellence, Royal Brompton Hospital, London, UK."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo",
+"bio"
+],
+"got": "2026-12-09",
+"sources": [
+"PubMed"
+],
+"fr": "Évaluation par la Société Européenne de Cardiologie de la toxicité cardiovasculaire des traitements oncologiques modernes.",
+"fr_long": "Les progrès de l'oncologie améliorent la survie des patients, mais la toxicité cardiovasculaire des traitements compromet les résultats à long terme. La Société Européenne de Cardiologie a réuni des experts universitaires, industriels et réglementaires pour débattre de ces enjeux complexes. Les discussions ont porté sur l'inadéquation des conceptions d'essais cliniques actuels face aux effets secondaires retardés des anticancéreux. Ce rapport vise à optimiser la sécurité cardiovasculaire intégrée au parcours de soins des patients atteints de cancer."
+},
+{
+"identifiers": {
+"pmid": "43158024",
+"doi": "10.1002/ajh.70561"
+},
+"title": "IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of Paroxysmal Nocturnal Hemoglobinuria.",
+"abstract": "Paroxysmal nocturnal hemoglobinuria (PNH) is a rare hematologic disorder clinically characterized by intravascular hemolysis, bone marrow failure, and thrombosis. Great progress has been achieved in the treatment of PNH, but uncertainties regarding PNH diagnosis, classification, assessment of hemolysis, and supportive measures remain. To address these gaps, the International PNH Interest Group (IPIG) conducted a RAND/UCLA modified Delphi process to develop consensus recommendations from an international panel of experts. The Delphi process included up to four sequential, anonymous rounds of voting on 22 questions, with structured feedback. The panel reached consensus on 18 statements across 15 topics including PNH diagnosis and classification, intravascular, extravascular, and breakthrough hemolysis; thrombosis, anticoagulation, and supportive care. The panel strongly agreed that the diagnosis of cPNH depends on both the presence of a glycosylphosphatidylinositol-anchored protein (GPI-AP)-deficient blood cell population and PNH disease activity, defined by complement-mediated intravascular hemolysis or a thrombotic event. A minimum clone size threshold of ≥ 1% by conventional flow cytometry was considered appropriate when interpreted in the clinical context. The panel endorsed a three-category framework to classify PNH: (1) classical hemolytic/thrombotic cPNH, (2) hemolytic/thrombotic cPNH with clinically significant cytopenias, and (3) GPI-AP-deficient cell population withou",
+"journal": {
+"iso_abbreviation": "Am J Hematol",
+"title": "American journal of hematology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "09"
+},
+"authors": [
+{
+"last_name": "Calado",
+"fore_name": "Rodrigo T",
+"affiliations": [
+"Ribeirão Preto Medical School, University of São Paulo, Ribeirão Preto, São Paulo, Brazil."
+]
+},
+{
+"last_name": "Scheinberg",
+"fore_name": "Phillip",
+"affiliations": [
+"Hospital A Beneficência Portuguesa, São Paulo, São Paulo, Brazil."
+]
+},
+{
+"last_name": "Araten",
+"fore_name": "David",
+"affiliations": [
+"New York University School of Medicine, New York, New York, USA."
+]
+},
+{
+"last_name": "Arnold",
+"fore_name": "Louise M",
+"affiliations": [
+"Department of Haematology, St James' University, Institute of Oncology, Leeds, UK."
+]
+},
+{
+"last_name": "Buccisano",
+"fore_name": "Francesco",
+"affiliations": [
+"Department of Biomedicine and Prevention, University of Tor Vergata, Rome, Italy."
+]
+},
+{
+"last_name": "Griffin",
+"fore_name": "Morag",
+"affiliations": [
+"Department of Haematology, St James' University, Institute of Oncology, Leeds, UK."
+]
+},
+{
+"last_name": "Han",
+"fore_name": "Bing",
+"affiliations": [
+"Peking Union Medical College Hospital, Beijing, China."
+]
+},
+{
+"last_name": "Höchsmann",
+"fore_name": "Britta",
+"affiliations": [
+"Institute of Transfusion Medicine, University of Ulm, Ulm, Germany.",
+"Institute for Clinical Transfusion Medicine and Immunogenetics Ulm, University Hospital Ulm, Ulm, Germany.",
+"German Red Cross Blood Transfusion Service Baden-Württemberg-Hessen, Ulm, Germany."
+]
+},
+{
+"last_name": "Hosokawa",
+"fore_name": "Kohei",
+"affiliations": [
+"Department of Hematology, Kanazawa University Hospital, Kanazawa, Ishikawa, Japan."
+]
+},
+{
+"last_name": "Kelly",
+"fore_name": "Richard J",
+"affiliations": [
+"Department of Haematology, St James' University, Institute of Oncology, Leeds, UK."
+]
+},
+{
+"last_name": "Kulasekararaj",
+"fore_name": "Austin",
+"affiliations": [
+"King's College Hospital NHS Foundation Trust, London, UK."
+]
+},
+{
+"last_name": "Langemeijer",
+"fore_name": "Saskia",
+"affiliations": [
+"Department of Hematology, Radboud University Medical Center, Nijmegen, the Netherlands."
+]
+},
+{
+"last_name": "Luzzatto",
+"fore_name": "Lucio",
+"affiliations": [
+"Department of Hematology, University of Florence, Florence, Italy."
+]
+},
+{
+"last_name": "Maciejewski",
+"fore_name": "Jaroslaw P",
+"affiliations": [
+"Translational Hematology & Oncology Research, Cleveland Clinic, Cleveland, Ohio, USA."
+]
+},
+{
+"last_name": "Muus",
+"fore_name": "Petra",
+"affiliations": [
+"Department of Haematology, St James' University, Institute of Oncology, Leeds, UK."
+]
+},
+{
+"last_name": "Nishimura",
+"fore_name": "Jun-Ichi",
+"affiliations": [
+"Department of Hematology and Oncology, The University of Osaka Graduate School of Medicine, Suita, Osaka, Japan."
+]
+},
+{
+"last_name": "Notaro",
+"fore_name": "Rosario",
+"affiliations": [
+"Core Research Laboratory, Istituto per lo Studio, la Prevenzione e la Rete Oncologica, Firenze, Italy.",
+"Hematology, AOU Careggi, Firenze, Italy."
+]
+},
+{
+"last_name": "Panse",
+"fore_name": "Jens",
+"affiliations": [
+"Department of Hematology, Oncology, Hemostaseology and Stem Cell Transplantation, University Hospital RWTH Aachen, Aachen, Germany."
+]
+},
+{
+"last_name": "Parker",
+"fore_name": "Charles J",
+"affiliations": [
+"Division of Hematology and Bone Marrow Transplantation, University of Utah School of Medicine, Salt Lake City, Utah, USA."
+]
+},
+{
+"last_name": "Patriquin",
+"fore_name": "Christopher J",
+"affiliations": [
+"Division of Medical Oncology and Hematology, Toronto General Hospital/University Health Network, Toronto, Ontario, Canada."
+]
+},
+{
+"last_name": "de Latour",
+"fore_name": "Régis Peffault",
+"affiliations": [
+"Hematology-Bone Marrow Transplantation, Hôpital Saint-Louis, Paris, France."
+]
+},
+{
+"last_name": "Röth",
+"fore_name": "Alexander",
+"affiliations": [
+"Department of Hematology and Stem Cell Transplantation, West German Cancer Center, University Hospital Essen, University of Duisburg-Essen, Essen, Germany."
+]
+},
+{
+"last_name": "Schrezenmeier",
+"fore_name": "Hubert",
+"affiliations": [
+"Institute of Transfusion Medicine, University of Ulm, Ulm, Germany.",
+"Institute for Clinical Transfusion Medicine and Immunogenetics Ulm, University Hospital Ulm, Ulm, Germany.",
+"German Red Cross Blood Transfusion Service Baden-Württemberg-Hessen, Ulm, Germany."
+]
+},
+{
+"last_name": "Solomou",
+"fore_name": "Elena",
+"affiliations": [
+"School of Medicine, University of Patras, Patras, Greece."
+]
+},
+{
+"last_name": "Szer",
+"fore_name": "Jeff",
+"affiliations": [
+"Peter MacCallum Cancer Centre, The Royal Melbourne Hospital and University of Melbourne, Melbourne, Victoria, Australia."
+]
+},
+{
+"last_name": "Ware",
+"fore_name": "Russell E",
+"affiliations": [
+"Cincinnati Children's Hospital Medical Center and University of Cincinnati College of Medicine, Cincinnati, Ohio, USA."
+]
+},
+{
+"last_name": "Young",
+"fore_name": "Neal S",
+"affiliations": [
+"International PNH Interest Group (IPIG), Altamonte Springs, Florida, USA."
+]
+},
+{
+"last_name": "Risitano",
+"fore_name": "Antonio M",
+"affiliations": [
+"International PNH Interest Group (IPIG), Altamonte Springs, Florida, USA.",
+"Severe Aplastic Anemia Working Party, European Society for Blood and Marrow Transplantation, Leiden, the Netherlands."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-09",
+"sources": [
+"PubMed"
+],
+"fr": "Élaboration de recommandations internationales par la méthode Delphi modifiée pour le diagnostic et la prise en charge de l'HPN.",
+"fr_long": "L'hémoglobinurie paroxystique nocturne est une maladie hématologique rare caractérisée par une hémolyse intravasculaire, des thromboses et une insuffisance médullaire. Malgré les progrès thérapeutiques, des incertitudes persistent concernant le diagnostic et la classification de cette pathologie. L'International PNH Interest Group a mené un processus Delphi de RAND/UCLA pour obtenir un consensus auprès d'un panel d'experts. Le groupe a voté sur vingt-deux questions pour aboutir à des recommandations validées sur dix-huit déclarations cliniques."
+},
+{
+"identifiers": {
+"pmid": "43157559",
+"doi": "10.1097/RC9.0000000000001258"
+},
+"title": "Medullary carcinoma presenting as an obstructive colonic mass requiring emergency surgery: a case report.",
+"abstract": "Medullary carcinoma (MC) is a rare, poorly differentiated colorectal carcinoma that typically arises in the right colon and is usually mismatch repair-deficient (dMMR). Presentation as an acute bowel obstruction is rarely documented, and data on emergency management are scarce. A 77-year-old man receiving anticoagulant therapy presented with 5 days of obstructive symptoms and acute kidney injury. Computed tomography showed a transverse colon mass causing ileal obstruction, with suspected invasion of the gastric antrum. After anti-Xa activity was confirmed to be undetectable, an emergency right hemicolectomy with complete mesocolic excision was performed, along with segmental ileal resection, an atypical (wedge) stapled resection of the invaded antral wall, and the creation of a protective ileostomy. Histology showed MC with loss of MLH1 and PMS2 expression (pT4b N1a, V1, L1, Pn1; American Joint Committee on Cancer 8th-edition stage IIIC, with no evidence of distant metastasis). Recovery was complicated by Kidney Disease: Improving Global Outcomes stage 3 acute kidney injury; the patient was discharged on postoperative day 17, received adjuvant immunotherapy, and was alive without recurrence at 6 months. Loss of MLH1 and PMS2 establishes dMMR status but, strictly, not microsatellite instability-high status, and most, but not all, MCs are dMMR. At 77 years of age, it is usually sporadic, yet Lynch syndrome cannot be excluded without BRAF V600E testing or MLH1 promoter methylati",
+"journal": {
+"iso_abbreviation": "Int J Surg Case Rep",
+"title": "International journal of surgery case reports"
+},
+"publication_date": {
+"year": "2026",
+"month": "10",
+"day": "30"
+},
+"authors": [
+{
+"last_name": "Bourabaa",
+"fore_name": "Soukayna",
+"affiliations": [
+"Digestive Surgical Oncology-Liver Transplantation Unit, National Referral Center-Echinococcosis, University Hospital of Besançon, Besançon, France.",
+"University Marie et Louis Pasteur, Besançon, France."
+]
+},
+{
+"last_name": "Molimard",
+"fore_name": "Chloé",
+"affiliations": [
+"University Marie et Louis Pasteur, Besançon, France.",
+"Department of Pathology, University Hospital of Besançon, Besançon, France."
+]
+},
+{
+"last_name": "Notte",
+"fore_name": "Antoine",
+"affiliations": [
+"Digestive Surgical Oncology-Liver Transplantation Unit, National Referral Center-Echinococcosis, University Hospital of Besançon, Besançon, France.",
+"University Marie et Louis Pasteur, Besançon, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo",
+"immuno"
+],
+"got": "2026-12-09",
+"sources": [
+"PubMed"
+],
+"fr": "Rapport de cas sur la prise en charge chirurgicale d'urgence d'un carcinome médullaire du côlon provoquant une occlusion intestinale.",
+"fr_long": "Le carcinome médullaire est un cancer colorectal rare et peu différencié qui touche généralement le côlon droit sans expression de la réparation de l'ADN. Sa présentation sous forme d'occlusion aiguë nécessitant une chirurgie d'urgence reste exceptionnellement documentée dans la littérature médicale. Un patient de soixante-dix-sept ans sous anticoagulants s'est présenté avec des symptômes obstructifs et une insuffisance rénale aiguë. Après la vérification de l'absence d'activité anti-Xa, l'équipe a réalisé une hémicolectomie droite d'urgence avec excision mésocolique complète."
+},
+{
+"identifiers": {
+"pmid": "43150928",
+"doi": "10.1242/dev.205965",
+"openalex": "W7168255638"
+},
+"title": "Tissue-specific chromatin accessibility and co-factor availability together define ASCL1-dependent neural reprogrammability across germ layers during embryogenesis",
+"abstract": "The proneural transcription factor ASCL1 is well established as a pioneering neuronal reprogramming factor in several contexts. However, the extent to which distinct tissue types adopt a similar or divergent response to the same ASCL1 fate challenge is unclear. By expressing ASCL1 across germ layers and tissues of the developing Xenopus neurula embryo, we reveal widespread but largely distinct transcriptomic and chromatin responses to ASCL1. Ectopic ASCL1 can access partially open chromatin sites across all tissues, but it is able to further open those sites specifically in neuroectoderm. Using motif enrichment and accessibility analyses we identify Sox transcription factor motifs as enriched and preferentially accessible at ASCL1-bound regions in neuroectoderm. We show that co-expression of Sox3 and ASCL1 can enable the activation of otherwise refractory ASCL1 target genes in mesoderm and epidermal skin. Our findings reveal how the chromatin landscape and co-factor availability work together to modulate the response to transcription factor-driven fate challenge during development.",
+"journal": {
+"iso_abbreviation": "Development",
+"title": "Development"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "08"
+},
+"authors": [
+{
+"last_name": "Lando",
+"fore_name": "David",
+"affiliations": [
+"1 Cambridge Stem Cell Institute, University of Cambridge, Cambridge CB2 0AW, UK"
+]
+},
+{
+"last_name": "Kausar",
+"fore_name": "Samina",
+"affiliations": [
+"1 Cambridge Stem Cell Institute, University of Cambridge, Cambridge CB2 0AW, UK"
+]
+},
+{
+"last_name": "Shigeoka",
+"fore_name": "Toshiaki",
+"affiliations": [
+"1 Cambridge Stem Cell Institute, University of Cambridge, Cambridge CB2 0AW, UK"
+]
+},
+{
+"last_name": "Connor",
+"fore_name": "Frances",
+"affiliations": [
+"1 Cambridge Stem Cell Institute, University of Cambridge, Cambridge CB2 0AW, UK"
+]
+},
+{
+"last_name": "Jullien",
+"fore_name": "Jérôme",
+"affiliations": [
+"2 Center for Research in Transplantation and Translational Immunology, University of Nantes, Nantes, 44000, France"
+]
+},
+{
+"last_name": "Philpott",
+"fore_name": "Anna",
+"affiliations": [
+"1 Cambridge Stem Cell Institute, University of Cambridge, Cambridge CB2 0AW, UK",
+"3 Department of Oncology, University of Cambridge, Cambridge CB2 0AH, UK"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "Analyse de la reprogrammation neuronale dépendante d'ASCL1 et de l'accessibilité de la chromatine au cours du développement embryonnaire.",
+"fr_long": "Le facteur de transcription ASCL1 est reconnu comme un pionnier de la reprogrammation neuronale dans divers contextes biologiques. Les chercheurs ont exprimé ASCL1 à travers plusieurs feuillets germinatifs et tissus d'embryons de Xénope en développement. L'expérience révèle des réponses transcriptomiques et chromatiniennes à la fois étendues et spécifiques selon les tissus ciblés. L'analyse des motifs d'accessibilité a permis d'identifier l'implication des facteurs de transcription Sox dans cette reprogrammation."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.7189/001c.175690",
+"openalex": "W4412410157"
+},
+"title": "Building trust for improving vaccine uptake: an integrative review of psychosocial dimensions of COVID-19 vaccine refusal",
+"abstract": "Background Vaccine hesitancy remains a significant global barrier to health risk reduction, driven by fear and mistrust of vaccines and of the health system. Although it has been studied extensively, the psychological and social perspectives of vaccine refusal remain overlooked. This study focuses on these perspectives, primarily regarding COVID-19 vaccination, while also considering routine immunisation programmes at a global scale, and aims to develop a conceptual framework. Methods An integrative, multidisciplinary review was conducted following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. Searches of Ovid MEDLINE, Embase, APA PsycInfo, IBSS, Web of Science, and Scopus identified 6092 records. After deduplication, language restrictions, and title and abstract screening, two independent reviewers prioritised 70 articles for eligibility assessment. Of these, 36 met the eligibility criteria and, together with nine additional articles, 45 studies were included in the final review. Results The review highlights the emotional and psychological experiences of communities shaped by collective trauma, including fear, distrust, and sociocultural dynamics. While the same mechanisms are observed in both the Global North and the Global South, their underlying causes differ in certain respects, as do the resulting communication crises in the health system. Conclusions To address an often-overlooked psychosocial perspective, this study propo",
+"journal": {
+"iso_abbreviation": "Journal of Global Health Economics and Policy",
+"title": "Journal of Global Health Economics and Policy"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "07"
+},
+"authors": [
+{
+"last_name": "Ndoye",
+"fore_name": "Fatou",
+"affiliations": [
+"Department of Organization Sciences, Faculty of Social Sciences and Humanities, Vrije Universiteit Amsterdam, Amsterdam, the Netherlands",
+"Institute of Health and Development (ISED), Faculty of Medicine, Pharmacy and Odontology (FMPO), Cheikh Anta Diop University of Dakar (UCAD), Dakar, Senegal"
+]
+},
+{
+"last_name": "Ane",
+"fore_name": "Mohamed",
+"affiliations": [
+"Faculty of Economics, Management, Administration and Social Sciences (UFR EGASS), University of Artois, Arras, France"
+]
+},
+{
+"last_name": "Leneman",
+"fore_name": "Marjan",
+"affiliations": [
+"Diversity Focus – One Health Social Sciences (OHSS) and Food Systems, Nijmegen, the Netherlands"
+]
+},
+{
+"last_name": "Tine",
+"fore_name": "Jean Augustin Diégane",
+"affiliations": [
+"Institute of Health and Development (ISED), Faculty of Medicine, Pharmacy and Odontology (FMPO), Cheikh Anta Diop University of Dakar (UCAD), Dakar, Senegal",
+"Mental Health Division, Ministry of Health and Social Action (MSAS), Dakar, Senegal"
+]
+},
+{
+"last_name": "Sow",
+"fore_name": "Abdourahmane",
+"affiliations": [
+"Institute of Health and Development (ISED), Faculty of Medicine, Pharmacy and Odontology (FMPO), Cheikh Anta Diop University of Dakar (UCAD), Dakar, Senegal",
+"Pasteur Institute of Dakar (IPD), Dakar, Senegal"
+]
+},
+{
+"last_name": "Boersma",
+"fore_name": "Kees",
+"affiliations": [
+"Department of Organization Sciences, Faculty of Social Sciences and Humanities, Vrije Universiteit Amsterdam, Amsterdam, the Netherlands"
+]
+},
+{
+"last_name": "Ndour",
+"fore_name": "Andrée Prisca Ndjoug",
+"affiliations": [
+"Inter-State School of Veterinary Sciences and Medicine (EISMV), Dakar, Senegal"
+]
+},
+{
+"last_name": "Ngowi",
+"fore_name": "Helena Aminiel",
+"affiliations": [
+"Department of Veterinary Medicine and Public Health, Sokoine University of Agriculture, Morogoro, Tanzania"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "Revue intégrative sur les dimensions psychosociales du refus vaccinal contre la COVID-19 pour renforcer la confiance du public.",
+"fr_long": "L'hésitation vaccinale constitue une barrière mondiale majeure contre les risques sanitaires en raison de la peur et de la défiance envers le système de santé. Les aspects psychologiques et sociaux de ce refus restent insuffisamment explorés malgré leur impact persistant sur la santé publique. Les auteurs ont mené une revue pluridisciplinaire en suivant les directives PRISMA pour analyser la vaccination contre la COVID-19 et les programmes d'immunisation. L'objectif final est de concevoir un cadre conceptuel pour améliorer l'adhésion aux vaccins."
+},
+{
+"identifiers": {
+"pmid": "43147813",
+"doi": "10.1371/journal.pone.0358085",
+"openalex": "W7247618114"
+},
+"title": "Impact of day-hospital multidisciplinary assessment on supportive oncology care deployment after ovarian and endometrial cancer treatment: The AfterGyn 2 randomized controlled trial protocol",
+"abstract": "BACKGROUND: Survival outcomes for women treated for gynecological cancers have improved substantially over the past decades. However, many survivors experience persistent physical, psychological, sexual, and social sequelae after first-line treatments. These long-term effects negatively impact quality of life, functional recovery, and reintegration into social and professional life. French and international guidelines recommend the delivery of a personalized survivorship care plan (PSCP) and timely access to supportive oncology care (SOC) to address these unmet needs. Despite these recommendations, implementation of PSCPs and SOC remains inconsistent, especially during the transition from hospital-based oncology care to community-based follow-up. Innovative care pathways integrating multidisciplinary assessment and coordinated follow-up may improve the deployment of SOC in the post-treatment phase. We implemented a nationwide study to assess whether a structured multidisciplinary SOC assessment delivered in a day-hospital setting, combined with coordinated nursing follow-up, impacts the implementation of SOC recommended in the PSCP compared with standard care in women completing first-line treatment for ovarian or endometrial cancer. METHODS/DESIGN: The AfterGyn-2 study is a French multicenter comparative randomized controlled study. Women in remission after first-line treatment for ovarian, fallopian tube, peritoneal cancer or endometrial cancer are screened for SOC needs at",
+"journal": {
+"iso_abbreviation": "PLoS ONE",
+"title": "PLoS ONE"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "07"
+},
+"authors": [
+{
+"last_name": "Dubot",
+"fore_name": "C.",
+"affiliations": [
+"ANTICIPE (Interdisciplinary Research Unit for the Prevention and Treatment of Cancer), INSERM Unit, Caen, France",
+"Baclesse Cancer Center, Caen, France"
+]
+},
+{
+"last_name": "Clarisse",
+"fore_name": "Bénédicte",
+"affiliations": [
+"Baclesse Cancer Center, Caen, France"
+]
+},
+{
+"last_name": "Lequesne",
+"fore_name": "Justine",
+"affiliations": [
+"ANTICIPE (Interdisciplinary Research Unit for the Prevention and Treatment of Cancer), INSERM Unit, Caen, France",
+"Baclesse Cancer Center, Caen, France"
+]
+},
+{
+"last_name": "Perrier",
+"fore_name": "Lionel",
+"affiliations": [
+"Centre Léon Bérard, CNRS, Université Lumière Lyon 2, Université Jean Monnet Saint-Etienne, Emlyon Business School, GATE, Lyon, France"
+]
+},
+{
+"last_name": "Saux",
+"fore_name": "Olivia Le",
+"affiliations": [
+"Centre Léon Bérard, University Claude Bernard Lyon, GINECO Group, Lyon, France"
+]
+},
+{
+"last_name": "Pautier",
+"fore_name": "Patricia",
+"affiliations": [
+"Gustave Roussy Cancer Center, Université Paris-Saclay, Villejuif, France"
+]
+},
+{
+"last_name": "Bello-Roufai",
+"fore_name": "Diana",
+"affiliations": [
+"Institut Curie, Saint-Cloud, France"
+]
+},
+{
+"last_name": "Mansi",
+"fore_name": "Laura",
+"affiliations": [
+"Hôpital Jean Minjoz, Centre Hospitalier Régional Universitaire de Besançon and GINECO, Besançon, France"
+]
+},
+{
+"last_name": "Selle",
+"fore_name": "Frédèric",
+"affiliations": [
+"Groupe Hospitalier Diaconesses, Croix Saint-Simon, Paris, France"
+]
+},
+{
+"last_name": "Beneton",
+"fore_name": "Aurélie",
+"affiliations": [
+"University Hospital of Saint-Etienne, Saint-Etienne, France"
+]
+},
+{
+"last_name": "Leroy",
+"fore_name": "Virginie",
+"affiliations": [
+"Institut de Cancérologie Strasbourg Europe, Strasbourg, France"
+]
+},
+{
+"last_name": "Piketty",
+"fore_name": "Anne-Catherine",
+"affiliations": [
+"Cochin Hospital, AP-HP, Paris, France"
+]
+},
+{
+"last_name": "Martin-Babau",
+"fore_name": "Jérôme",
+"affiliations": [
+"Hôpital Privé des Côtes d'Armor, Plérin, France"
+]
+},
+{
+"last_name": "Gervais",
+"fore_name": "Claire",
+"affiliations": [
+"Hôpital Européen Georges Pompidou, AP-HP, Paris, France"
+]
+},
+{
+"last_name": "Kalbacher",
+"fore_name": "Elsa",
+"affiliations": [
+"Centre Jean Perrin, Clermont Ferrand, France"
+]
+},
+{
+"last_name": "Grellard",
+"fore_name": "Jean‐Michel",
+"affiliations": [
+"Baclesse Cancer Center, Caen, France"
+]
+},
+{
+"last_name": "Guillin",
+"fore_name": "Clémence",
+"affiliations": [
+"Baclesse Cancer Center, Caen, France"
+]
+},
+{
+"last_name": "Lebon",
+"fore_name": "Priscille",
+"affiliations": [
+"Baclesse Cancer Center, Caen, France"
+]
+},
+{
+"last_name": "Joly",
+"fore_name": "Florence",
+"affiliations": [
+"ANTICIPE (Interdisciplinary Research Unit for the Prevention and Treatment of Cancer), INSERM Unit, Caen, France",
+"Baclesse Cancer Center, Caen, France",
+"CHU de Caen, Caen, France"
+]
+},
+{
+"last_name": "Gernier",
+"fore_name": "François",
+"affiliations": [
+"ANTICIPE (Interdisciplinary Research Unit for the Prevention and Treatment of Cancer), INSERM Unit, Caen, France",
+"Baclesse Cancer Center, Caen, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "Protocole d'essai contrôlé randomisé AfterGyn 2 évaluant l'impact d'une évaluation multidisciplinaire de jour sur les soins de support en oncologie.",
+"fr_long": "La survie des cancers gynécologiques s'améliore, mais de nombreuses patientes subissent des séquelles physiques, psychologiques et sexuelles après les traitements. Les recommandations préconisent un plan personnalisé de soins de survivance et un accès rapide aux soins de support pour répondre à ces besoins. Malgré cela, la mise en œuvre de ces mesures demeure insuffisante lors de la transition hors de l'hôpital. Le protocole randomisé AfterGyn 2 vise à mesurer l'impact d'une évaluation multidisciplinaire en hôpital de jour sur le déploiement de ces soins."
+},
+{
+"identifiers": {
+"pmid": "43138054",
+"doi": "10.1093/ehjqcco/qcag156",
+"openalex": "W7242643938"
+},
+"title": "Contemporary characteristics, management, and outcomes of non-ST-elevation myocardial infarction in Europe: insights from EuroHeart",
+"abstract": "AIMS: Non-ST-elevation myocardial infarction (NSTEMI) accounts for the majority of acute coronary syndrome (ACS) hospitalizations and remains a key contributor to the burden of global ischaemic heart disease. This study provides a contemporary description of NSTEMI care in participating EuroHeart countries, reporting baseline patient characteristics, management, and clinical outcomes. METHODS AND RESULTS: Aggregated data were obtained from quality registries in the EuroHeart network, which prospectively collect data on patients admitted with ACS. Harmonized aggregated country-level data included comorbidities, in-hospital care, treatments, and outcomes. Descriptive statistics summarized data, with visualization of country summaries, without statistical testing because of differences in coverage and completeness of data. Thirteen countries submitted NSTEMI cases, including 109,287 in 2024. The mean age was 68.6 years, 30.1% were female, and 27.2% were current smokers with large inter-country variability (14.4-45.3%). Comorbidities, including hypertension, diabetes, and chronic kidney disease, were common, with variation between countries. Coronary angiography was performed in 92.5% of patients; approximately half underwent it within 24 h of arrival, with a mean time to revascularization of 15.3 h. Guideline-recommended therapies, including aspirin, statins, and beta-blockers, were prescribed to most patients, although variation was observed in the choice of P2Y12 inhibitors an",
+"journal": {
+"iso_abbreviation": "European Heart Journal - Quality of Care and Clinical Outcomes",
+"title": "European Heart Journal - Quality of Care and Clinical Outcomes"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "04"
+},
+"authors": [
+{
+"last_name": "Batra",
+"fore_name": "Gorav",
+"affiliations": [
+"Department of Medical Sciences, Cardiology, Uppsala University , 751 05 Uppsala, Sweden",
+"Uppsala Clinical Research Centre, Uppsala University , 751 85 Uppsala, Sweden"
+]
+},
+{
+"last_name": "Erlinge",
+"fore_name": "David",
+"affiliations": [
+"Department of Cardiology, Clinical Sciences, Lund University , 221 85 Lund, Sweden"
+]
+},
+{
+"last_name": "Eriksson",
+"fore_name": "Niclas",
+"affiliations": [
+"Uppsala Clinical Research Centre, Uppsala University , 751 85 Uppsala, Sweden"
+]
+},
+{
+"last_name": "Chappell",
+"fore_name": "Sam",
+"affiliations": [
+"Leeds Institute for Data Analytics, University of Leeds , Leeds LS2 9JT, UK",
+"Leeds Institute of Cardiovascular and Metabolic Medicine, University of Leeds , Leeds LS2 9JT, UK"
+]
+},
+{
+"last_name": "Bhatty",
+"fore_name": "Asad",
+"affiliations": [
+"Department of Cardiology, Leeds Teaching Hospitals NHS Trust , Leeds LS1 3EX, UK",
+"Leeds Institute for Data Analytics, University of Leeds , Leeds LS2 9JT, UK",
+"Leeds Institute of Cardiovascular and Metabolic Medicine, University of Leeds , Leeds LS2 9JT, UK"
+]
+},
+{
+"last_name": "Wilkinson",
+"fore_name": "Chris",
+"affiliations": [
+"Hull York Medical School, University of York, York, YO10 5DD, and Academic Cardiovascular Unit, South Tees NHS Foundation Trust , Middlesbrough TS4 3BW, UK"
+]
+},
+{
+"last_name": "Mamas",
+"fore_name": "Mamas A.",
+"affiliations": [
+"Keele Cardiovascular Research Group, Keele University , Stoke on Trent ST5 5BG, UK"
+]
+},
+{
+"last_name": "Belder",
+"fore_name": "Mark de",
+"affiliations": [
+"National Institute for Cardiovascular Outcomes Research, NHS Arden & Greater East Midlands Commissioning Support Unit , Derby DE1 3QT, UK"
+]
+},
+{
+"last_name": "BELLE",
+"fore_name": "Eric VAN",
+"affiliations": [
+"Cardiology Department, Institut Coeur-Poumon-CHU Lille and INSERM U1011 , 59000 Lille, France"
+]
+},
+{
+"last_name": "Rangé",
+"fore_name": "Grégoire",
+"affiliations": [
+"Cardiology Department, Les Hôpitaux de Chartres , 28630 Chartres, France"
+]
+},
+{
+"last_name": "Járai",
+"fore_name": "Zoltán",
+"affiliations": [
+"Department of Cardiology, South Buda Center Hospital, Szent Imre Teaching Hospital , 1115 Budapest, Hungary"
+]
+},
+{
+"last_name": "Jánosi",
+"fore_name": "András",
+"affiliations": [
+"György Gottsegen National Cardiovascular Institute , 1096 Budapest, Hungary"
+]
+},
+{
+"last_name": "Alfredsson",
+"fore_name": "Joakim",
+"affiliations": [
+"Department of Health, Medicine and Caring Sciences, Linköping University and Department of Cardiology, Region Östergötland , 581 83 Linköping, Sweden"
+]
+},
+{
+"last_name": "Räber",
+"fore_name": "Lorenz",
+"affiliations": [
+"Department of Cardiology, Bern University Hospital, Inselspital, University of Bern , 3010 Bern, Switzerland"
+]
+},
+{
+"last_name": "Bønaa",
+"fore_name": "Kaare Harald",
+"affiliations": [
+"Clinic for Heart Disease, St. Olavs University Hospital , 7030 Trondheim, Norway"
+]
+},
+{
+"last_name": "Vinereanu",
+"fore_name": "Dragoş",
+"affiliations": [
+"Cardiology Clinic, University of Medicine and Pharmacy Carol Davila, Emergency Institute for Cardiovascular Diseases Prof Dr C C Iliescu , 022322 Bucharest, Romania",
+"University of Medicine and Pharmacy Carol Davila, University and Emergency Hospital, SEARCH-VASC Center of Excellence in Research , 050098 Bucharest, Romania"
+]
+},
+{
+"last_name": "Popescu",
+"fore_name": "Bogdan Alexandru",
+"affiliations": [
+"Cardiology Clinic, University of Medicine and Pharmacy Carol Davila, Emergency Institute for Cardiovascular Diseases Prof Dr C C Iliescu , 022322 Bucharest, Romania"
+]
+},
+{
+"last_name": "Irs",
+"fore_name": "Alar",
+"affiliations": [
+"Heart Clinic, Tartu University Hospital , 50406 Tartu, Estonia"
+]
+},
+{
+"last_name": "Ferreira",
+"fore_name": "Jorge",
+"affiliations": [
+"Hospital de Santa Cruz, Unidade Local de Saúde de Lisboa Ocidental , 2790-134 Carnaxide, Portugal"
+]
+},
+{
+"last_name": "Santos",
+"fore_name": "Manuel Oliveira",
+"affiliations": [
+"Cardiology Department, Unidade Local de Saúde de Coimbra , 004-561 Coimbra, Portugal"
+]
+},
+{
+"last_name": "Yap",
+"fore_name": "Jonathan Jiunn Liang",
+"affiliations": [
+"National Heart Centre Singapore , Singapore 169609 ,"
+]
+},
+{
+"last_name": "Maggioni",
+"fore_name": "Aldo Pietro",
+"affiliations": [
+"ANMCO Research Centre, Heart Care Foundation , 50121 Florence, Italy"
+]
+},
+{
+"last_name": "Kearney",
+"fore_name": "Peter P.",
+"affiliations": [
+"Department of Cardiology, Cork University Hospital , Wilton, Cork T12 DC4A, Ireland"
+]
+},
+{
+"last_name": "Guðmundsdóttir",
+"fore_name": "Ingibjörg Jóna",
+"affiliations": [
+"The National University of Iceland , 101 Reykjavík ,"
+]
+},
+{
+"last_name": "Gale",
+"fore_name": "Chris P",
+"affiliations": [
+"Department of Cardiology, Leeds Teaching Hospitals NHS Trust , Leeds LS1 3EX, UK",
+"Leeds Institute for Data Analytics, University of Leeds , Leeds LS2 9JT, UK",
+"Leeds Institute of Cardiovascular and Metabolic Medicine, University of Leeds , Leeds LS2 9JT, UK"
+]
+},
+{
+"last_name": "Casadei",
+"fore_name": "Barbara",
+"affiliations": [
+"National Heart and Lung Institute, Imperial College London , London W12 0NN, UK"
+]
+},
+{
+"last_name": "Wallentin",
+"fore_name": "Lars C.",
+"affiliations": [
+"Department of Medical Sciences, Cardiology, Uppsala University , 751 05 Uppsala, Sweden",
+"Uppsala Clinical Research Centre, Uppsala University , 751 85 Uppsala, Sweden"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo",
+"athero"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "Description des caractéristiques, de la prise en charge et du pronostic des infarctus du myocarde sans sus-décalage du segment ST en Europe.",
+"fr_long": "L'infarctus du myocarde sans sus-décalage du segment ST représente la majorité des hospitalisations pour syndrome coronarien aigu. Cette étude dresse un panorama contemporain de la prise en charge de cette pathologie à travers les pays participant au réseau EuroHeart. Les chercheurs ont exploité des données agrégées et harmonisées issues de registres de qualité prospectifs sur les syndromes coronariens aigus. L'analyse synthétise les comorbidités, les soins hospitaliers, les traitements administrés et les résultats cliniques des patients."
+},
+{
+"identifiers": {
+"pmid": "43157808",
+"doi": "10.1093/eurheartjsupp/suag126"
+},
+"title": "Obesity in heart failure with preserved and reduced ejection fraction: distinct roles and differing therapeutic evidence.",
+"abstract": "Obesity is more than a comorbidity of heart failure (HF). In heart failure with preserved ejection fraction (HFpEF), it acts as a major pathophysiological driver of a distinct, potentially treatable cardiometabolic phenotype. Visceral adiposity, dysfunctional adipose tissue, inflammation, renal sodium retention, haemodynamic overload, and skeletal-muscle dysfunction interact to promote congestion and impair exercise tolerance, often despite low natriuretic peptide concentrations. Assessment should extend beyond body mass index to include fat distribution, volume status, functional reserve, and cardiometabolic and renal dysfunction. Treatment integrates guideline-directed HF therapy, non-steroidal mineralocorticoid receptor antagonists (MRA), incretin-based weight-loss therapy, decongestion, structured exercise, and nutritional support. Randomized trials now show that semaglutide improves symptoms, physical function, and body weight in obesity-related HFpEF. Tirzepatide promotes weight loss and reduces worsening HF events. Direct randomized evidence therefore supports incretin-based treatment in obesity-related HFpEF, whereas its efficacy as disease-modifying HFrEF therapy remains unestablished and its safety in advanced HFrEF requires further study. Bariatric surgery remains an option for selected patients, although evidence in established HF is limited. Maintaining muscle mass and monitoring kidney function, blood pressure, and nutritional status are essential. Ultimately, t",
+"journal": {
+"iso_abbreviation": "Eur Heart J Suppl",
+"title": "European heart journal supplements : journal of the European Society of Cardiology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "04"
+},
+"authors": [
+{
+"last_name": "Tokcan",
+"fore_name": "Mert",
+"affiliations": [
+"HOMICAREM (HOMburg Institute of CArdioREnalMetabolic Medicine), Medical Faculty, Saarland University, Building 51, Kirrberger Straße 100, Homburg 66421, Germany.",
+"Klinik für Innere Medizin III-Kardiologie, Angiologie und Internistische Intensivmedizin, Saarland University Medical Center and Saarland University, Kirrberger Straße 100, Homburg 66421, Germany."
+]
+},
+{
+"last_name": "Girerd",
+"fore_name": "Nicolas",
+"affiliations": [
+"CHRU de Nancy, Centre D'Investigations Cliniques Plurithématique 1433, INSERM, Université de Lorraine, INSERM U1116-DCAC, and F-CRIN iNI-CRCT (Cardiovascular and Renal Clinical Trialists), Nancy, France."
+]
+},
+{
+"last_name": "Kessler",
+"fore_name": "Thorsten",
+"affiliations": [
+"HOMICAREM (HOMburg Institute of CArdioREnalMetabolic Medicine), Medical Faculty, Saarland University, Building 51, Kirrberger Straße 100, Homburg 66421, Germany.",
+"Klinik für Innere Medizin III-Kardiologie, Angiologie und Internistische Intensivmedizin, Saarland University Medical Center and Saarland University, Kirrberger Straße 100, Homburg 66421, Germany."
+]
+},
+{
+"last_name": "Böhm",
+"fore_name": "Michael",
+"affiliations": [
+"HOMICAREM (HOMburg Institute of CArdioREnalMetabolic Medicine), Medical Faculty, Saarland University, Building 51, Kirrberger Straße 100, Homburg 66421, Germany."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"athero"
+],
+"got": "2026-12-09",
+"sources": [
+"PubMed"
+],
+"fr": "La recherche analyse le rôle de l'obésité et ses différentes caractéristiques dans l'insuffisance cardiaque.",
+"fr_long": "L'obésité est un facteur physiopathologique majeur dans l'insuffisance cardiaque avec fraction d'éjection préservée. Le travail détaille comment le tissu adipeux dysfonctionnel, l'inflammation et la surcharge hémodynamique aggravent la congestion et l'effort. L'évaluation clinique doit intégrer la répartition des graisses et le dysfonctionnement cardiométabolique. Ces éléments permettent de mieux comprendre le phénotype des patients."
+},
+{
+"identifiers": {
+"pmid": "43147790",
+"doi": "10.1371/journal.pmed.1004988",
+"openalex": "W7247624015"
+},
+"title": "Association of dietary exposure to contaminants in food processing and food packaging with incidence of hypertension, type 2 diabetes, and cardiovascular disease: A prospective study in the NutriNet-Santé cohort",
+"abstract": "BACKGROUND: Food processing and food contact materials are recognised sources of human exposure to various types of contaminants such as polycyclic aromatic hydrocarbons (PAHs), brominated flame retardants (BFRs), per- and polyfluoroalkyl substances (PFAS) and acrylamide, although other environmental contamination pathways may also contribute to dietary exposure. This study aimed to investigate the associations between exposure to these contaminants and the incidence of hypertension, type 2 diabetes, and cardiovascular diseases in a large French prospective cohort. METHODS AND FINDINGS: We assessed cumulative time-dependent exposures to 51 food processing/packaging-related contaminants using repeated 24 h-dietary records from 108,758 participants (78.6% women, mean age = 42.8 y, SD = 14.8) of the NutriNet-Santé cohort (2009-2024). These consumption data were merged with contamination data from quantitative laboratory assays in food matrices from the French total diet study 2 (2006-2009). Associations between contaminant exposures (sex-specific tertiles) and self-reported incidence of cardiometabolic outcomes (hypertension, type 2 diabetes, and cardiovascular diseases) were characterised using multivariable Cox proportional hazards models adjusted for known risk factors (age, sex, physical activity level, tobacco smoking, education level, family history of hypertension, type 2 diabetes, or cardiovascular diseases, respectively; number of dietary records, energy intake, alcohol",
+"journal": {
+"iso_abbreviation": "PLoS Medicine",
+"title": "PLoS Medicine"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "07"
+},
+"authors": [
+{
+"last_name": "Folcalvez",
+"fore_name": "Xuân Le",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Arnault",
+"fore_name": "Nathalie",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Agaësse",
+"fore_name": "Cédric",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Hasenböhler",
+"fore_name": "Anaïs",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Garanderie",
+"fore_name": "M Payen de la",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Shah",
+"fore_name": "Sanam",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Edelenyi",
+"fore_name": "Fabien Szabo de",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Bourhis",
+"fore_name": "Laurent",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Yvroud",
+"fore_name": "Paola",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Boizot",
+"fore_name": "Christine",
+"affiliations": [
+"INRAE, Palaiseau, France"
+]
+},
+{
+"last_name": "Gauvreau-Béziat",
+"fore_name": "Julie",
+"affiliations": [
+"French Agency for Food, Environmental and Occupational Health and Safety (ANSES), Maisons-Alfort, France"
+]
+},
+{
+"last_name": "Coumoul",
+"fore_name": "Xavier",
+"affiliations": [
+"Université Paris Cité, INSERM, Paris, France"
+]
+},
+{
+"last_name": "Fini",
+"fore_name": "Jean‐Baptiste",
+"affiliations": [
+"CNRS UMR 7221, Muséum National d’Histoire Naturelle, Paris, France"
+]
+},
+{
+"last_name": "Pierre",
+"fore_name": "Fabrice H.F.",
+"affiliations": [
+"Université de Toulouse, INRAE, ENVT, EI-Purpan, Toulouse, France"
+]
+},
+{
+"last_name": "Muncke",
+"fore_name": "Jane",
+"affiliations": [
+"Food Packaging Forum Foundation, Zurich, Switzerland"
+]
+},
+{
+"last_name": "Bortoli",
+"fore_name": "Sylvie",
+"affiliations": [
+"Université Paris Cité, INSERM, Paris, France"
+]
+},
+{
+"last_name": "Fezeu",
+"fore_name": "Léopold",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Cosson",
+"fore_name": "Emmanuel",
+"affiliations": [
+"Avicenne Hospital, AP-HP, Bobigny, France",
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Tatulashvili",
+"fore_name": "Sopio",
+"affiliations": [
+"Avicenne Hospital, AP-HP, Bobigny, France",
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Blacher",
+"fore_name": "Jacques",
+"affiliations": [
+"Hôtel-Dieu University Hospital, Assistance Publique–Hôpitaux de Paris (AP-HP), Université Paris Cité, Paris, France",
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Herçberg",
+"fore_name": "Serge",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Deschasaux",
+"fore_name": "Mélanie",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Srour",
+"fore_name": "Bernard",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+},
+{
+"last_name": "Touvier",
+"fore_name": "Mathilde",
+"affiliations": [
+"Université Sorbonne Paris Nord, Université Paris Cité, INSERM, INRAE, CNAM, Bobigny, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"athero"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'étude évalue l'association entre l'exposition alimentaire aux contaminants et l'incidence de maladies chroniques.",
+"fr_long": "Les matériaux de contact alimentaire et la transformation des aliments exposent l'homme à divers contaminants chimiques. Les auteurs ont examiné les liens entre l'exposition à 51 contaminants et la survenue d'hypertension, de diabète de type 2 et de maladies cardiovasculaires. L'analyse s'appuie sur une grande cohorte prospective française nommée NutriNet-Santé. L'objectif est de mesurer l'impact sanitaire de ces expositions alimentaires."
+},
+{
+"identifiers": {
+"pmid": "43119809",
+"doi": "10.1016/j.numecd.2026.105087",
+"openalex": "W7240067431"
+},
+"title": "Acute effects of the dietary sweetener sucralose on vasomotricity: role of TAS1R2/TAS1R3 sweet taste receptors",
+"abstract": "BACKGROUND AND AIMS: Epidemiological studies associate sucralose consumption with increased cardiovascular risk, but the underlying mechanisms remain undetermined. Sweet taste receptors (TAS1R2/TAS1R3) are expressed in several extra-oral tissues, but whether they are present and functional in the vascular wall and contribute to the regulation of vascular tone remains unknown. We characterized vascular TAS1R expression and tested whether sucralose modulates vascular function acutely, through receptor activation, or after prolonged dietary exposure. METHODS AND RESULTS: TAS1R expression was assessed by RT-PCR in rat, mouse and human vessels, with and without endothelium. Responses to sucralose and acesulfame were measured by myography in rodent aorta and human omental arterioles, and receptor dependence was probed using gurmarin, lactisole and TAS1R3-knockout mice. Cutaneous vascular reactivity was assessed in vivo by intradermal microdialysis coupled with laser speckle contrast imaging. A separate cohort of mice received sucralose (15 mg/kg/day) in drinking water for 12 weeks. TAS1R3 was detected across species, while TAS1R2 expression was lower and more variable. Both sweeteners induced endothelium-independent relaxation only at concentrations above 1 mM, well above those required for TAS1R activation. Moreover, sucralose-induced relaxation was not affected by gurmarin, lactisole, or genetic deletion of TAS1R3. Acute local administration of sucralose did not alter cutaneous m",
+"journal": {
+"iso_abbreviation": "Nutrition Metabolism and Cardiovascular Diseases",
+"title": "Nutrition Metabolism and Cardiovascular Diseases"
+},
+"publication_date": {
+"year": "2026",
+"month": "11",
+"day": "26"
+},
+"authors": [
+{
+"last_name": "Pallot",
+"fore_name": "Florian",
+"affiliations": [
+"Avignon Université, LAPEC, UPR 4278, F - 84000, Avignon, France; Aix-Marseille Université, C2VN, INRAE, INSERM, 13000, Marseille, France"
+]
+},
+{
+"last_name": "Battault",
+"fore_name": "Sylvain",
+"affiliations": [
+"Avignon Université, LAPEC, UPR 4278, F - 84000, Avignon, France"
+]
+},
+{
+"last_name": "Guigui",
+"fore_name": "Alicia",
+"affiliations": [
+"Univ. Grenoble Alpes, Inserm U1300 HP2, CHU Grenoble Alpes, Grenoble, France; Univ. Grenoble Alpes, Inserm CIC1406, CHU Grenoble Alpes, Grenoble, France"
+]
+},
+{
+"last_name": "Cumps",
+"fore_name": "Julien",
+"affiliations": [
+"UCLouvain, Institut de Recherche Expérimentale et Clinique, Pôle de Recherche Cardiovasculaire, 1200, Brussels, Belgium"
+]
+},
+{
+"last_name": "Haydar",
+"fore_name": "Joulia",
+"affiliations": [
+"Université Bourgogne Europe, Institut Agro, CNRS, INRAE, UMR CSGA, Dijon, 21000, France"
+]
+},
+{
+"last_name": "Barbara",
+"fore_name": "Pascal de Santa",
+"affiliations": [
+"PhyMedExp, University of Montpellier, INSERM, CNRS, 34295, Montpellier, France"
+]
+},
+{
+"last_name": "Sigaudo‐Roussel",
+"fore_name": "Dominique",
+"affiliations": [
+"Université Claude Bernard Lyon 1, CNRS, Laboratoire de Biologie Tissulaire et Ingénierie Thérapeutique, UMR 5305, 69367, Lyon, France"
+]
+},
+{
+"last_name": "Fenech",
+"fore_name": "Claire",
+"affiliations": [
+"Université Bourgogne Europe, Institut Agro, CNRS, INRAE, UMR CSGA, Dijon, 21000, France"
+]
+},
+{
+"last_name": "Horman",
+"fore_name": "Sandrine",
+"affiliations": [
+"UCLouvain, Institut de Recherche Expérimentale et Clinique, Pôle de Recherche Cardiovasculaire, 1200, Brussels, Belgium"
+]
+},
+{
+"last_name": "Briand",
+"fore_name": "Loïc",
+"affiliations": [
+"Université Bourgogne Europe, Institut Agro, CNRS, INRAE, UMR CSGA, Dijon, 21000, France"
+]
+},
+{
+"last_name": "Leloup",
+"fore_name": "Corinne",
+"affiliations": [
+"Université Bourgogne Europe, Institut Agro, CNRS, INRAE, UMR CSGA, Dijon, 21000, France"
+]
+},
+{
+"last_name": "Borel",
+"fore_name": "Anne‐Laure",
+"affiliations": [
+"Univ. Grenoble Alpes, Inserm U1300 HP2, CHU Grenoble Alpes, Grenoble, France; Endocrinologie-diabétologie-nutrition, CHU Grenoble Alpes, Grenoble, France"
+]
+},
+{
+"last_name": "Arvieux",
+"fore_name": "Catherine",
+"affiliations": [
+"Endocrinologie-diabétologie-nutrition, CHU Grenoble Alpes, Grenoble, France"
+]
+},
+{
+"last_name": "Roustit",
+"fore_name": "Matthieu",
+"affiliations": [
+"Univ. Grenoble Alpes, Inserm U1300 HP2, CHU Grenoble Alpes, Grenoble, France; Univ. Grenoble Alpes, Inserm CIC1406, CHU Grenoble Alpes, Grenoble, France"
+]
+},
+{
+"last_name": "Landrier",
+"fore_name": "Jean‐François",
+"affiliations": [
+"Aix-Marseille Université, C2VN, INRAE, INSERM, 13000, Marseille, France"
+]
+},
+{
+"last_name": "Reboul",
+"fore_name": "Cyril",
+"affiliations": [
+"Avignon Université, LAPEC, UPR 4278, F - 84000, Avignon, France"
+]
+},
+{
+"last_name": "Meyer",
+"fore_name": "Grégory",
+"affiliations": [
+"Avignon Université, LAPEC, UPR 4278, F - 84000, Avignon, France"
+]
+},
+{
+"last_name": "Walther",
+"fore_name": "Guillaume",
+"affiliations": [
+"Avignon Université, LAPEC, UPR 4278, F - 84000, Avignon, France. Electronic address: guillaume.walther@univ-avignon.fr"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"athero"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'article examine les effets aigus du sucralose sur la vasomotricité via les récepteurs du goût sucré.",
+"fr_long": "La consommation de sucralose est liée à un risque cardiovasculaire accru dont les mécanismes restent flous. Les chercheurs ont cherché à savoir si les récepteurs du goût sucré sont présents dans la paroi vasculaire. Ils ont caractérisé l'expression de ces récepteurs et testé la modulation de la fonction vasculaire par le sucralose. Les tests ont été réalisés sur des vaisseaux de rats, de souris et d'humains."
+},
+{
+"identifiers": {
+"pmid": "43156172",
+"doi": "10.1002/acr.80222"
+},
+"title": "Data-driven phenotypic subgroups in immune checkpoint inhibitor-induced inflammatory arthritis associate with outcomes.",
+"abstract": "Immune checkpoint inhibitors (ICI) used for cancer treatment can cause adverse events such as inflammatory arthritis (ICI-IA). Since ICI-IA has a different pathogenesis from traditional forms of autoimmune arthritis, an unsupervised data driven approach was taken to characterize clinical heterogeneity. Patients with ICI-IA enrolled in the prospective RADIOS cohort were included. Latent class analysis (LCA) was applied with data from the baseline rheumatology visit. The Bayesian Information Criteria (BIC) was used to select the number of phenotypes. Nested linear regression was used to evaluate association between class membership, clinical characteristics, and outcomes. A total of 496 patients with ICI-IA were included. LCA showed the lowest BIC for five classes. Phenotype 1 (n=143, 29%) had the highest prevalence of enthesitis and lower disease activity. Phenotype 2 (n=50, 10%) had higher swollen joint counts and lower ratings of pain. Phenotype 3 (n=80, 16%) was lower extremity, large joint predominant arthritis. Phenotype 4 (n=45, 9%) had more tender than swollen joints and higher pain. Phenotype 5 (n=178, 36%) had polyarthritis and highest disease activity scores. Phenotypes 1 and 5 had differing associations with biologic use and persistence. Phenotype 5 was associated with greater biologic use and lower likelihood of resolution of ICI-IA at 6 months, whereas Phenotype 1 had lower biologic use and higher 6-month resolution. The five phenotypic classes of ICI-IA had relev",
+"journal": {
+"iso_abbreviation": "Arthritis Care Res (Hoboken)",
+"title": "Arthritis care & research"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "09"
+},
+"authors": [
+{
+"last_name": "Cappelli",
+"fore_name": "Laura C",
+"affiliations": [
+"Johns Hopkins School of Medicine, Baltimore, MD."
+]
+},
+{
+"last_name": "Perin",
+"fore_name": "Jamie",
+"affiliations": [
+"Johns Hopkins Bloomberg School of Public Health, Baltimore, MD."
+]
+},
+{
+"last_name": "Tison",
+"fore_name": "Alice",
+"affiliations": [
+"CHU de Brest, Brest, France."
+]
+},
+{
+"last_name": "Yao",
+"fore_name": "Coco Jiayi",
+"affiliations": [
+"Johns Hopkins School of Medicine, Baltimore, MD."
+]
+},
+{
+"last_name": "Zeger",
+"fore_name": "Scott",
+"affiliations": [
+"Johns Hopkins Bloomberg School of Public Health, Baltimore, MD."
+]
+},
+{
+"last_name": "Abdel-Wahab",
+"fore_name": "Noha",
+"affiliations": [
+"Cleveland Clinic Foundation, Cleveland, OH, MD Anderson Cancer Center, TX, USA; Cleveland Clinic Abu Dhabi, Abu Dhabi, UAE; Assiut University Hospital, Assiut, Egypt."
+]
+},
+{
+"last_name": "Bass",
+"fore_name": "Anne R",
+"affiliations": [
+"Hospital for Special Surgery/Weill Cornell Medical College New York, NY."
+]
+},
+{
+"last_name": "Braaten",
+"fore_name": "Tawnie J",
+"affiliations": [
+"University of Utah, Salt Lake City, UT."
+]
+},
+{
+"last_name": "Calabrese",
+"fore_name": "Cassandra",
+"affiliations": [
+"Cleveland Clinic Foundation, Cleveland, OH."
+]
+},
+{
+"last_name": "Ghosh",
+"fore_name": "Nilasha",
+"affiliations": [
+"Hospital for Special Surgery/Weill Cornell Medical College New York, NY."
+]
+},
+{
+"last_name": "Katsumoto",
+"fore_name": "Tamiko",
+"affiliations": [
+"Stanford University, Palo Alto, CA."
+]
+},
+{
+"last_name": "Li",
+"fore_name": "Yuanteng Jeff",
+"affiliations": [
+"MD Anderson, Houston, TX."
+]
+},
+{
+"last_name": "Meara",
+"fore_name": "Alexa",
+"affiliations": [
+"Ohio State University, Columbus, OH."
+]
+},
+{
+"last_name": "Reid",
+"fore_name": "Pankti",
+"affiliations": [
+"University of Chicago Medical Center, Chicago, IL."
+]
+},
+{
+"last_name": "Sparks",
+"fore_name": "Jeffrey A",
+"affiliations": [
+"Mass General Brigham / Brigham and Women's Hospital and Harvard Medical, School, Boston, MA."
+]
+},
+{
+"last_name": "Almazor",
+"fore_name": "Maria Suarez",
+"affiliations": [
+"MD Anderson, Houston, TX."
+]
+},
+{
+"last_name": "Bingham",
+"fore_name": "Clifton O",
+"affiliations": [
+"Johns Hopkins School of Medicine, Baltimore, MD."
+]
+},
+{
+"last_name": "Shah",
+"fore_name": "Ami A",
+"affiliations": [
+"Johns Hopkins School of Medicine, Baltimore, MD."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-09",
+"sources": [
+"PubMed"
+],
+"fr": "La recherche caractérise des sous-groupes phénotypiques d'arthrite inflammatoire induite par les inhibiteurs de points de contrôle immunitaire.",
+"fr_long": "Les inhibiteurs de points de contrôle immunitaire en oncologie peuvent provoquer des arthrites inflammatoires aux caractéristiques variées. Une approche non supervisée basée sur les données a été adoptée pour analyser cette hétérogénéité clinique. Des patients de la cohorte prospective RADIOS ont été inclus pour l'analyse des classes latentes. Les résultats évaluent l'association entre l'appartenance à un groupe phénotypique et les issues cliniques."
+},
+{
+"identifiers": {
+"pmid": "41279766",
+"doi": "10.1073/pnas.2525956123",
+"openalex": "W4415022915"
+},
+"title": "Controlled delivery of a neurotrophic factor in the adult mouse brain using engineered microglia",
+"abstract": "Microglia, the resident immune cells of the central nervous system, have been proposed as vehicles for delivering therapeutic biologics. These cells can be genetically engineered in vitro and transplanted into host animals following ablation of endogenous microglia, enabling repopulation of the brain parenchyma. However, current replacement strategies often rely on radiation or transgenic models, limiting their clinical relevance. Colony stimulating factor 1 receptor (CSF1R) inhibitors offer a more translational approach to microglia ablation, though surviving host cells can compete with transplanted microglia during repopulation. In this study, we successfully ablated endogenous microglia using a CSF1R inhibitor in adult mice and developed a method to transplant engineered microglia expressing brain-derived neurotrophic factor (BDNF) in a doxycycline-inducible manner. We also show that transplanted cells expressing a constitutively active CSF1R mutant (caCSF1R) display enhanced engraftment. Engineered microglia spread through large areas of pharmacologically conditioned host mouse brains after transplantation, displayed similar morphology and transcriptional profile to repopulating host microglia-like cells, and responded to pro-inflammatory stimuli. Treatment with doxycycline resulted in increased BDNF expression and TrkB phosphorylation in the host brain. Expression of caCSF1R provided transplanted cells with a competitive advantage over endogenous repopulating cells, resu",
+"journal": {
+"iso_abbreviation": "Proceedings of the National Academy of Sciences",
+"title": "Proceedings of the National Academy of Sciences"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "08"
+},
+"authors": [
+{
+"last_name": "Hofland",
+"fore_name": "Rohan",
+"affiliations": [
+"Dominick P. Purpura Department of Neuroscience, Albert Einstein College of Medicine, Bronx",
+"Albert Einstein College of Medicine"
+]
+},
+{
+"last_name": "Grońska-Pęski",
+"fore_name": "Marta",
+"affiliations": [
+"Dominick P. Purpura Department of Neuroscience, Albert Einstein College of Medicine, Bronx",
+"Albert Einstein College of Medicine"
+]
+},
+{
+"last_name": "Tanaka",
+"fore_name": "Hikari",
+"affiliations": [
+"Dominick P. Purpura Department of Neuroscience, Albert Einstein College of Medicine, Bronx"
+]
+},
+{
+"last_name": "Nobuta",
+"fore_name": "Hiroko",
+"affiliations": [
+"Dominick P. Purpura Department of Neuroscience, Albert Einstein College of Medicine, Bronx",
+"Albert Einstein College of Medicine"
+]
+},
+{
+"last_name": "Buitrago",
+"fore_name": "Nicolas",
+"affiliations": [
+"Systems, Synthetic, and Physical Biology Program, Synthetic Biology Institute, Rice University, Houston",
+"Albert Einstein College of Medicine"
+]
+},
+{
+"last_name": "Malhotra",
+"fore_name": "Karan R",
+"affiliations": [
+"Department of Bioengineering, University of California at Berkeley",
+"University of California, Berkeley"
+]
+},
+{
+"last_name": "Routh",
+"fore_name": "James L.",
+"affiliations": [
+"Dominick P. Purpura Department of Neuroscience, Albert Einstein College of Medicine, Bronx"
+]
+},
+{
+"last_name": "Chang",
+"fore_name": "Roger L.",
+"affiliations": [
+"Department of Systems and Computational Biology, Albert Einstein College of Medicine, Bronx"
+]
+},
+{
+"last_name": "Yang",
+"fore_name": "Daozheng",
+"affiliations": [
+"Department of Cell Biology, Albert Einstein College of Medicine, Bronx"
+]
+},
+{
+"last_name": "Will",
+"fore_name": "Britta",
+"affiliations": [
+"Department of Cell Biology, Albert Einstein College of Medicine, Bronx",
+"Ruth L. and David S. Gottesman Institute for Stem Cell Biology and Regenerative Medicine, Albert Einstein College of Medicine, Bronx"
+]
+},
+{
+"last_name": "Hébert",
+"fore_name": "Jean M.",
+"affiliations": [
+"Dominick P. Purpura Department of Neuroscience, Albert Einstein College of Medicine, Bronx",
+"Ruth L. and David S. Gottesman Institute for Stem Cell Biology and Regenerative Medicine, Albert Einstein College of Medicine, Bronx",
+"Albert Einstein College of Medicine"
+]
+},
+{
+"last_name": "Gonçalves",
+"fore_name": "J. Tiago",
+"affiliations": [
+"Dominick P. Purpura Department of Neuroscience, Albert Einstein College of Medicine, Bronx",
+"Ruth L. and David S. Gottesman Institute for Stem Cell Biology and Regenerative Medicine, Albert Einstein College of Medicine, Bronx",
+"Albert Einstein College of Medicine"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"immuno",
+"bio"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'étude utilise des microglies modifiées pour délivrer de manière contrôlée un facteur neurotrophique dans le cerveau.",
+"fr_long": "Les microglies résidentes du système nerveux central constituent des véhicules potentiels pour la thérapie biologique. Ces cellules peuvent être modifiées en laboratoire puis transplantées après ablation des microglies endogènes. Les chercheurs ont employé des inhibiteurs de récepteurs pour réaliser une ablation efficace sans recourir aux méthodes lourdes habituelles. Cette approche translationnelle permet d'envisager une meilleure repeuplement du parenchyme cérébral."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1007/s44502-026-00011-y",
+"openalex": "W7248781912"
+},
+"title": "The European Society of Breast Imaging (EUSOBI) Research Agenda: prioritised research questions to address current knowledge gaps",
+"abstract": "Breast imaging plays a crucial role in the early detection and management of breast cancer. The advances made in breast imaging research have contributed to reduced breast cancer morbidity and mortality. In the era of personalised medicine and rapid technological evolution, the need for robust evidence for affected individuals, stakeholders and policymakers to ensure efficient and effective delivery of breast imaging services is pivotal. The European Society of Breast Imaging (EUSOBI) recognises areas of special importance within breast imaging research: “Screening stratification and risk prediction”, “Treatment decision-making”, “Image-guided treatment”, “Breast health disparities”, and “Women’s views”. Knowledge gaps within those areas have been identified within EUSOBI, and these gaps constitute the Research Agenda. For each area, research questions were identified. Finally, the three most prioritised questions within each area, representing the most urgent knowledge gaps, were chosen through a Delphi-inspired iterative process within the group. The Research Agenda is a comprehensive overview of the impact and importance of breast imaging research, highlighting knowledge gaps and should be used as a basis for decision-makers and as inspiration for breast cancer researchers. Key Points Question Given the crucial role of imaging in breast cancer management, what unmet needs currently exist in breast imaging research? Findings The European Society of Breast Imaging (EUSOBI) h",
+"journal": {
+"iso_abbreviation": "European Radiology Breast",
+"title": "European Radiology Breast"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "08"
+},
+"authors": [
+{
+"last_name": "Johnson",
+"fore_name": "Kristin",
+"affiliations": [
+"Department of Imaging and Physiology, Skåne University Hospital, Malmö, Sweden",
+"Radiology Diagnostics, Department of Translational Medicine, Lund University, Malmö, Sweden"
+]
+},
+{
+"last_name": "Pinker",
+"fore_name": "Katja",
+"affiliations": [
+"Department of Radiology, Division of Breast Imaging, Columbia University, Vagelos College of Physicians and Surgeons, New York, NY, USA"
+]
+},
+{
+"last_name": "Mann",
+"fore_name": "Ritse M.",
+"affiliations": [
+"Department of Medical Imaging, Radboudumc: Radboud University Nijmegen Medical Centre, Nijmegen, The Netherlands",
+"Department of Radiology, Netherlands Cancer Institute, Antoni van Leeuwenhoek (NKI), Amsterdam, The Netherlands"
+]
+},
+{
+"last_name": "Clauser",
+"fore_name": "Paola",
+"affiliations": [
+"Division of General and Pediatric Radiology, Department of Biomedical Imaging and Image-Guided Therapy, Medical University of Vienna, Vienna General Hospital, Vienna, Austria"
+]
+},
+{
+"last_name": "Kuhl",
+"fore_name": "Christiane Katharina",
+"affiliations": [
+"Department for Diagnostic and Interventional Radiology, University Hospital Aachen, Aachen, Germany"
+]
+},
+{
+"last_name": "Helbich",
+"fore_name": "Thomas H.",
+"affiliations": [
+"Division of General and Pediatric Radiology, Department of Biomedical Imaging and Image-Guided Therapy, Medical University of Vienna, Vienna General Hospital, Vienna, Austria"
+]
+},
+{
+"last_name": "Baltzer",
+"fore_name": "Pascal",
+"affiliations": [
+"High-Field MR Center, Department of Biomedical Imaging and Image-Guided Treatment, Allgemeines Krankenhaus, Medical University Vienna, Vienna, Austria"
+]
+},
+{
+"last_name": "Gilbert",
+"fore_name": "Fiona J.",
+"affiliations": [
+"Department of Radiology, School of Clinical Medicine, Biomedical Research Campus, University of Cambridge, Cambridge, UK"
+]
+},
+{
+"last_name": "Zackrisson",
+"fore_name": "Sophia",
+"affiliations": [
+"Department of Imaging and Physiology, Skåne University Hospital, Malmö, Sweden",
+"Radiology Diagnostics, Department of Translational Medicine, Lund University, Malmö, Sweden"
+]
+},
+{
+"last_name": "Board",
+"fore_name": "EUSOBI Executive",
+"affiliations": []
+},
+{
+"last_name": "Athanasiou",
+"fore_name": "Alexandra",
+"affiliations": [
+"Breast Imaging Department, MITERA Hospital, Maroussi, Greece"
+]
+},
+{
+"last_name": "Herrero",
+"fore_name": "Julia Camps",
+"affiliations": [
+"Breast Health, Ribera Salud Hospitals, Edificio Sorolla, Valencia, Spain"
+]
+},
+{
+"last_name": "Fallenberg",
+"fore_name": "Eva Maria",
+"affiliations": [
+"Institut für Klinische Radiologie, Klinikum der Universität München Campus Großhadern, Munich, Germany"
+]
+},
+{
+"last_name": "Fuchsjäger",
+"fore_name": "Michael",
+"affiliations": [
+"Department of Radiology, Medical University of Graz, Graz, Austria"
+]
+},
+{
+"last_name": "Giannotti",
+"fore_name": "Elisabetta",
+"affiliations": [
+"Cambridge University Hospital NHS Foundation Trust, Cambridge, UK"
+]
+},
+{
+"last_name": "Kilburn‐Toppin",
+"fore_name": "Fleur",
+"affiliations": [
+"Cambridge University Hospital NHS Foundation Trust, Cambridge, UK"
+]
+},
+{
+"last_name": "Lesaru",
+"fore_name": "Mihai",
+"affiliations": [
+"Department of Radiology, Imaging and Interventional Radiology Fundeni Clinical Institute, Bucharest, Romania"
+]
+},
+{
+"last_name": "Nijnatten",
+"fore_name": "Thiemo van",
+"affiliations": [
+"Department of Radiology and Nuclear Medicine, Maastricht University Medical Center, GROW Research Institute for Oncology and Reproduction, Maastricht University, Maastricht, The Netherlands",
+"Dutch Expert Centre for Screening (LRCB), Nijmegen, The Netherlands"
+]
+},
+{
+"last_name": "Pediconi",
+"fore_name": "Federica",
+"affiliations": [
+"Department of Radiological, Oncological and Pathological Sciences, Sapienza-University of Rome, Rome, Italy"
+]
+},
+{
+"last_name": "Pijnappel",
+"fore_name": "Ruud M.",
+"affiliations": [
+"Department of Radiology, University Medical Centre Utrecht, Utrecht, The Netherlands"
+]
+},
+{
+"last_name": "Sardanelli",
+"fore_name": "Francesco",
+"affiliations": [
+"Lega Italiana per la Lotta Contro i Tumori LILT Milano Monza Brianza, Milan, Italy"
+]
+},
+{
+"last_name": "Sella",
+"fore_name": "Tamar",
+"affiliations": [
+"Department of Radiology, Hadassah Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem, Israel"
+]
+},
+{
+"last_name": "Thomassin‐Naggara",
+"fore_name": "Isabelle",
+"affiliations": [
+"Radiology Imaging and Interventional Radiology Specialized Department (IRIS), Hôpital Tenon, AP-HP, Paris, France"
+]
+},
+{
+"last_name": "Ongeval",
+"fore_name": "Chantal Van",
+"affiliations": [
+"University Hospital Leuven, Radiology Department, Leuven, Belgium"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"immuno"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'agenda de recherche de l'EUSOBI établit des questions prioritaires pour combler les lacunes en imagerie mammaire.",
+"fr_long": "L'imagerie mammaire est essentielle pour la détection précoce et la prise en charge du cancer du sein. Face aux évolutions technologiques et à la médecine personnalisée, des données probantes solides sont nécessaires. L'EUSOBI a identifié plusieurs domaines prioritaires, incluant la stratification du dépistage et l'aide à la décision thérapeutique. Ces axes visent à garantir une prestation efficace des services d'imagerie pour les parties prenantes."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.ctarc.2026.101582",
+"openalex": "W7202249344"
+},
+"title": "Age-related differences in colon cancer characteristics, treatment patterns and survival in a Caribbean population: a population-based study from the Guadeloupe cancer registry (2008–2022)",
+"abstract": "Background Population-based evidence on age-related differences in colon cancer is limited in the Caribbean. This study compared clinicopathological characteristics, treatment patterns and survival across age groups in Guadeloupe. Methods All incident colon cancer cases (ICD-O-3 C18–C19) recorded in the Guadeloupe Cancer Registry during 2008–2022 were included. Patients aged <60, 60–74 and ≥75 years were compared using Chi-square, Fisher’s exact or Wilcoxon rank-sum tests. Overall survival was assessed using Kaplan–Meier curves and multivariable Cox regression; net survival was estimated using the Pohar–Perme estimator and local life tables. Results Among 2,315 patients, 1,744 (75.3%) were aged ≥60 years, with case numbers increasing faster in this group. Across ascending age groups, right-sided tumors increased (39%, 46% and 53%), while chemotherapy use decreased (28%, 22% and 7.3%; p<0.001). Metastatic disease was more frequent in patients aged <60 years than in older patients (25% vs. 19%; p=0.006). Compared with patients aged <60 years, adjusted mortality was higher at ages 60–74 (HR=1.38; 95% CI 1.15–1.65) and ≥75 years (HR=2.63; 95% CI 2.19–3.16). Net survival was lower among patients aged ≥75 years during the first years after diagnosis, whereas outcomes at ages 60–74 were close to those of younger patients. Conclusions Colon cancer characteristics, treatment and survival vary with age in Guadeloupe. These findings support systematic comprehensive geriatric assessment ",
+"journal": {
+"iso_abbreviation": "Cancer Treatment and Research Communications",
+"title": "Cancer Treatment and Research Communications"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "07"
+},
+"authors": [
+{
+"last_name": "Mounsamy",
+"fore_name": "Ludwig",
+"affiliations": [
+"Department of Geriatrics, University Hospital of Guadeloupe, Pointe-à-Pitre, Guadeloupe, French West Indies, France"
+]
+},
+{
+"last_name": "Deloumeaux",
+"fore_name": "Jacqueline",
+"affiliations": [
+"Guadeloupe Cancer Registry, University Hospital of Guadeloupe, Pointe-à-Pitre, Guadeloupe, French West Indies, France"
+]
+},
+{
+"last_name": "Bhakkan",
+"fore_name": "Bernard",
+"affiliations": [
+"Guadeloupe Cancer Registry, University Hospital of Guadeloupe, Pointe-à-Pitre, Guadeloupe, French West Indies, France"
+]
+},
+{
+"last_name": "TCHALLA",
+"fore_name": "Achille",
+"affiliations": [
+"Department of Geriatrics, University Hospital of Limoges, Limoges, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"immuno",
+"onco"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'étude compare les caractéristiques, les traitements et la survie du cancer du colon selon l'âge dans les Caraïbes.",
+"fr_long": "Les données sur les différences liées à l'âge dans le cancer du colon sont limitées dans la région des Caraïbes. L'analyse a inclus tous les cas enregistrés dans le registre du cancer de la Guadeloupe entre 2008 et 2022. Les patients ont été répartis en tranches d'âge pour comparer leurs profils cliniques et thérapeutiques. La survie globale et nette a ensuite été estimée à l'aide de modèles statistiques adaptés."
+},
+{
+"identifiers": {
+"pmid": "43152855",
+"doi": "10.1099/mgen.0.001829",
+"openalex": "W4414965039"
+},
+"title": "Maketube: improving the benchmark of variant calling in clonal bacteria using realistic in silico genomes, the case of Mycobacterium tuberculosis’’",
+"abstract": "The widespread use of whole-genome sequencing in bacterial genomics demands robust benchmarks for reference-based variant calling. Current variant-calling benchmarks rely either on de novo assembled natural genomes, for which true variants are inferred using a genome aligner, or on genomes evolved in silico by incorporating short variants into reference genomes. We introduce Maketube, a tool for evolving realistic genomes of the Mycobacterium tuberculosis complex (Mtbc), in which all true variants are tracked and the full diversity of variants is verified in natural isolates. We then describe variant-calling benchmarking results using Maketube-evolved genomes. First, we document that Maketube-evolved genomes satisfactorily mimic Mtbc natural genomes and, using Maketube-evolved genomes, we show that genome aligners miss up to 7.5% of the variants. Second, we show that the popular variant-calling pipelines MTBseq, TB-Profiler and our in-house genomic pipeline Genotube have a mean recall of 90.1% (range, 87.2-94.0%), rather than ~100%, as suggested by benchmarks relying on simplistic in silico-evolved genomes. Furthermore, we observe that the pipelines exhibit slight but significant differences in performance. Finally, we provide evidence that variants are missed in duplicated regions and in regions flanking sequences absent from the reference. Altogether, using realistic in silico-evolved genomes produced by the new Maketube tool, we provide a precise and reliable benchmark for",
+"journal": {
+"iso_abbreviation": "Microbial Genomics",
+"title": "Microbial Genomics"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "08"
+},
+"authors": [
+{
+"last_name": "Meur",
+"fore_name": "Adrien Le",
+"affiliations": [
+"Université Paris-Saclay, CNRS, AgroParisTech, Ecologie Société et Evolution, 91190, Gif-sur-Yvette, France"
+]
+},
+{
+"last_name": "Vega",
+"fore_name": "Ricardo C. Rodŕıguez de la",
+"affiliations": [
+"Université Paris-Saclay, CNRS, AgroParisTech, Ecologie Société et Evolution, 91190, Gif-sur-Yvette, France"
+]
+},
+{
+"last_name": "Zein-Eddine",
+"fore_name": "Rima",
+"affiliations": [
+"Laboratoire d'Optique et Biosciences (LOB), Ecole Polytechnique, Inserm U1182, CNRS UMR7645, Institut Polytechnique de Paris, Palaiseau, France"
+]
+},
+{
+"last_name": "Refrégier",
+"fore_name": "Guislaine",
+"affiliations": [
+"Université Paris-Saclay, CNRS, AgroParisTech, Ecologie Société et Evolution, 91190, Gif-sur-Yvette, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'article présente Maketube, un outil pour améliorer l'évaluation de l'appel de variants chez Mycobacterium tuberculosis.",
+"fr_long": "Le séquençage génomique bactérien exige des références solides pour identifier les variants génétiques. Les méthodes actuelles reposent sur des génomes naturels assemblés ou modifiés artificiellement en silico. Les auteurs introduisent Maketube pour générer des génomes réalistes du complexe Mycobacterium tuberculosis en suivant tous les variants. Le logiciel permet de valider la diversité des mutations observées dans les isolats naturels."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1038/s41598-026-79976-z",
+"openalex": "W7247726881"
+},
+"title": "Target-resolved synergism of camphene, limonene and terpinen-4-ol across the arachidonic acid cascade and inducible nitric oxide synthesis",
+"abstract": "Monoterpenes are almost always screened as single agents, and the combination effects that essential oils are assumed to exert are inferred rather than measured. We applied the Chou–Talalay median-effect method to camphene, limonene and terpinen-4-ol, alone, as the three binary mixtures and as the ternary mixture, across six systems spanning both arms of the arachidonic acid cascade together with the inducible nitric oxide pathway: isolated 5-LOX, COX-1 and COX-2, and prostaglandin E₂ release, nitrite accumulation and viability in lipopolysaccharide-stimulated RAW 264.7 macrophages. Nitrite accumulation indexes iNOS-derived nitric oxide rather than the cascade itself and is treated throughout as a parallel inducible-mediator endpoint. Every curve used seven two-fold dilution steps in three independent experiments (378 concentration points); combination indices were recomputed independently from each experiment so that classification rests on replicate-derived confidence limits, both exclusivity formulations are reported, viability is combined as a sixth endpoint rather than used as a pass/fail filter, and an orthogonal interference panel was run on the same compound lots. Conformity to the mass-action model was high throughout ( r > 0.99 in every run; pooled slope factors 1.02–1.64). Of 96 combination–effect-level comparisons, 58 were classified, 51 as synergistic and 7 as antagonistic, and the classification partitioned cleanly by target. Synergy was confined to COX-2, PGE₂ ",
+"journal": {
+"iso_abbreviation": "Scientific Reports",
+"title": "Scientific Reports"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "07"
+},
+"authors": [
+{
+"last_name": "Taibi",
+"fore_name": "Mohamed",
+"affiliations": [
+"Laboratory of Bioresources, Biotechnology, and Sustainable Development (L2BD), Faculty of Sciences, Mohammed Premier University, Boulevard Mohamed VI, B.P. 717, Oujda, 60000, Morocco"
+]
+},
+{
+"last_name": "Elbouzidi",
+"fore_name": "Amine",
+"affiliations": [
+"Laboratoire d’Amélioration des Productions Agricoles, Biotechnologie et Ecophysiologie (LAPABE), Faculté des Sciences, Université Mohammed Premier, Oujda, 60000, Morocco"
+]
+},
+{
+"last_name": "Baraich",
+"fore_name": "Abdellah",
+"affiliations": [
+"Laboratory of Bioresources, Biotechnology, and Sustainable Development (L2BD), Faculty of Sciences, Mohammed Premier University, Boulevard Mohamed VI, B.P. 717, Oujda, 60000, Morocco"
+]
+},
+{
+"last_name": "Haddou",
+"fore_name": "Mounir",
+"affiliations": [
+"Centre de l’Oriental des Sciences et Technologies de l’Eau et de l’Environnement (COSTEE), Université Mohammed Premier, Oujda, 60000, Morocco",
+"Laboratory of Bioresources, Biotechnology, and Sustainable Development (L2BD), Faculty of Sciences, Mohammed Premier University, Boulevard Mohamed VI, B.P. 717, Oujda, 60000, Morocco"
+]
+},
+{
+"last_name": "Bougrine",
+"fore_name": "Saad",
+"affiliations": [
+"Centre de l’Oriental des Sciences et Technologies de l’Eau et de l’Environnement (COSTEE), Université Mohammed Premier, Oujda, 60000, Morocco",
+"Laboratory of Bioresources, Biotechnology, and Sustainable Development (L2BD), Faculty of Sciences, Mohammed Premier University, Boulevard Mohamed VI, B.P. 717, Oujda, 60000, Morocco"
+]
+},
+{
+"last_name": "Hawwal",
+"fore_name": "Mohammed F.",
+"affiliations": [
+"Department of Pharmacognosy, College of Pharmacy, King Saud University, Riyadh, 11451, Saudi Arabia"
+]
+},
+{
+"last_name": "Almarfadi",
+"fore_name": "Omer Mohammed",
+"affiliations": [
+"Department of Pharmacognosy, College of Pharmacy, King Saud University, Riyadh, 11451, Saudi Arabia"
+]
+},
+{
+"last_name": "Gharsallaoui",
+"fore_name": "Adem",
+"affiliations": [
+"Laboratoire d’Automatique, de Génie des Procédés et de Génie Pharmaceutique (LAGEPP), Université Claude Bernard Lyon 1, Lyon, France"
+]
+},
+{
+"last_name": "Bellaouchi",
+"fore_name": "Reda",
+"affiliations": [
+"Laboratory of Bioresources, Biotechnology, and Sustainable Development (L2BD), Faculty of Sciences, Mohammed Premier University, Boulevard Mohamed VI, B.P. 717, Oujda, 60000, Morocco"
+]
+},
+{
+"last_name": "Addi",
+"fore_name": "Mohamed",
+"affiliations": [
+"Laboratoire d’Amélioration des Productions Agricoles, Biotechnologie et Ecophysiologie (LAPABE), Faculté des Sciences, Université Mohammed Premier, Oujda, 60000, Morocco"
+]
+},
+{
+"last_name": "Asehraou",
+"fore_name": "A.",
+"affiliations": [
+"Laboratory of Bioresources, Biotechnology, and Sustainable Development (L2BD), Faculty of Sciences, Mohammed Premier University, Boulevard Mohamed VI, B.P. 717, Oujda, 60000, Morocco"
+]
+},
+{
+"last_name": "Guerrouj",
+"fore_name": "Bouchra El",
+"affiliations": [
+"Centre de l’Oriental des Sciences et Technologies de l’Eau et de l’Environnement (COSTEE), Université Mohammed Premier, Oujda, 60000, Morocco",
+"Laboratory of Bioresources, Biotechnology, and Sustainable Development (L2BD), Faculty of Sciences, Mohammed Premier University, Boulevard Mohamed VI, B.P. 717, Oujda, 60000, Morocco"
+]
+},
+{
+"last_name": "Chaabane",
+"fore_name": "Khalid",
+"affiliations": [
+"Laboratory of Bioresources, Biotechnology, and Sustainable Development (L2BD), Faculty of Sciences, Mohammed Premier University, Boulevard Mohamed VI, B.P. 717, Oujda, 60000, Morocco"
+]
+},
+{
+"last_name": "Mothana",
+"fore_name": "Ramzi Ahmed",
+"affiliations": [
+"Department of Pharmacognosy, College of Pharmacy, King Saud University, Riyadh, 11451, Saudi Arabia"
+]
+},
+{
+"last_name": "Al‐Yousef",
+"fore_name": "Hanan M.",
+"affiliations": [
+"Department of Pharmacognosy, College of Pharmacy, King Saud University, Riyadh, 11451, Saudi Arabia"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "Des monoterpènes sont testés seuls et en combinaisons sur la cascade de l'acide arachidonique et la voie iNOS.",
+"fr_long": "Les huiles essentielles sont souvent supposées agir en combinaison, mais leurs effets combinés sont rarement mesurés précisément. Les chercheurs ont appliqué la méthode de Chou–Talalay au camphène, au limonène et au terpinen-4-ol, utilisés seuls ou en mélanges binaires et ternaires. Ils ont évalué ces molécules sur six systèmes enzymatiques et cellulaires impliqués dans l'inflammation. Les résultats permettent de quantifier les effets synergiques de ces monoterpènes sur les voies cibles."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.esmorw.2026.101218",
+"openalex": "W7247589468"
+},
+"title": "Methodological flaws in observational studies investigating effectiveness of treatments in older adults with colorectal cancer: a meta-research",
+"abstract": "Background Observational studies comparing the effectiveness of treatment strategies for colorectal cancer in adults aged ≥70 years have increased in recent years. We aimed to identify methodological flaws in such studies that may compromise the validity of these studies. Methods The protocol was registered (https://doi.org/10.17605/OSF.IO/6U9QS). A search strategy developed with librarian support was applied to PubMed, Web of Science, Embase, CINAHL, and Scopus to identify eligible articles. Two reviewers independently screened titles, abstracts, and full texts. Risk of bias was assessed using an adapted Risk Of Bias In Nonrandomized Studies—of Interventions framework. Results Of 30 584 records identified, 169 studies were included. Most were retrospective cohort studies (94.7%) using single-center medical records (41.4%). Nearly all (98.8%) were at moderate-to-critical risk of confounding bias. Moderate-to-critical risk of immortal time bias was identified in 61.5% of studies because follow-up was initiated before treatment receipt or the start of the follow-up was not reported. Among pharmacological treatment studies ( n = 32), 31.3% were at moderate-to-critical risk of prevalent user bias due to delayed or unreported follow-up initiation. Moderate-to-critical risk of bias due to missing data was identified in 32% of the studies, primarily due to inadequate use of missing data handling methods. Conclusion All included studies had methodological flaws that placed them at mo",
+"journal": {
+"iso_abbreviation": "ESMO Real World Data and Digital Oncology",
+"title": "ESMO Real World Data and Digital Oncology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Bafei",
+"fore_name": "Solim Essomandan Clémence",
+"affiliations": [
+"Ageing, Cancer and Disparities Research Unit, Department of Precision Health, Luxembourg Institute of Health, Strassen, Luxembourg"
+]
+},
+{
+"last_name": "Liposits",
+"fore_name": "Gabor Istvan",
+"affiliations": [
+"Department of Medical Oncology and Haematology, Cantonal Hospital St. Gallen, HOCH Health Ostschweiz, St. Gallen, Switzerland"
+]
+},
+{
+"last_name": "Amaro",
+"fore_name": "D.M.C.",
+"affiliations": [
+"Department of Oncology and Hematology, Hospital Israelita Albert Einstein, São Paulo, Brazil"
+]
+},
+{
+"last_name": "Bordignon",
+"fore_name": "Cláudia",
+"affiliations": [
+"Department of Oncology, Hospital Santa Casa de Porto Alegre, Porto Alegre, Brazil"
+]
+},
+{
+"last_name": "Ciccone",
+"fore_name": "Andrea Sebastiano",
+"affiliations": [
+"Université Côte d’Azur, Sophia-Antipolis INSERM U1081, CNRS UMR 7284, Centre Hospitalier Universitaire de Nice, Hôpital de Cimiez, Geriatric Oncology Unit, Nice, France"
+]
+},
+{
+"last_name": "Walsh",
+"fore_name": "Darren J.",
+"affiliations": [
+"Pharmacy Department, University Hospital Waterford, Waterford, Ireland",
+"School of Pharmacy and Biopharmaceutical Sciences, Royal College of Surgeons in Dublin, Dublin, Ireland",
+"School of Pharmacy, University College Cork, Cork, Ireland"
+]
+},
+{
+"last_name": "Eochagáin",
+"fore_name": "C. Mac",
+"affiliations": [
+"Department of Medical Oncology, Trinity St James’ Cancer Institute, Dublin, Ireland"
+]
+},
+{
+"last_name": "Montroni",
+"fore_name": "I.",
+"affiliations": [
+"Colon and Rectal Surgery Unit, Department of Surgical Oncology, Fondazione IRCCS Istituto Nazionale Dei Tumori, Milan, Italy"
+]
+},
+{
+"last_name": "Tondulli",
+"fore_name": "Luca",
+"affiliations": [
+"Oncology Department, San Maurizio Central Hospital of Bolzano, South Tyrol Healthcare System, Bolzano, Italy"
+]
+},
+{
+"last_name": "Merler",
+"fore_name": "S.",
+"affiliations": [
+"Oncology Department, San Maurizio Central Hospital of Bolzano, South Tyrol Healthcare System, Bolzano, Italy"
+]
+},
+{
+"last_name": "Langue",
+"fore_name": "G.",
+"affiliations": [
+"Ageing, Cancer and Disparities Research Unit, Department of Precision Health, Luxembourg Institute of Health, Strassen, Luxembourg"
+]
+},
+{
+"last_name": "Belfkih",
+"fore_name": "Houda",
+"affiliations": [
+"Department of Oncology, Mohamed Taher Maamouri Hospital, Nabeul, Tunisia",
+"Faculty of Medicine of Tunis, University of Tunis El Manar, Nabeul, Tunisia"
+]
+},
+{
+"last_name": "Mislang",
+"fore_name": "Anna Rachelle",
+"affiliations": [
+"College of Medicine and Public Health, Flinders University, Bedford Park, Australia",
+"Department of Medical Oncology, Flinders Centre for Innovation in Cancer, Bedford Park, Australia"
+]
+},
+{
+"last_name": "Taffurelli",
+"fore_name": "Giovanni",
+"affiliations": [
+"Colon and Rectal Surgery Unit, Department of Surgical Oncology, Fondazione IRCCS Istituto Nazionale Dei Tumori, Milan, Italy"
+]
+},
+{
+"last_name": "Duquenne",
+"fore_name": "Pauline",
+"affiliations": [
+"Ageing, Cancer and Disparities Research Unit, Department of Precision Health, Luxembourg Institute of Health, Strassen, Luxembourg"
+]
+},
+{
+"last_name": "Pilleron",
+"fore_name": "Sophie",
+"affiliations": [
+"Ageing, Cancer and Disparities Research Unit, Department of Precision Health, Luxembourg Institute of Health, Strassen, Luxembourg"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "Une méta-recherche identifie des failles méthodologiques dans les études observationnelles évaluant les traitements du cancer colorectal chez les seniors.",
+"fr_long": "Le nombre d'études observationnelles comparant des stratégies thérapeutiques chez les adultes atteints de cancer colorectal et âgés de 70 ans ou plus a augmenté récemment. Les auteurs visaient à identifier les défauts méthodologiques susceptibles de compromettre la validité de ces travaux. Une recherche bibliographique exhaustive a été menée dans plusieurs bases de données et les risques de biais ont été évalués. L'analyse met en lumière des limites méthodologiques importantes dans la littérature existante."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.jacc.2026.12.001",
+"openalex": "W7247592064"
+},
+"title": "One-Time Gene Editing With Nexiguran Ziclumeran for ATTR Amyloidosis With Cardiomyopathy: 24-Month Outcomes",
+"abstract": "BACKGROUND Nexiguran ziclumeran (nex-z) is an investigational, in vivo, clustered regularly interspaced short palindromic repeats (CRISPR)-based therapy designed to permanently edit the hepatic TTR gene following a single intravenous infusion. It is unknown whether one-time gene editing can achieve durable transthyretin (TTR) reduction and alter the long-term trajectory of transthyretin amyloidosis with cardiomyopathy (ATTR-CM). OBJECTIVES We sought to evaluate the long-term safety, pharmacodynamic effects, and clinical outcomes of a single infusion of nex-z in patients with ATTR-CM. METHODS Adults with ATTR-CM received a single, weight-based or fixed dose of nex-z in a phase 1 trial. Safety, serum TTR concentrations, N-terminal pro-B-type natriuretic peptide (NT-proBNP), and high-sensitivity troponin T (hs-TnT) were assessed longitudinally. RESULTS Thirty-six patients received nex-z, with a median follow-up of 26 months (range: 24-36 months) in the phase 1 trial; 50% had New York Heart Association Functional class III symptoms, and 31% had variant ATTR-CM. Mean serum TTR concentration was 195 μg/mL (95% CI: 171-218) at baseline and 25 μg/mL (95% CI: 20-31) at month 24. At month 24, geometric mean fold-changes from baseline in NT-proBNP and hs-TnT were 1.11 (95% CI: 0.89-1.37) and 0.91 (95% CI: 0.84-0.99), respectively. No new safety concerns emerged with longer follow-up through 24 months; transient infusion-related reactions remained the most common treatment-related advers",
+"journal": {
+"iso_abbreviation": "Journal of the American College of Cardiology",
+"title": "Journal of the American College of Cardiology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Gillmore",
+"fore_name": "Julian D.",
+"affiliations": [
+"National Amyloidosis Centre, University College London, London, United Kingdom"
+]
+},
+{
+"last_name": "Solomon",
+"fore_name": "Scott",
+"affiliations": [
+"Brigham and Women’s Hospital, Boston, Massachusetts, USA"
+]
+},
+{
+"last_name": "Claggett",
+"fore_name": "Brian Lee",
+"affiliations": [
+"Brigham and Women’s Hospital, Boston, Massachusetts, USA"
+]
+},
+{
+"last_name": "Sheikh",
+"fore_name": "Awais",
+"affiliations": [
+"National Amyloidosis Centre, University College London, London, United Kingdom"
+]
+},
+{
+"last_name": "Razvi",
+"fore_name": "Yousuf",
+"affiliations": [
+"National Amyloidosis Centre, University College London, London, United Kingdom"
+]
+},
+{
+"last_name": "Täubel",
+"fore_name": "Jörg",
+"affiliations": [
+"Richmond Pharmacology, London, United Kingdom"
+]
+},
+{
+"last_name": "Gane",
+"fore_name": "Ed",
+"affiliations": [
+"University of Auckland, Auckland, New Zealand"
+]
+},
+{
+"last_name": "Pilebro",
+"fore_name": "Björn",
+"affiliations": [
+"Umea University, Umea, Sweden"
+]
+},
+{
+"last_name": "Echaniz‐Laguna",
+"fore_name": "Andoni",
+"affiliations": [
+"CHU de Bicêtre, AP-HP, Université Paris-Saclay, Le Kremlin-Bicêtre, France",
+"Intellia Therapeutics, Cambridge, Massachusetts, USA"
+]
+},
+{
+"last_name": "Smith",
+"fore_name": "Derek",
+"affiliations": [
+"Intellia Therapeutics, Cambridge, Massachusetts, USA"
+]
+},
+{
+"last_name": "Olbertz",
+"fore_name": "Joy",
+"affiliations": [
+"Intellia Therapeutics, Cambridge, Massachusetts, USA"
+]
+},
+{
+"last_name": "Levine",
+"fore_name": "Michael",
+"affiliations": [
+"Intellia Therapeutics, Cambridge, Massachusetts, USA"
+]
+},
+{
+"last_name": "Gutstein",
+"fore_name": "David E.",
+"affiliations": [
+"Regeneron Pharmaceuticals, Inc. Tarrytown, New York, USA"
+]
+},
+{
+"last_name": "Kachadourian",
+"fore_name": "Jessica",
+"affiliations": [
+"Intellia Therapeutics, Cambridge, Massachusetts, USA"
+]
+},
+{
+"last_name": "Torto",
+"fore_name": "Alberico Del",
+"affiliations": [
+"National Amyloidosis Centre, University College London, London, United Kingdom"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "Un essai évalue sur 24 mois l'édition génique unique par nex-z dans l'amylose à transthyrétine avec cardiomyopathie.",
+"fr_long": "La thérapie nex-z est basée sur la technologie CRISPR pour éditer durablement le gène hépatique TTR après une seule administration intraveineuse. On ignorait si une telle approche pouvait réduire durablement la transthyrétine et modifier l'évolution à long terme de l'amylose ATTR-CM. Des adultes atteints de cette pathologie ont reçu une dose unique de nex-z dans le cadre d'un essai de phase 1. Le suivi à 24 mois analyse la tolérance, les effets pharmacodynamiques et les résultats cliniques de cette thérapie."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1002/slct.75422",
+"openalex": "W7247660631"
+},
+"title": "Design and Microwave‐Assisted Synthesis of Benzimidazolo‐Pyrimidinone‐Triazole Hybrids: Multitarget in Silico Evaluation of Anticancer, Antidiabetic and Antibacterial Activities",
+"abstract": "A series of fused benzimidazolo‐pyrimidin‐4‐one‐based 1,2,3‐triazole hybrids was rationally designed, synthesized, characterized and evaluated via in silico molecular modeling to investigate their multitarget therapeutic potential. The synthetic strategy involved three steps: cyclocondensation, propargylation and microwave‐assisted CuAAC reaction, affording 18 target compounds 5a‐r in yields of up to 90%. Their structures were confirmed by 1 H NMR, 13 C NMR, FT‐IR and HRMS analyses. Molecular docking was then performed against five therapeutic targets: EGFR, VEGFR2 and Topoisomerase II (anticancer), α‐glucosidase (antidiabetic), and bacterial DNA gyrase (antibacterial). Compound 5c exhibited the most balanced multitarget profile, with an average docking score of −9.94 kcal/mol. Compound 5i showed promising dual affinity toward α‐glucosidase and DNA gyrase, while compound 5q displayed favorable binding to Topoisomerase II. Molecular docking analysis revealed relevant hydrogen‐bonding, electrostatic and hydrophobic interactions. SwissADME prediction further supported the drug‐like character of 5c, 5i and 5q, showing high gastrointestinal absorption, acceptable physicochemical profiles and no PAINS alerts. pkCSM toxicity predictions revealed potential hepatotoxicity for all three prioritized analogues, AMES mutagenicity for 5q and hERG II inhibition for 5c and 5i. Thus, the compounds remain preliminary in silico leads that require experimental efficacy and safety assessment.",
+"journal": {
+"iso_abbreviation": "ChemistrySelect",
+"title": "ChemistrySelect"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Hourma",
+"fore_name": "Chaimae",
+"affiliations": [
+"Equipe De Chimie des Plantes et De Synthèse Organique Et Bioorganique, URAC23, Faculty of Science, Geophysics, Natural Patrimony and Green Chemistry (GEOPAC) Research Center Mohammed V University in Rabat  Rabat Morocco"
+]
+},
+{
+"last_name": "Hadad",
+"fore_name": "Salah Eddine El",
+"affiliations": [
+"Chemical & Biochemical Sciences Green Process Engineering (CBS) Mohammed VI Polytechnic University Benguerir Morocco"
+]
+},
+{
+"last_name": "Driowya",
+"fore_name": "Mohsine",
+"affiliations": [
+"Equipe De Chimie des Plantes et De Synthèse Organique Et Bioorganique, URAC23, Faculty of Science, Geophysics, Natural Patrimony and Green Chemistry (GEOPAC) Research Center Mohammed V University in Rabat  Rabat Morocco",
+"Higher School of Technology Sultan Moulay Slimane University  Khenifra Morocco"
+]
+},
+{
+"last_name": "Tachallait",
+"fore_name": "Hamza",
+"affiliations": [
+"Chemical & Biochemical Sciences Green Process Engineering (CBS) Mohammed VI Polytechnic University Benguerir Morocco"
+]
+},
+{
+"last_name": "Chkirate",
+"fore_name": "Karim",
+"affiliations": [
+"Laboratory of Heterocyclic Organic Chemistry URAC 21 Pharmacochemistry Competence Center Faculty of Sciences Mohammed V University in Rabat  Rabat Morocco"
+]
+},
+{
+"last_name": "Meervelt",
+"fore_name": "Luc Van",
+"affiliations": [
+"Department of Chemistry KU Leuven  Leuven Belgium"
+]
+},
+{
+"last_name": "Benhida",
+"fore_name": "Rachid",
+"affiliations": [
+"Chemical & Biochemical Sciences Green Process Engineering (CBS) Mohammed VI Polytechnic University Benguerir Morocco",
+"Institut De Chimie de Nice UMR CNRS Université Côte d'Azur, CNRS  Nice France"
+]
+},
+{
+"last_name": "Daoud",
+"fore_name": "Rachid",
+"affiliations": [
+"Chemical & Biochemical Sciences Green Process Engineering (CBS) Mohammed VI Polytechnic University Benguerir Morocco"
+]
+},
+{
+"last_name": "Bougrin",
+"fore_name": "Khalid",
+"affiliations": [
+"Chemical & Biochemical Sciences Green Process Engineering (CBS) Mohammed VI Polytechnic University Benguerir Morocco",
+"Equipe De Chimie des Plantes et De Synthèse Organique Et Bioorganique, URAC23, Faculty of Science, Geophysics, Natural Patrimony and Green Chemistry (GEOPAC) Research Center Mohammed V University in Rabat  Rabat Morocco"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "Des hybrides de benzimidazolo-pyrimidinone-triazole sont synthétisés et évalués par modélisation moléculaire pour plusieurs activités thérapeutiques.",
+"fr_long": "Une série de nouveaux composés hybrides a été conçue, synthétisée par micro-ondes et caractérisée chimiquement. Les chercheurs ont réalisé une évaluation in silico par amarrage moléculaire pour tester leur potentiel anticancéreux, antidiabétique et antibactérien. Les molécules ont été ciblées sur cinq récepteurs ou enzymes d'intérêt thérapeutique. L'un des composés évalués démontre des affinités remarquables pour ces différentes cibles."
+},
+{
+"identifiers": {
+"pmid": "43154232",
+"doi": "10.1016/j.jaci.2026.11.016"
+},
+"title": "A Biallelic ABI1 Mutation Defines a New Actinopathy with Combined Immunodeficiency and Immune Dysregulation.",
+"abstract": "The ABL interactor 1(ABI1) gene, encoding an essential subunit of the WAVE regulatory complex, has a critical role in regulating the actin cytoskeleton. ABI1-deficient mice have abnormalities in T-cell activation and proliferation. However, the role of this gene in human immune diseases remains unclear. This study sought to demonstrate that mutation in the ABI1 gene can lead to a novel inborn error of immunity (IEI). Whole exome and targeted gene sequencing were employed to identify the gene defect. Immunophenotyping and functional analyses were performed using flow cytometry, co-immunoprecipitation, and confocal microscopy in patient lymphocytes, in cell lines and a knock-in mouse model expressing the mutant allele. A homozygous germline missense variant in ABI1 was identified by Whole exome and targeted gene sequencing in a female patient presenting with recurrent infections, hypogammaglobulinemia, lymphoproliferative disorder, and early-onset intestinal and joint involvement. The mutation (c.536A>G) resulted in the substitution of a highly conserved glutamine residue to arginine (p.Q179R), which is predicted to be deleterious. Mechanistically, the mutation interfered with the binding of ABI1 to WAVE2 and resulted in impaired F-actin polymerization in response to antigen receptor crosslinking. Lymphocytes from the affected patient displayed abnormal lymphocyte differentiation with increased proportions of naive T and B cells, markedly decreased proportions of effector memor",
+"journal": {
+"iso_abbreviation": "J Allergy Clin Immunol",
+"title": "The Journal of allergy and clinical immunology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "08"
+},
+"authors": [
+{
+"last_name": "Hu",
+"fore_name": "Junhui",
+"affiliations": [
+"Division of Immunology, Boston Children's Hospital, Boston, MA, USA; Department of Pediatrics, Harvard Medical School, Boston, MA, USA; Department of Otolaryngology Head and Neck Surgery, Shanghai Key Laboratory of Sleep Disordered Breathing, Otolaryngological Institute of Shanghai Jiao Tong University, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, 200233, China."
+]
+},
+{
+"last_name": "Luo",
+"fore_name": "Ying",
+"affiliations": [
+"Division of Immunology, Boston Children's Hospital, Boston, MA, USA; Department of Pediatrics, Harvard Medical School, Boston, MA, USA; Department of Immunology, Shenzhen Children's Hospital, Shenzhen, China."
+]
+},
+{
+"last_name": "Kiykim",
+"fore_name": "Ayca",
+"affiliations": [
+"Division of Pediatric Allergy and Immunology, Faculty of Medicine, Istanbul University-Cerrahpasa, Istanbul, Turkiye."
+]
+},
+{
+"last_name": "Meyer",
+"fore_name": "Manpreet",
+"affiliations": [
+"Division of Immunology, Boston Children's Hospital, Boston, MA, USA; Department of Pediatrics, Harvard Medical School, Boston, MA, USA."
+]
+},
+{
+"last_name": "Chen",
+"fore_name": "Qian",
+"affiliations": [
+"Division of Immunology, Boston Children's Hospital, Boston, MA, USA; Department of Pediatrics, Harvard Medical School, Boston, MA, USA."
+]
+},
+{
+"last_name": "Yaakoubi",
+"fore_name": "Roukaya",
+"affiliations": [
+"Division of Immunology, Boston Children's Hospital, Boston, MA, USA; Department of Pediatrics, Harvard Medical School, Boston, MA, USA."
+]
+},
+{
+"last_name": "Oktelik",
+"fore_name": "Fatma Betul",
+"affiliations": [
+"Division of Immunology, Boston Children's Hospital, Boston, MA, USA; Department of Pediatrics, Harvard Medical School, Boston, MA, USA; Department of Immunology, Aziz Sancar Institute of Experimental Medicine (Aziz Sancar DETAE), Istanbul University, Istanbul, Turkey."
+]
+},
+{
+"last_name": "Kepil",
+"fore_name": "Nuray",
+"affiliations": [
+"Department of Pathology, Cerrahpasa Medical School, Istanbul University-Cerrahpasa, Istanbul, Turkiye."
+]
+},
+{
+"last_name": "Yucel",
+"fore_name": "Esra",
+"affiliations": [
+"Division of Pediatric Allergy and Immunology, Faculty of Medicine, Istanbul University-Cerrahpasa, Istanbul, Turkiye."
+]
+},
+{
+"last_name": "Camcioglu",
+"fore_name": "Yildiz",
+"affiliations": [
+"Division of Pediatric Allergy and Immunology, Faculty of Medicine, Istanbul University-Cerrahpasa, Istanbul, Turkiye."
+]
+},
+{
+"last_name": "Agrawal",
+"fore_name": "Pankaj B",
+"affiliations": [
+"Division of Neonatology, Department of Pediatrics, University of Miami Miller School of Medicine and Holtz Children's Hospital, Jackson Health System, Miami, FL, USA."
+]
+},
+{
+"last_name": "Wang",
+"fore_name": "Ziwei",
+"affiliations": [
+"Division of Immunology, Boston Children's Hospital, Boston, MA, USA; Department of Pediatrics, Harvard Medical School, Boston, MA, USA."
+]
+},
+{
+"last_name": "Schmitz-Abe",
+"fore_name": "Klaus",
+"affiliations": [
+"Division of Immunology, Boston Children's Hospital, Boston, MA, USA; Department of Pediatrics, Harvard Medical School, Boston, MA, USA; Division of Neonatology, Department of Pediatrics, University of Miami Miller School of Medicine and Holtz Children's Hospital, Jackson Health System, Miami, FL, USA."
+]
+},
+{
+"last_name": "Benamar",
+"fore_name": "Mehdi",
+"affiliations": [
+"Division of Immunology, Boston Children's Hospital, Boston, MA, USA; Department of Pediatrics, Harvard Medical School, Boston, MA, USA; Institute of Regenerative Medicine and Biotherapy, INSERM, University of Montpellier, Montpellier, France. Electronic address: mehdi.benamar@inserm.fr."
+]
+},
+{
+"last_name": "Chatila",
+"fore_name": "Talal A",
+"affiliations": [
+"Division of Immunology, Boston Children's Hospital, Boston, MA, USA; Department of Pediatrics, Harvard Medical School, Boston, MA, USA. Electronic address: talal.chatila@childrens.harvard.edu."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"bio"
+],
+"got": "2026-12-09",
+"sources": [
+"PubMed"
+],
+"fr": "Une mutation biallélique du gène ABI1 est identifiée comme responsable d'une nouvelle actinopathie avec immunodéficience combinée.",
+"fr_long": "Le gène ABI1 code pour une sous-unité essentielle du complexe de régulation de l'actine, dont le rôle chez la souris est documenté, mais mal compris dans les maladies immunitaires humaines. L'objectif était de démontrer qu'une mutation de ce gène provoque une nouvelle erreur innée de l'immunité. Des analyses génétiques, phénotypiques et fonctionnelles ont été menées sur des lymphocytes de patients, des lignées cellulaires et un modèle murin. Les résultats confirment l'implication de cette anomalie dans les dysrégulations immunitaires observées."
+},
+{
+"identifiers": {
+"pmid": "43154174",
+"doi": "10.1016/j.lanmic.2026.101578"
+},
+"title": "The fungal exposome as a framework for precision antifungal medicine.",
+"abstract": "Antifungal treatment failure is attributed to pathogen resistance; however, resistance is only one reason for poor outcomes in fungal infection cases. Therapy takes place within a biological context influenced by the infecting fungus, the host immune state, the tissue microenvironment, and exposures acting on both the patient and the pathogen before treatment. Although species identification, susceptibility testing, and resistance detection remain essential, they do not capture immune dysfunction, tissue constraints, microbiome disruption, or environmental selection. We define the fungal exposome as the measurable exposure history that influences fungal encounter, colonisation, pathogen selection, and therapeutic response, including environmental antifungal pressure, previous antimicrobial exposure, health care-associated selection, and climate-associated ecological change. Agricultural fungicide selection of azole-resistant Aspergillus fumigatus illustrates the clinical relevance of this layer. Incorporating the fungal exposome reframes treatment failure as a context-matching problem, with implications for stratification, biomarker development, One Health surveillance, and trial design. Pathogen-directed tests should be interpreted within the context that determines durable disease control.",
+"journal": {
+"iso_abbreviation": "Lancet Microbe",
+"title": "The Lancet. Microbe"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "08"
+},
+"authors": [
+{
+"last_name": "Rocha",
+"fore_name": "Marina Campos",
+"affiliations": [
+"The Shraga Segal Department of Microbiology, Immunology, and Genetics, Faculty of Health Sciences, Ben Gurion University of the Negev, Beer-Sheva, Israel; Koret School of Veterinary Medicine, Robert H Smith Faculty of Agriculture, The Hebrew University, Rehovot, Israel."
+]
+},
+{
+"last_name": "Shlezinger",
+"fore_name": "Neta",
+"affiliations": [
+"Koret School of Veterinary Medicine, Robert H Smith Faculty of Agriculture, The Hebrew University, Rehovot, Israel."
+]
+},
+{
+"last_name": "Gangneux",
+"fore_name": "Jean-Pierre",
+"affiliations": [
+"Institut de Recherche en Santé, Environnement et Travail (Irset), Inserm, École des hautes études en santé publique (EHESP), CHU Rennes, University of Rennes, Rennes, France; Laboratory of Parasitology and Medical Mycology, European Confederation of Medical Mycology (ECMM) Excellence Centre, Centre National de Référence Aspergilloses Chroniques, Rennes University Hospital, Rennes, France. Electronic address: jean-pierre.gangneux@univ-rennes.fr."
+]
+},
+{
+"last_name": "Papon",
+"fore_name": "Nicolas",
+"affiliations": [
+"Infections respiratoires fongiques (IRF), Université d'Angers, Université de Bretagne-Occidentale, Structure Fédérative de Recherche \"Interactions Cellulaires et Applications Thérapeutiques\" (SFR ICAT), Angers, France. Electronic address: nicolas.papon@univ-angers.fr."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"bio"
+],
+"got": "2026-12-09",
+"sources": [
+"PubMed"
+],
+"fr": "Le concept d'exposome fongique est proposé comme cadre pour optimiser la médecine antifongique de précision.",
+"fr_long": "Les échecs thérapeutiques des infections fongiques ne s'expliquent pas uniquement par la résistance des pathogènes. Le traitement intervient dans un contexte biologique global incluant l'immunité de l'hôte, le microenvironnement tissulaire et diverses expositions subies avant la thérapie. Les méthodes actuelles d'identification et de sensibilité ne capturent pas l'ensemble de ces dysfonctions ou perturbations du microbiote. Les auteurs définissent ainsi l'exposome fongique pour intégrer l'historique des expositions influençant la colonisation et la réussite du traitement."
+},
+{
+"identifiers": {
+"pmid": "43154566",
+"doi": "10.1111/irv.70374"
+},
+"title": "Influenza and Seasonal Influenza Vaccinations: Misconceptions and Evidence-Based Responses.",
+"abstract": "Despite the benefits of influenza vaccination, coverage rates among older adults and other groups at high clinical risk for severe disease remain well below the European Union (EU) Council's recommended target of ≥ 75% in most countries across the region. This persistent under coverage is likely perpetuated partially by misconceptions about influenza severity and the importance of influenza vaccinations. Healthcare personnel play a pivotal role in promoting and delivering vaccines, and therefore, they must be supported with readily available, up-to-date, evidence-based information on influenza and influenza vaccinations to educate patients and effectively address these misconceptions. In this article, we examine several common misconceptions about influenza and seasonal influenza vaccinations, highlighting the substantial scientific evidence that refutes these inaccurate beliefs.",
+"journal": {
+"iso_abbreviation": "Influenza Other Respir Viruses",
+"title": "Influenza and other respiratory viruses"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "1"
+},
+"authors": [
+{
+"last_name": "Kassianos",
+"fore_name": "George",
+"affiliations": [
+"British Global and Travel Health Association, Wokingham, Berkshire, UK."
+]
+},
+{
+"last_name": "Galev",
+"fore_name": "Andrey",
+"affiliations": [
+"Military Medical Academy, Sofia, Bulgaria."
+]
+},
+{
+"last_name": "Nitsch-Osuch",
+"fore_name": "Aneta",
+"affiliations": [
+"Department of Social Medicine and Public Health, Medical University of Warsaw, Warsaw, Poland."
+]
+},
+{
+"last_name": "Zavadska",
+"fore_name": "Dace",
+"affiliations": [
+"Department of Paediatrics, Rīga Stradiņš University Riga, Riga, Latvia.",
+"Children Clinical University Hospital, Riga, Latvia."
+]
+},
+{
+"last_name": "Marković",
+"fore_name": "Miloš",
+"affiliations": [
+"Institute of Microbiology and Immunology, Faculty of Medicine, University of Belgrade, Belgrade, Serbia."
+]
+},
+{
+"last_name": "Kuchar",
+"fore_name": "Ernest",
+"affiliations": [
+"Department of Pediatrics with Clinical Assessment Unit, Medical University of Warsaw, Warsaw, Poland."
+]
+},
+{
+"last_name": "Froes",
+"fore_name": "Filipe",
+"affiliations": [
+"Chest Department, Hospital Pulido Valente, ULSSM, Lisbon, Portugal."
+]
+},
+{
+"last_name": "Maltezou",
+"fore_name": "Helena C",
+"affiliations": [
+"National Public Health Organization, Athens, Greece."
+]
+},
+{
+"last_name": "Ivaškevičienė",
+"fore_name": "Inga",
+"affiliations": [
+"Clinic of Children Diseases, Institute of Clinical Medicine, Faculty of Medicine, Vilnius University, Vilnius, Lithuania."
+]
+},
+{
+"last_name": "Kynčl",
+"fore_name": "Jan",
+"affiliations": [
+"Department of Infectious Diseases Epidemiology, National Institute of Public Health, Prague, Czech Republic.",
+"Department of Epidemiology and Biostatistics, Third Faculty of Medicine, Charles University, Prague, Czech Republic."
+]
+},
+{
+"last_name": "Schelling",
+"fore_name": "Jörg",
+"affiliations": [
+"Department of Medicine IV, LMU University Hospital, LMU, Munich, Germany.",
+"Hausärztliche Gemeinschaftspraxis Martinsried, Planegg, Germany."
+]
+},
+{
+"last_name": "Kõivumägi",
+"fore_name": "Kadri",
+"affiliations": [
+"Viljandi Hospital, Viljandi, Estonia; Institute of Clinical Medicine, University of Tartu, Tartu, Estonia."
+]
+},
+{
+"last_name": "Falup-Pecurariu",
+"fore_name": "Oana",
+"affiliations": [
+"Faculty of Medicine, Transylvania University, Children's Emergency Clinic Hospital, Brasov, Romania."
+]
+},
+{
+"last_name": "De Lejarazu",
+"fore_name": "Raùl Ortiz",
+"affiliations": [
+"National Influenza Centre (GISRS/WHO Network), University of Valladolid, Valladolid, Spain."
+]
+},
+{
+"last_name": "van Essen",
+"fore_name": "Gerrit A",
+"affiliations": [
+"Dutch Immunisation Foundation, Amersfoort, the Netherlands."
+]
+},
+{
+"last_name": "Krištúfková",
+"fore_name": "Zuzana",
+"affiliations": [
+"Faculty of Public Health, Slovak Medical University, Bratislava, Slovakia."
+]
+},
+{
+"last_name": "Weinke",
+"fore_name": "Thomas",
+"affiliations": [
+"Clinical Practice Berlin, Berlin, Germany."
+]
+},
+{
+"last_name": "Săndulescu",
+"fore_name": "Oana",
+"affiliations": [
+"Department of Infectious Diseases I, Carol Davila University of Medicine and Pharmacy, Bucharest, Romania.",
+"National Institute for Infectious Diseases \"Prof. Dr. Matei Balș\", Bucharest, Romania.",
+"Society for Research and Innovation in Infectious Diseases, Bucharest, Romania."
+]
+},
+{
+"last_name": "Tzekov",
+"fore_name": "Valeri",
+"affiliations": [
+"Bulgarian Society for Innovative Medicine, Medical University of Plovdiv, Plovdiv, Bulgaria."
+]
+},
+{
+"last_name": "Milošević",
+"fore_name": "Emina",
+"affiliations": [
+"Institute of Microbiology and Immunology, Faculty of Medicine, University of Belgrade, Belgrade, Serbia."
+]
+},
+{
+"last_name": "Čivljak",
+"fore_name": "Rok",
+"affiliations": [
+"University of Zagreb School of Medicine, Zagreb, Croatia.",
+"Dr. Fran Mihaljević University Hospital for Infectious Diseases, Zagreb, Croatia."
+]
+},
+{
+"last_name": "Stupica",
+"fore_name": "Daša",
+"affiliations": [
+"University Medical Centre Ljubljana and Medical Faculty, University of Ljubljana, Ljubljana, Slovenia."
+]
+},
+{
+"last_name": "Davidovitch",
+"fore_name": "Nadav",
+"affiliations": [
+"The Azrieli Faculty of Medicine, Bar-Ilan University, Safed, Israel."
+]
+},
+{
+"last_name": "Mosnier",
+"fore_name": "Anne",
+"affiliations": [
+"Open Rome, Paris, France."
+]
+},
+{
+"last_name": "Van Ranst",
+"fore_name": "Marc",
+"affiliations": [
+"Department of Microbiology, Immunology and Transplantation, KU Leuven, Leuven, Belgium."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"bio"
+],
+"got": "2026-12-09",
+"sources": [
+"PubMed"
+],
+"fr": "Une revue analyse les idées reçues sur la grippe et sa vaccination pour soutenir les professionnels de santé.",
+"fr_long": "Malgré les bénéfices de la vaccination contre la grippe, la couverture vaccinale chez les personnes à risque reste inférieure aux objectifs fixés dans l'Union européenne. Cette faible couverture est en partie entretenue par des idées reçues sur la sévérité de la maladie et l'utilité des vaccins. Les professionnels de santé jouent un rôle clé pour promouvoir la vaccination mais doivent disposer d'informations factuelles et actualisées. Cet article rassemble des données probantes pour les aider à répondre efficacement aux réticences des patients."
+},
+{
+"identifiers": {
+"pmid": "43152220",
+"doi": "10.1080/21505594.2026.2774601"
+},
+"title": "Longitudinal profiling of T cell response elicited by PCV2 subunit vaccine and upon heterologous PCV2d challenge.",
+"abstract": "The longitudinal dynamics of cellular immunity induced by PCV2 vaccination, particularly the recall response to heterologous challenge, remain poorly defined. To address this gap, pigs were immunized with a bivalent vaccine based on a recombinant baculovirus-expressed PCV2 capsid and inactivated Mycoplasma hyopneumoniae antigen, and T cell responses were monitored over time by IFNγ‑ELISPOT, intracellular cytokine staining, and immunophenotyping. Protection against heterologous PCV2d challenge and subsequent recall responses were then assessed, with comparison to two additional vaccines of the same type at 28 d post-vaccination (pre-challenge). Vaccination induced a rapid, polyfunctional CD4 T cell response dominated by IFNγ+ TNFα+ IL‑2- cells, whereas CD8 T cell responses were weak and lacked cytotoxicity. Both CD4 and CD8 T cells transitioned from naïve to effector memory phenotypes, with CD4 T cells undergoing this shift earlier. Despite solid protection, heterologous challenge did not elicit a detectable anamnestic T cell expansion, as cytokine secretion and proliferation remained at or below pre‑challenge levels. These results demonstrate that the tested vaccine generates robust polyfunctional CD4 memory T cells, yet protection was conferred independently of a measurable T cell recall response. These findings establish an immunological framework for PCV2 vaccine‑induced cellular immunity and are informative for rational design of next‑generation PCV2 vaccines.",
+"journal": {
+"iso_abbreviation": "Virulence",
+"title": "Virulence"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "08"
+},
+"authors": [
+{
+"last_name": "Li",
+"fore_name": "Shuai",
+"affiliations": [
+"College of Veterinary Medicine, Institute of Comparative Medicine, Yangzhou University, Yangzhou, China.",
+"School of Life Sciences and Health, University of Health and Rehabilitation Sciences, Qingdao, China."
+]
+},
+{
+"last_name": "Zhao",
+"fore_name": "Yongxu",
+"affiliations": [
+"Scientific Support and Investigation Unit, Ceva Animal Health, Libourne, France."
+]
+},
+{
+"last_name": "Liu",
+"fore_name": "Jiawei",
+"affiliations": [
+"College of Veterinary Medicine, Institute of Comparative Medicine, Yangzhou University, Yangzhou, China."
+]
+},
+{
+"last_name": "Li",
+"fore_name": "Jiaqi",
+"affiliations": [
+"Laboratory of Zoonoses, China Animal Health and Epidemiology Center, Qingdao, China."
+]
+},
+{
+"last_name": "Meng",
+"fore_name": "Lingbo",
+"affiliations": [
+"College of Veterinary Medicine, Institute of Comparative Medicine, Yangzhou University, Yangzhou, China."
+]
+},
+{
+"last_name": "Yin",
+"fore_name": "Susu",
+"affiliations": [
+"College of Veterinary Medicine, Institute of Comparative Medicine, Yangzhou University, Yangzhou, China."
+]
+},
+{
+"last_name": "Kiss",
+"fore_name": "Istvan",
+"affiliations": [
+"Scientific Support and Investigation Unit, Ceva Animal Health, Libourne, France."
+]
+},
+{
+"last_name": "Mazerolles",
+"fore_name": "Philippe",
+"affiliations": [
+"Scientific Support and Investigation Unit, Ceva Animal Health, Libourne, France."
+]
+},
+{
+"last_name": "Xing",
+"fore_name": "Gang",
+"affiliations": [
+"Institute of Health Management, Scigene Biotechnology Co. Ltd., Hefei, China.",
+"Academy for Advanced Interdisciplinary Studies, Nanjing Agricultural University, Nanjing, China."
+]
+},
+{
+"last_name": "Shang",
+"fore_name": "Shaobin",
+"affiliations": [
+"College of Veterinary Medicine, Institute of Comparative Medicine, Yangzhou University, Yangzhou, China.",
+"Jiangsu Co-Innovation Center for Prevention and Control of Important Animal Infectious Diseases and Zoonosis, Yangzhou University, Yangzhou, China."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"bio"
+],
+"got": "2026-12-09",
+"sources": [
+"PubMed"
+],
+"fr": "La dynamique longitudinale des lymphocytes T est mesurée après une vaccination bivalente contre le circovirus porcin et une infection par une souche hétérologue.",
+"fr_long": "La cinétique de l'immunité cellulaire induite par les vaccins contre le circovirus porcin et la réponse mémoire face à une souche hétérologue restent mal définies. Des porcs ont été immunisés avec un vaccin bivalente associant une capside recombinante et un antigène d'inactivated Mycoplasma hyopneumoniae. La réponse des lymphocytes T a ensuite été suivie dans le temps à l'aide de plusieurs techniques immunologiques. La protection conférée et la réponse anamnestique ont enfin été évaluées suite à une épreuve par la souche PCV2d."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.isci.2026.118332",
+"openalex": "W7242482253"
+},
+"title": "Gut microbiota remodeling is associated with neuro-inflammation and cerebral malaria severity",
+"abstract": "Cerebral malaria is characterized by vascular dysfunction and excessive neuroinflammation. We investigated associations between gut microbiota composition and experimental cerebral malaria in susceptible C57BL/6 and resistant B6.WLA mice were infected with Plasmodium berghei ANKA, and we integrated 16S rRNA sequencing, cecal short-chain fatty acid profiling, and immune phenotyping. Distinct microbial communities were associated with susceptibility and resistance to cerebral malaria. In susceptible mice, antibiotic-induced microbiota remodeling altered cecal metabolite profiles and was associated with reduced glial activation, inflammatory responses, and intestinal and blood-brain barrier permeability. Antibiotic-treated infected mice showed improved survival through the acute disease phase, despite comparable parasitemia at the early time points. Microbial and metabolic signatures were associated with protection but did not establish causal mechanisms. These findings highlight the gut-brain axis as a potential modulator of cerebral malaria and support further investigation of microbiota-targeted strategies as adjuncts to antimalarial therapy.",
+"journal": {
+"iso_abbreviation": "iScience",
+"title": "iScience"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Leleu",
+"fore_name": "Inès",
+"affiliations": [
+"University of Lille, CNRS UMR 9017-INSERM U1019, Center for Infection and Immunity of Lille-CIIL, Institut Pasteur de Lille, 59019 Lille, France"
+]
+},
+{
+"last_name": "Alloo",
+"fore_name": "Jérémy",
+"affiliations": [
+"University of Lille, CNRS UMR 9017-INSERM U1019, Center for Infection and Immunity of Lille-CIIL, Institut Pasteur de Lille, 59019 Lille, France"
+]
+},
+{
+"last_name": "Néron",
+"fore_name": "Kévin",
+"affiliations": [
+"University of Lille, CNRS UMR 9017-INSERM U1019, Center for Infection and Immunity of Lille-CIIL, Institut Pasteur de Lille, 59019 Lille, France"
+]
+},
+{
+"last_name": "Tyagi",
+"fore_name": "Rajeev Kumar",
+"affiliations": [
+"Division of Cell Biology and Immunology, Biomedical Parasitology and Translational-immunology Lab, CSIR-Institute of Microbial Technology (IMTECH), Chandigarh, India"
+]
+},
+{
+"last_name": "Grangette",
+"fore_name": "Corinne",
+"affiliations": [
+"University of Lille, CNRS UMR 9017-INSERM U1019, Center for Infection and Immunity of Lille-CIIL, Institut Pasteur de Lille, 59019 Lille, France"
+]
+},
+{
+"last_name": "Tchitchek",
+"fore_name": "Nicolas",
+"affiliations": [
+"Sorbonne Université, INSERM, UMRS 959, Immunology-Immunopathology-Immunotherapy (i3), 75005 Paris, France"
+]
+},
+{
+"last_name": "Pied",
+"fore_name": "Sylviane",
+"affiliations": [
+"University of Lille, CNRS UMR 9017-INSERM U1019, Center for Infection and Immunity of Lille-CIIL, Institut Pasteur de Lille, 59019 Lille, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"bio"
+],
+"got": "2026-12-09",
+"sources": [
+"OpenAlex"
+],
+"fr": "La composition du microbiote intestinal est liée à la neuro-inflammation et à la sévérité du paludisme cérébral chez la souris.",
+"fr_long": "Le paludisme cérébral associe dysfonctionnement vasculaire et neuro-inflammation excessive. Des chercheurs ont analysé le microbiote, les métabolites et le profil immunitaire de souris sensibles ou résistantes infectées par Plasmodium berghei. Des communautés microbiennes distinctes ont été associées au niveau de résistance à la maladie. Chez les souris sensibles, la modification du microbiote par antibiotiques a réduit l'activation gliale, l'inflammation et la perméabilité des barrières intestinale et hémato-encéphalique. Ces résultats ouvrent des perspectives thérapeutiques en modulant le microbiote pour limiter les complications neurologiques du paludisme."
+},
 {
 "identifiers": {
 "pmid": "43151870",
@@ -1054,7 +4777,8 @@
 ],
 "got": "2026-12-08",
 "sources": [
-"PubMed"
+"PubMed",
+"OpenAlex"
 ],
 "fr": "L'étude identifie la protéine ACBP comme un médiateur clé reliant l'inflammation vasculaire à la sénescence dans l'athérosclérose.",
 "fr_long": "Le risque cardiovasculaire résiduel reste élevé malgré un contrôle optimal des lipides, nécessitant de nouvelles cibles thérapeutiques. Les auteurs identifient la protéine ACBP comme un médiateur inédit de l'athérosclérose qui couple l'inflammation à la sénescence cellulaire indépendamment des lipides. Les niveaux circulants ont été mesurés dans des cohortes humaines, et des techniques transcriptomiques ont défini les mécanismes cellulaires associés."
@@ -1391,7 +5115,9 @@
 ],
 "source": "OpenAlex",
 "themes": [
-"athero"
+"athero",
+"hemo",
+"bio"
 ],
 "got": "2026-12-08",
 "sources": [
@@ -1733,7 +5459,9 @@
 "got": "2026-12-08",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Évaluation de l'effet de la colchicine sur l'inflammation après un infarctus aigu du myocarde.",
+"fr_long": "L'inflammation joue un rôle central dans l'infarctus aigu du myocarde et la colchicine possède des propriétés anti-inflammatoires potentielles. Des patients victimes d'un infarctus ont été répartis aléatoirement pour recevoir soit de la colchicine, soit un placebo pendant cinq jours après une revascularisation. Le texte ne précise pas les résultats finaux de cette phase expérimentale. Cette recherche évalue l'utilité potentielle d'un traitement anti-inflammatoire pour améliorer le pronostic des patients."
 },
 {
 "identifiers": {
@@ -2239,7 +5967,9 @@
 ],
 "source": "OpenAlex",
 "themes": [
-"immuno"
+"immuno",
+"onco",
+"bio"
 ],
 "got": "2026-12-08",
 "sources": [
@@ -2289,7 +6019,9 @@
 "got": "2026-12-08",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Optimisation des lymphocytes T par l'utilisation de récepteurs antigéniques chimériques dotés de domaines multiples.",
+"fr_long": "Les récepteurs antigéniques chimériques permettent aux lymphocytes T de détecter précisément les antigènes de surface grâce à des domaines protéiques extracellulaires. La forte affinité des anticorpes stimule les cellules exprimant ces récepteurs, entraînant la destruction de la cible. Les auteurs décrivent comment ces assemblages moléculaires déclenchent aussi l'organisation d'une réponse immunitaire plus large. Ces mécanismes sont essentiels pour concevoir de nouvelles immunothérapies cellulaires ciblées."
 },
 {
 "identifiers": {
@@ -2429,7 +6161,9 @@
 "got": "2026-12-08",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "La résistance aux thérapies ciblées sélectionne des cellules cancéreuses dotées d'une plasticité phénotypique accrue.",
+"fr_long": "La résistance aux traitements ciblés s'accompagne souvent de caractéristiques de type souche et d'une transition épithélio-mésenchymateuse partielle. Les chercheurs ont découvert que la résistance aux inhibiteurs d'ALK dans le cancer du poumon non à petites cellules augmente la plasticité phénotypique. Cette plasticité se traduit par une meilleure adaptabilité aux stress et un potentiel métastatique accru sans résistance croisée intrinsèque. Des modèles informatiques et des validations expérimentales ont permis d'étudier ces mécanismes d'évolution tumorale."
 },
 {
 "identifiers": {
@@ -2582,7 +6316,9 @@
 "got": "2026-12-08",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "État des lieux des thérapies ciblant RAS dans le cancer du pancréas.",
+"fr_long": "Le domaine des thérapies ciblant les gènes RAS dans le cancer du pancréas évolue rapidement. Le résumé fourni ne contient pas de données textuelles décrivant le contexte, la méthodologie ou les résultats. Aucune information supplémentaire n'est disponible pour détailler les avancées thérapeutiques spécifiques."
 },
 {
 "identifiers": {
@@ -2608,7 +6344,9 @@
 "got": "2026-12-08",
 "sources": [
 "PubMed"
-]
+],
+"fr": "Analyse mondiale de la charge de la lombalgie et de ses facteurs de risque entre 1990 et 2023.",
+"fr_long": "La lombalgie est la principale cause d'années vécues avec un handicap dans le monde. Les chercheurs ont analysé les données de l'étude sur la charge mondiale de morbidité 2023 pour estimer la prévalence dans 204 pays et territoires. Ils ont appliqué des examens systématiques, des ajustements et une méta-régression bayésienne pour modéliser les tendances temporelles. De nouveaux modèles statistiques ont permis de quantifier les facteurs de risque attribuables et de tenir compte de la démographie complexe."
 },
 {
 "identifiers": {
@@ -2741,7 +6479,9 @@
 "got": "2026-12-08",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Élaboration de recommandations consensuelles européennes pour la prise en charge de la myasthénie grave juvénile.",
+"fr_long": "La myasthénie grave juvénile est un trouble auto-immun rare de la jonction neuromusculaire présentant des défis cliniques spécifiques. Le manque de preuves pédiatriques de haute qualité entraîne des divergences dans les pratiques cliniques. Le réseau européen de référence pour les maladies neuromusculaires rares a réuni un panel d'experts internationaux pour établir des recommandations factuelles. Ces lignes directrices visent à harmoniser et améliorer la gestion thérapeutique des enfants et adolescents atteints."
 },
 {
 "identifiers": {
@@ -2895,7 +6635,9 @@
 "got": "2026-12-08",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Analyse d'une cohorte de 57 cas de déficit en mévalonate kinase diagnostiqué à l'âge adulte.",
+"fr_long": "Le texte fourni correspond uniquement au titre de la publication concernant le déficit en mévalonate kinase diagnostiqué chez l'adulte. Le résumé de l'article est absent de la source fournie. Il est donc impossible de décrire le contexte, la méthodologie ou les conclusions de la cohorte française."
 },
 {
 "identifiers": {
@@ -28916,15 +32658,14 @@
 },
 {
 "identifiers": {
-"pmid": "",
-"doi": "10.3389/fimmu.2026.2023996",
-"openalex": "W7239417099"
+"pmid": "43157186",
+"doi": "10.3389/fimmu.2026.2023996"
 },
-"title": "Treatment of giant cell arteritis: from arterial wall immunology to a treat-to-target strategy",
+"title": "Treatment of giant cell arteritis: from arterial wall immunology to a treat-to-target strategy.",
 "abstract": "Giant cell arteritis (GCA) is the most common systemic vasculitis in people older than 50 years. Glucocorticoids (GC) induce remission in almost every patient. More than 40% of patients relapse during tapering, however, and most develop GC-related adverse events. Research on the pathogenesis of GCA over the past decade has identified several pathways that can be targeted, among them dendritic cell maturation, Th1 and Th17 polarization of CD4+ T cells, interleukin-6 (IL-6) production by stromal and senescent cells, granulocyte-macrophage colony-stimulating factor (GM-CSF) signaling and vascular remodeling. GC suppress the Th17 response efficiently but have little effect on the interferon-γ-driven Th1 response, which may explain persistent vascular inflammation and relapses. Two GC-sparing agents are now approved. Tocilizumab remains the reference treatment, and recent studies have tested much shorter GC regimens in combination with it. The Janus kinase (JAK) inhibitor upadacitinib was effective in SELECT-GCA, and the 2-year data showed that most patients flared after its withdrawal. Results with interleukin-17A (IL-17A) blockade are discordant. Secukinumab was effective in the phase 2 TitAIN trial and in relapsing polymyalgia rheumatica but missed its primary endpoint in the phase 3 GCAptAIN trial, while real-world data in refractory GCA are encouraging. Trials of IL-23, IL-1β and tumor necrosis factor inhibitors were negative. GM-CSF receptor and T-cell co-stimulation blockad",
 "journal": {
-"iso_abbreviation": "Frontiers in Immunology",
-"title": "Frontiers in Immunology"
+"iso_abbreviation": "Front Immunol",
+"title": "Frontiers in immunology"
 },
 "publication_date": {
 "year": "2026",
@@ -28936,76 +32677,77 @@
 "last_name": "Dhrif",
 "fore_name": "Omar",
 "affiliations": [
-"Department of Internal Medicine and Clinical Immunology, Université Bourgogne Europe, CHU Dijon Bourgogne, Referral Center for Rare Systemic Autoimmune and Autoinflammatory Diseases, F-CRIN CRI-IMIDIATE Network, Dijon, France"
+"Department of Internal Medicine and Clinical Immunology, Université Bourgogne Europe, CHU Dijon Bourgogne, Referral Center for Rare Systemic Autoimmune and Autoinflammatory Diseases, F-CRIN CRI-IMIDIATE Network, Dijon, France."
 ]
 },
 {
 "last_name": "Brenac",
-"fore_name": "G.",
+"fore_name": "Guillaume",
 "affiliations": [
-"Department of Internal Medicine and Clinical Immunology, Université Bourgogne Europe, CHU Dijon Bourgogne, Referral Center for Rare Systemic Autoimmune and Autoinflammatory Diseases, F-CRIN CRI-IMIDIATE Network, Dijon, France",
-"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France"
+"Department of Internal Medicine and Clinical Immunology, Université Bourgogne Europe, CHU Dijon Bourgogne, Referral Center for Rare Systemic Autoimmune and Autoinflammatory Diseases, F-CRIN CRI-IMIDIATE Network, Dijon, France.",
+"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France."
 ]
 },
 {
 "last_name": "Cladière",
 "fore_name": "Claudie",
 "affiliations": [
-"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France"
+"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France."
 ]
 },
 {
 "last_name": "Ramon",
 "fore_name": "André",
 "affiliations": [
-"Department of Rheumatology, Université Bourgogne Europe, CHU Dijon Bourgogne, Dijon, France",
-"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France"
+"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France.",
+"Department of Rheumatology, Université Bourgogne Europe, CHU Dijon Bourgogne, Dijon, France."
 ]
 },
 {
 "last_name": "Greigert",
 "fore_name": "Hélène",
 "affiliations": [
-"Department of Vascular Medicine, Université Bourgogne Europe, CHU Dijon Bourgogne, EFS, INSERM UMR1098 RIGHT, Dijon, France",
-"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France"
+"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France.",
+"Department of Vascular Medicine, Université Bourgogne Europe, CHU Dijon Bourgogne, EFS, INSERM UMR1098 RIGHT, Dijon, France."
 ]
 },
 {
 "last_name": "Huteit",
 "fore_name": "Rim",
 "affiliations": [
-"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France"
+"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France."
 ]
 },
 {
 "last_name": "Bonnotte",
 "fore_name": "Bernard",
 "affiliations": [
-"Department of Internal Medicine and Clinical Immunology, Université Bourgogne Europe, CHU Dijon Bourgogne, Referral Center for Rare Systemic Autoimmune and Autoinflammatory Diseases, F-CRIN CRI-IMIDIATE Network, Dijon, France",
-"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France"
+"Department of Internal Medicine and Clinical Immunology, Université Bourgogne Europe, CHU Dijon Bourgogne, Referral Center for Rare Systemic Autoimmune and Autoinflammatory Diseases, F-CRIN CRI-IMIDIATE Network, Dijon, France.",
+"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France."
 ]
 },
 {
 "last_name": "Samson",
 "fore_name": "Maxime",
 "affiliations": [
-"Department of Internal Medicine and Clinical Immunology, Université Bourgogne Europe, CHU Dijon Bourgogne, Referral Center for Rare Systemic Autoimmune and Autoinflammatory Diseases, F-CRIN CRI-IMIDIATE Network, Dijon, France",
-"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France"
+"Department of Internal Medicine and Clinical Immunology, Université Bourgogne Europe, CHU Dijon Bourgogne, Referral Center for Rare Systemic Autoimmune and Autoinflammatory Diseases, F-CRIN CRI-IMIDIATE Network, Dijon, France.",
+"Université Bourgogne Europe, INSERM, EFS BFC, UMR1098 RIGHT, Dijon, France."
 ]
 }
 ],
-"source": "OpenAlex",
+"source": "PubMed",
 "themes": [
 "athero",
 "immuno",
 "bio"
 ],
+"fr": "Synthèse des stratégies de traitement de l'artérite à cellules géantes basées sur l'immunologie de la paroi artérielle.",
 "got": "2026-12-03",
 "sources": [
+"PubMed",
 "OpenAlex"
 ],
-"fr": "L'article analyse la prise en charge de l'artérite à cellules géantes en passant de l'immunologie vasculaire à une stratégie ciblée.",
-"fr_long": "L'artérite à cellules géantes est la vascularite systémique la plus fréquente chez les sujets âgés de plus de 50 ans. Les glucocorticoïdes induisent la rémission, mais de nombreux patients rechutent lors du sevrage ou subissent des effets indésirables. Les progrès de la décennie passée ont identifié plusieurs voies immunologiques ciblables, telles que les lymphocytes T et la production d'interleukine-6. Les glucocorticoïdes suppriment efficacement certaines réponses immunitaires mais agissent peu sur d'autres mécanismes inflammatoires."
+"fr_long": "L'artérite à cellules géantes est la vascularite systémique la plus fréquente chez les personnes de plus de 50 ans, généralement traitée par glucocorticoïdes. Plus de 40 % des patients rechusent lors de la diminution des doses et développent des effets indésirables. La recherche récente a identifié plusieurs voies immunologiques ciblables, telles que la maturation des cellules dendritiques et la production d'interleukine-6. Les glucocorticoïdes suppriment efficacement la réponse Th17 mais ont peu d'effet sur la production d'interféron-gamma."
 },
 {
 "identifiers": {

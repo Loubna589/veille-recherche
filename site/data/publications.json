@@ -1,7 +1,307 @@
 {
-"generated": "2026-12-20",
+"generated": "2026-12-21",
 "erreurs": [],
 "articles": [
+{
+"identifiers": {
+"pmid": "43217922",
+"doi": "10.1055/a-3012-9532"
+},
+"title": "Preanalytical Centrifugation in Hemostasis: French Society of Thrombosis and Hemostasis Guidelines.",
+"abstract": "The preparation of platelet-poor plasma (PPP) is a critical preanalytical step for most coagulation assays. Despite its importance, current guidelines remain fragmented, with most studies focusing only on isolated aspects of the procedure. To address this gap, the French Society of Thrombosis and Hemostasis (SFTH) appointed a panel of experts to develop comprehensive, evidence-based recommendations using a modified Delphi approach. Following an updated systematic literature review and definition of key clinical questions, consensus recommendations were formulated and validated through two successive voting rounds. The resulting SFTH guidelines are presented in a structured, tabulated format detailing the clinical questions addressed, the strength of each recommendation (grade), and the corresponding level of expert consensus. Centrifugation of citrated whole blood remains the only validated method for PPP preparation. This consensus provides specific, actionable requirements for centrifugation time, speed, temperature, and equipment (including rotor type and braking), distinguishing between samples for immediate testing and those intended for cryopreservation. Furthermore, critical thresholds for residual platelet counts are defined to minimize analytical interference, with distinct criteria for fresh versus thawed specimens. Designed for seamless integration into routine practice, these official SFTH recommendations provide clinical laboratories with a solid, evidence-backed",
+"journal": {
+"iso_abbreviation": "Semin Thromb Hemost",
+"title": "Seminars in thrombosis and hemostasis"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "20"
+},
+"authors": [
+{
+"last_name": "Boissier",
+"fore_name": "Elodie",
+"affiliations": [
+"Centre Hospitalier Universitaire de Nantes, Service d'Hématologie Biologique, France, Nantes."
+]
+},
+{
+"last_name": "Desconclois",
+"fore_name": "Céline",
+"affiliations": [
+"AP-HP Paris Saclay, Service d'Hématologie Biologique, Centre Hospitalier Universitaire Antoine Béclère, Île-de-France, France, Clamart."
+]
+},
+{
+"last_name": "Flaujac",
+"fore_name": "Claire",
+"affiliations": [
+"Centre Hospitalier de Versailles, Service de Biologie Médicale, Secteur Hémostase, Île-de-France, France, Le Chesnay-Rocquencourt."
+]
+},
+{
+"last_name": "Delassasseigne",
+"fore_name": "Céline",
+"affiliations": [
+"Centre Hospitalier Universitaire de Bordeaux, Service d'Hématologie, Nouvelle-Aquitaine, France, Pessac."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-21",
+"sources": [
+"PubMed",
+"OpenAlex"
+],
+"fr": "La Société française de thrombose et d'hémostase établit des recommandations sur la centrifugation préanalytique.",
+"fr_long": "La préparation de plasma pauvre en plaquettes est cruciale pour les tests de coagulation. Face aux directives fragmentées, un comité d'experts a utilisé une méthode Delphi pour créer un consensus fondé sur les preuves. Des recommandations structurées ont ainsi été validées par deux tours de vote successifs. Ces directives standardisent la pratique des laboratoires pour optimiser les dosages."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1038/s41420-026-03490-4",
+"openalex": "W7253011050"
+},
+"title": "Macrophage subpopulation-derived CCL3 contributes to neurovascular dysfunction via CCR5 in zebrafish",
+"abstract": "Microvascular endothelial damage is a hallmark of neurovascular brain injury and is closely associated with neuroinflammation and leukocyte recruitment. Chemokine ligand 3 and its receptor C-C chemokine receptor 5 (CCL3–CCR5) signaling has been implicated in inflammatory cell trafficking, but its functional role in neurovascular injury remains incompletely understood. This study aimed to investigate the involvement of CCL3–CCR5 signaling in experimental neurovascular damage using a zebrafish larval model of ponatinib-induced injury. Neurovascular injury was induced in zebrafish larvae between 3 and 5 days post-fertilization using ponatinib exposure. Neurovascular architecture was assessed using three-dimensional imaging in transgenic zebrafish lines labeling endothelial cells Tg(kdrl:eGFP) and motor neurons Tg(mnx1:Gal4/UAS:RFP). Ponatinib exposure resulted in marked neurovascular disruption, accompanied by increased expression of egl nine homolog 3 (egln3), consistent with endothelial stress, and significant motor impairment. A robust inflammatory response was observed, with upregulation of interleukin-1 beta (il-1b), tumor necrosis factor alpha (tnfa), and components of the CCL3–CCR5 signaling axis at 4–5 days post-fertilization. Leukocyte profiling revealed a significant expansion of CCL3 high cells, including a distinct subset of brain-resident macrophages exhibiting elevated CCL3 expression, indicating a pro-inflammatory phenotypic shift. Pharmacological blockade of CCR5",
+"journal": {
+"iso_abbreviation": "Cell Death Discovery",
+"title": "Cell Death Discovery"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "19"
+},
+"authors": [
+{
+"last_name": "Barthelaix",
+"fore_name": "Audrey",
+"affiliations": [
+"IRMB, Univ Montpellier, INSERM, Montpellier, France"
+]
+},
+{
+"last_name": "Grelaud",
+"fore_name": "Julien",
+"affiliations": [
+"IRMB, Univ Montpellier, INSERM, Montpellier, France"
+]
+},
+{
+"last_name": "Schiphorst",
+"fore_name": "Adrien ter",
+"affiliations": [
+"Département de Neurologie, Montpellier University Hospital, Montpellier, France",
+"Institut de Génomique Fonctionnelle, Université de Montpellier, CNRS UMR5203, INSERM U1191, Montpellier, France"
+]
+},
+{
+"last_name": "Terraza‐Aguirre",
+"fore_name": "Claudia",
+"affiliations": [
+"IRMB, Univ Montpellier, INSERM, Montpellier, France"
+]
+},
+{
+"last_name": "Cruz",
+"fore_name": "Jholy De La",
+"affiliations": [
+"IRMB, Univ Montpellier, INSERM, Montpellier, France"
+]
+},
+{
+"last_name": "Dargazanli",
+"fore_name": "Cyril",
+"affiliations": [
+"Département de Neuroradiologie, Montpellier University Hospital, Montpellier, France",
+"Institut de Génomique Fonctionnelle, Université de Montpellier, CNRS UMR5203, INSERM U1191, Montpellier, France"
+]
+},
+{
+"last_name": "Costalat",
+"fore_name": "Vincent",
+"affiliations": [
+"Département de Neuroradiologie, Montpellier University Hospital, Montpellier, France",
+"Institut de Génomique Fonctionnelle, Université de Montpellier, CNRS UMR5203, INSERM U1191, Montpellier, France"
+]
+},
+{
+"last_name": "Jørgensen",
+"fore_name": "Christian",
+"affiliations": [
+"CHU Montpellier, Montpellier, France",
+"IRMB, Univ Montpellier, INSERM, Montpellier, France"
+]
+},
+{
+"last_name": "Marchi",
+"fore_name": "Nicola",
+"affiliations": [
+"Institut de Génomique Fonctionnelle, Université de Montpellier, CNRS UMR5203, INSERM U1191, Montpellier, France"
+]
+},
+{
+"last_name": "Djouad",
+"fore_name": "Farida",
+"affiliations": [
+"CHU Montpellier, Montpellier, France",
+"IRMB, Univ Montpellier, INSERM, Montpellier, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo",
+"athero",
+"onco"
+],
+"got": "2026-12-21",
+"sources": [
+"OpenAlex"
+],
+"fr": "La signalisation CCL3-CCR5 est impliquée dans les lésions neurovasculaires induites chez le poisson-zèbre.",
+"fr_long": "Les lésions endothéliales microvasculaires caractérisent les atteintes cérébrales inflammatoires. Les chercheurs ont examiné le rôle de la voie CCL3-CCR5 en utilisant un modèle larvaire de poisson-zèbre soumis au ponatinib. L'expérimentation visait à comprendre l'implication de cette signalisation dans les dysfonctionnements neurovasculaires. Les conclusions éclairent les mécanismes cellulaires de la neuro-inflammation."
+},
+{
+"identifiers": {
+"pmid": "43219431",
+"doi": "10.2147/ITT.S664398"
+},
+"title": "Harnessing Lentiviral Vectors for Targeted Immuno-Oncotherapy.",
+"abstract": "Generating durable, high-quality, tumor-specific immunity remains a key challenge in immuno-oncology. Lentiviral vectors offer a powerful solution by efficiently delivering genes to dendritic cells, inducing long-lasting T-cell responses through endogenous antigen presentation while bypassing the inefficiencies of cross-presentation. Their ability to transduce non-dividing cells, including immature dendritic cells, enables robust transgene expression. Safety is further ensured by non-integrative designs, which form episomal DNA circles in host nuclei, substantially reducing genotoxicity risks associated with potential genomic integration. This review highlights recent advances in preclinical lentiviral vector-based immunotherapies targeting tumor-associated antigens, including detoxified viral oncoproteins, organ-specific antigens, cancer-testis antigens, or shared neoantigens. The robust and durable T-cell responses induced by such immunotherapy vectors effectively control preclinical HPV-related, prostate, melanomas, colorectal, or lung cancer models. Notably, lentiviral vectors encoding shared neoantigens provide a scalable, off-the-shelf alternative to personalized vaccines. In preclinical models, lentiviral vector-mediated immunotherapy promotes the induction of polyfunctional CD8+ T cells and durable immunological memory, and a critical \"cold-to-hot\" shift in the tumor microenvironment, increasing activated and stem-like T-cell populations while reducing regulatory T ce",
+"journal": {
+"iso_abbreviation": "Immunotargets Ther",
+"title": "ImmunoTargets and therapy"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "16"
+},
+"authors": [
+{
+"last_name": "Le Chevalier",
+"fore_name": "Fabien",
+"affiliations": [
+"Virology Department, Virus Sensing and Signaling Unit, Institut Pasteur, Université Paris Cité, Paris, France."
+]
+},
+{
+"last_name": "Authié",
+"fore_name": "Pierre",
+"affiliations": [
+"Imagine Institute, Inserm UMR 1163, Université Paris Cité, Paris, France."
+]
+},
+{
+"last_name": "Charneau",
+"fore_name": "Pierre",
+"affiliations": [
+"Virology Department, Institut Pasteur, Université Paris Cité, Paris, France."
+]
+},
+{
+"last_name": "Majlessi",
+"fore_name": "Laleh",
+"affiliations": [
+"Virology Department, Institut Pasteur, Université Paris Cité, Paris, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-21",
+"sources": [
+"PubMed"
+],
+"fr": "Les vecteurs lentiviraux permettent de cibler les cellules dendritiques pour l'immuno-oncologie.",
+"fr_long": "Générer une immunité tumorale durable reste un défi majeur en oncologie. Les vecteurs lentiviraux délivrent efficacement des génomes aux cellules dendritiques pour induire des réponses lymphocytaires. Leurs conceptions non intégratives garantissent la sécurité en réduisant les risques de génotoxicité. Cette revue met en avant les progrès précliniques de ces vecteurs."
+},
+{
+"identifiers": {
+"pmid": "43219213",
+"doi": "10.1080/17425247.2026.2778215"
+},
+"title": "Vepdegestrant (ARV-471), the first approved PROTAC: technology and clinical assessment.",
+"abstract": "Vepdegestrant, approved by the US FDA on 1 May 2026 for ESR1-mutated, ER+/HER2- advanced breast cancer, is the first PROTAC (proteolysis-targeting chimera) to reach the market. PROTACs are heterobifunctional molecules that recruit an E3 ubiquitin ligase to a target protein, triggering its ubiquitination and proteasomal degradation rather than simply blocking it. This review examines vepdegestrant from a drug-delivery perspective, as oral administration of a beyond-rule-of-five molecule poses distinctive formulation challenges. Based on a PubMed literature search conducted in October 2026 and on data from the VERITAC phase 1/2 and VERITAC-2 phase 3 studies, this review covers vepdegestrant chemistry, event-driven pharmacodynamics, oral pharmacokinetics, the spray-dried dispersion formulation, clinical efficacy and safety, regulatory status, and the wider PROTAC pipeline. VERITAC-2 showed a significant progression-free survival benefit versus fulvestrant in ESR1-mutant patients (5.0 vs 2.1 months; HR 0.57) but not overall. Vepdegestrant provides delivery and pharmacodynamic proof of concept: a ≈724 g/mol oral degrader can reach exposures sufficient to drive catalytic ER degradation in patients. Clinical efficacy, however, was shown only in ESR1-mutant disease, so this is not yet validation of broad clinical benefit. Progress will depend on improved permeability, tissue-targeted delivery, and companion diagnostics.",
+"journal": {
+"iso_abbreviation": "Expert Opin Drug Deliv",
+"title": "Expert opinion on drug delivery"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "20"
+},
+"authors": [
+{
+"last_name": "Peinoit",
+"fore_name": "Alexandre",
+"affiliations": [
+"Institut de Cancérologie de l'Ouest, Saint Herblain, France."
+]
+},
+{
+"last_name": "Mathiot",
+"fore_name": "Laurent",
+"affiliations": [
+"Institut de Cancérologie de l'Ouest, Saint Herblain, France."
+]
+},
+{
+"last_name": "Frenel",
+"fore_name": "Jean-Sébastien",
+"affiliations": [
+"Institut de Cancérologie de l'Ouest, Saint Herblain, France."
+]
+},
+{
+"last_name": "Robert",
+"fore_name": "Marie",
+"affiliations": [
+"Institut de Cancérologie de l'Ouest, Saint Herblain, France."
+]
+},
+{
+"last_name": "Quintin",
+"fore_name": "Julia",
+"affiliations": [
+"Institut de Cancérologie de l'Ouest, Saint Herblain, France."
+]
+},
+{
+"last_name": "Patsouris",
+"fore_name": "Anne",
+"affiliations": [
+"Institut de Cancérologie de l'Ouest, Angers, France."
+]
+},
+{
+"last_name": "Campone",
+"fore_name": "Mario",
+"affiliations": [
+"Institut de Cancérologie de l'Ouest, Saint Herblain, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"onco"
+],
+"got": "2026-12-21",
+"sources": [
+"PubMed"
+],
+"fr": "Le vepdegestrant est le premier PROTAC approuvé pour le traitement du cancer du sein.",
+"fr_long": "Approuvé par la FDA en mai 2026, le vepdegestrant cible les cancers du sein avancés avec mutation ESR1. Les PROTAC recrutent une ligase pour détruire les protéines cibles par voie protéasomale. L'article analyse les défis de formulation orale de cette molécule et synthétise les essais cliniques VERITAC. Cette avancée pharmacologique ouvre la voie à de nouvelles stratégies thérapeutiques."
+},
 {
 "identifiers": {
 "pmid": "43216802",
@@ -430,7 +730,9 @@
 "got": "2026-12-20",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "L'analyse des cheveux permet d'évaluer l'exposition environnementale et nutritionnelle à divers éléments.",
+"fr_long": "Les échantillons de cheveux conservent des traces d'exposition sur plusieurs mois. Une revue de la littérature examine vingt-neuf éléments pour analyser l'incorporation, l'impact de l'eau et les liens nutritionnels. Les résultats montrent des variations de concentration selon l'alimentation et l'environnement. Ces données aident à comprendre l'utilité clinique du dosage capillaire."
 },
 {
 "identifiers": {
@@ -1783,7 +2085,9 @@
 ],
 "source": "OpenAlex",
 "themes": [
-"immuno"
+"immuno",
+"onco",
+"bio"
 ],
 "got": "2026-12-20",
 "sources": [
@@ -3960,7 +4264,8 @@
 ],
 "source": "PubMed",
 "themes": [
-"hemo"
+"hemo",
+"onco"
 ],
 "got": "2026-12-19",
 "sources": [

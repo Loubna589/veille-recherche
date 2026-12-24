@@ -1,7 +1,1583 @@
 {
-"generated": "2026-12-23",
+"generated": "2026-12-24",
 "erreurs": [],
 "articles": [
+{
+"identifiers": {
+"pmid": "43235832",
+"doi": "10.1097/MBC.0000000000001473"
+},
+"title": "Evaluation of a specific assay for bivalirudin anti-IIa activity and assessment of the interference of bivalirudin with hemostasis parameters.",
+"abstract": "",
+"journal": {
+"iso_abbreviation": "Blood Coagul Fibrinolysis",
+"title": "Blood coagulation & fibrinolysis : an international journal in haemostasis and thrombosis"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "24"
+},
+"authors": [
+{
+"last_name": "Drillaud",
+"fore_name": "Nicolas",
+"affiliations": [
+"Department of Biology, CRC-MHC, Haemophilia Treatment Centre."
+]
+},
+{
+"last_name": "Babuty",
+"fore_name": "Antoine",
+"affiliations": [
+"Department of Biology, CRC-MHC, Haemophilia Treatment Centre."
+]
+},
+{
+"last_name": "Boissier",
+"fore_name": "Elodie",
+"affiliations": [
+"Department of Biology, CRC-MHC, Haemophilia Treatment Centre."
+]
+},
+{
+"last_name": "Trossaërt",
+"fore_name": "Marc",
+"affiliations": [
+"Department of Biology, CRC-MHC, Haemophilia Treatment Centre."
+]
+},
+{
+"last_name": "Fouassier",
+"fore_name": "Marc",
+"affiliations": [
+"Department of Biology, CRC-MHC, Haemophilia Treatment Centre."
+]
+},
+{
+"last_name": "Ternisien",
+"fore_name": "Catherine",
+"affiliations": [
+"Department of Biology, CRC-MHC, Haemophilia Treatment Centre."
+]
+},
+{
+"last_name": "Bourgoin",
+"fore_name": "Pierre",
+"affiliations": [
+"Department of Pediatrics, University Hospital, Nantes, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-24",
+"sources": [
+"PubMed"
+],
+"fr": "Cette recherche évalue un dosage spécifique de l'activité anti-IIa de la bivalirudine et son impact sur l'hémostase.",
+"fr_long": "L'article évalue la performance d'un dosage spécifique mesurant l'activité anti-IIa de la bivalirudine en laboratoire. Les auteurs examinent comment ce médicament interfère avec les paramètres usuels de l'hémostase lors des analyses. Les résultats aident à mieux interpréter les tests de coagulation chez les patients traités par cette molécule. Ces données facilitent le suivi biologique sécurisé des patients sous anticoagulation."
+},
+{
+"identifiers": {
+"pmid": "43234159",
+"doi": "10.1016/j.jtha.2026.12.005"
+},
+"title": "Expert Consensus on Multigene Panel Testing for Thrombophilia in Venous Thromboembolism: Communication from the SSC of the ISTH.",
+"abstract": "Venous thromboembolism is a common multifactorial disease with a substantial heritable component. Conventional testing for inherited thrombophilia is limited to five established thrombophilias: deficiencies of antithrombin, protein C, and protein S, and the factor V Leiden and prothrombin G20210A variants. These tests have important limitations, and current guidelines therefore recommend their use only in carefully selected patients. Advances in genetic testing have enabled the development of multigene panels, which are increasingly used for inherited thrombophilia testing but evidence on their clinical use remains limited. In this joint communication from the Scientific and Standardization Committee subcommittees on Physiological Anticoagulants and Thrombophilia and on OMICS in Thrombosis and Hemostasis, we review the benefits and challenges of multigene panel testing for inherited thrombophilia. We also present a multidisciplinary consensus on the clinical use of multigene panel testing in patients with venous thromboembolism, developed by an international panel of laboratory specialists, geneticists, researchers, and clinicians with expertise in thrombosis and hemostasis.",
+"journal": {
+"iso_abbreviation": "J Thromb Haemost",
+"title": "Journal of thrombosis and haemostasis : JTH"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "23"
+},
+"authors": [
+{
+"last_name": "Verstraete",
+"fore_name": "Andreas",
+"affiliations": [
+"Center for Molecular and Vascular Biology, Department of Cardiovascular Sciences, KU Leuven, Leuven, Belgium; Department of Cardiovascular Diseases, University Hospitals Leuven, Belgium. Electronic address: andreas.verstraete@kuleuven.be."
+]
+},
+{
+"last_name": "Spyropoulos",
+"fore_name": "Alex C",
+"affiliations": [
+"The Institute for Health System Science, The Feinstein Institutes for Medical Research, The Donald and Barbara Zucker School of Medicine at Hofstra/Northwell, and Department of Medicine, Anticoagulation and Clinical Thrombosis Services, Northwell Health, New York, NY, USA."
+]
+},
+{
+"last_name": "Bereczky",
+"fore_name": "Zsuzsanna",
+"affiliations": [
+"Division of Clinical Laboratory Science, Department of Laboratory Medicine, Faculty of Medicine, University of Debrecen, Hungary."
+]
+},
+{
+"last_name": "Corral",
+"fore_name": "Javier",
+"affiliations": [
+"Servicio de Hematología, Hospital Universitario Morales Meseguer, Centro Regional de Hemodonación, Universidad de Murcia, IMIB-Pascual Parrilla, ImuBi, CIBERER-ISCIII, Murcia, Spain."
+]
+},
+{
+"last_name": "Freson",
+"fore_name": "Kathleen",
+"affiliations": [
+"Center for Molecular and Vascular Biology, Department of Cardiovascular Sciences, KU Leuven, Leuven, Belgium."
+]
+},
+{
+"last_name": "Johnson",
+"fore_name": "Andrew D",
+"affiliations": [
+"Population Sciences and Epidemiology Branch, National Heart, Lung and Blood Institute, Framingham, MA, USA."
+]
+},
+{
+"last_name": "Louw",
+"fore_name": "Susan",
+"affiliations": [
+"Department of Molecular Medicine and Hematology, School of Pathology, Faculty of Health Sciences, University of Witwatersrand Medical School, Johannesburg, South Africa."
+]
+},
+{
+"last_name": "Mayne",
+"fore_name": "Elizabeth",
+"affiliations": [
+"Division of Immunology, Department of Pathology, Faculty of Health Sciences University of Cape Town, and National Health Laboratory Services, South Africa."
+]
+},
+{
+"last_name": "Morange",
+"fore_name": "Pierre-Emmanuel",
+"affiliations": [
+"Aix Marseille Université, INSERM, INRAE, Centre de Recherche en CardioVasculaire et Nutrition, Marseille, France."
+]
+},
+{
+"last_name": "Sivapalaratnam",
+"fore_name": "Suthesh",
+"affiliations": [
+"Precision Health University Research Institute, Queen Mary University of London, London, UK; Department of Clinical Haematology, Royal London Hospital, Barts Health NHS Trust, London, UK."
+]
+},
+{
+"last_name": "Tang",
+"fore_name": "Liang V",
+"affiliations": [
+"Institute of Hematology, Union Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China; Key Laboratory of Biological Targeted Therapies of the Chinese Ministry of Education, Wuhan, China."
+]
+},
+{
+"last_name": "Van Laer",
+"fore_name": "Christine",
+"affiliations": [
+"Center for Molecular and Vascular Biology, Department of Cardiovascular Sciences, KU Leuven, Leuven, Belgium; Clinical Department of Laboratory Medicine, AZ Groeninge, Kortrijk, Belgium."
+]
+},
+{
+"last_name": "Vanassche",
+"fore_name": "Thomas",
+"affiliations": [
+"Center for Molecular and Vascular Biology, Department of Cardiovascular Sciences, KU Leuven, Leuven, Belgium; Department of Cardiovascular Diseases, University Hospitals Leuven, Belgium."
+]
+},
+{
+"last_name": "Orlando",
+"fore_name": "Christelle",
+"affiliations": [
+"Vrije Universiteit Brussel (VUB), Brussels Health Campus/Faculty of Medicine and Pharmacy, Research group Hematology&Immunology, Brussels, Belgium; Universitair Ziekenhuis Brussel (UZ Brussel), Brussels Health Campus, Department of Clinical Biology, Brussels, Belgium."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-24",
+"sources": [
+"PubMed"
+],
+"fr": "Ce consensus d'experts détaille l'utilisation des panels multi-gènes pour le diagnostic de la thrombophilie veineuse.",
+"fr_long": "La thrombose veineuse possède une composante génétique complexe souvent explorée par des tests limités à cinq anomalies classiques. Les panels multi-gènes émergent pour améliorer le dépistage mais manquent de preuves cliniques unanimes. Un comité de l'ISTH a donc établi des recommandations d'experts sur leur utilisation en pratique médicale. Ce texte cadre l'indication de ces nouveaux tests génétiques chez des patients sélectionnés."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.3389/fimmu.2026.1974283",
+"openalex": "W7254177722"
+},
+"title": "Low-density neutrophil phenotypic heterogeneity and circulating MPO-DNA in immunological non-responders receiving suppressive antiretroviral therapy",
+"abstract": "Background Incomplete immune recovery persists in some people with HIV despite suppressive antiretroviral therapy (ART). Whether this condition is associated with changes in low-density neutrophil (LDN) composition and circulating myeloperoxidase–DNA (MPO–DNA) remains unclear. Methods We compared LDN frequency and phenotype between immunological non-responders (INRs; n = 9) and responders (IRs; n = 10) using conventional flow cytometry and unsupervised profiling. Plasma MPO–DNA and double-stranded DNA (dsDNA) were measured in a partially overlapping cohort comprising 17 INRs, 22 IRs, 16 viremic participants and 8 healthy controls. Results Overall LDN frequency was similar between INRs and IRs, whereas MPO, CD16 and CD62L positivity was higher in INRs (all false discovery rate–adjusted q = 0.0273). Exploratory coexpression analyses identified a higher mature-like CD10 + CD16 + fraction and a lower degranulation-like CD63 + MPO - fraction in INRs (both q = 0.0393), with no detectable difference in the activation-associated CD62L - CD11b + fraction. Unsupervised profiling mapped these marker-defined phenotypes predominantly to distinct populations; 95.5% of sampled CD10 + CD16 + events localized to a population with relatively high CD16 and CD10 expression. Plasma MPO–DNA was higher in INRs than IRs (medians, 17.50 versus 12.61 ng/mL; adjusted P = 0.00111), whereas dsDNA showed no detectable difference. Conclusions Incomplete immune recovery during suppressive ART was associated",
+"journal": {
+"iso_abbreviation": "Frontiers in Immunology",
+"title": "Frontiers in Immunology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "23"
+},
+"authors": [
+{
+"last_name": "Zhu",
+"fore_name": "Aiwei",
+"affiliations": [
+"Beijing Key Laboratory of Long-Acting Targeted Delivery Technology and Application for Peptide and Nucleic Acid Drugs, Clinical and Research Center for Infectious Diseases, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"Sino-French Joint Laboratory for HIV/AIDS Research, Sino-French Joint Laboratory for Research on Humoral Immune Response to HIV Infection, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+},
+{
+"last_name": "Gao",
+"fore_name": "Yuan",
+"affiliations": [
+"Beijing Key Laboratory of Long-Acting Targeted Delivery Technology and Application for Peptide and Nucleic Acid Drugs, Clinical and Research Center for Infectious Diseases, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"Sino-French Joint Laboratory for HIV/AIDS Research, Sino-French Joint Laboratory for Research on Humoral Immune Response to HIV Infection, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+},
+{
+"last_name": "Zhang",
+"fore_name": "Xin",
+"affiliations": [
+"Beijing Key Laboratory of Long-Acting Targeted Delivery Technology and Application for Peptide and Nucleic Acid Drugs, Clinical and Research Center for Infectious Diseases, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"Sino-French Joint Laboratory for HIV/AIDS Research, Sino-French Joint Laboratory for Research on Humoral Immune Response to HIV Infection, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+},
+{
+"last_name": "Ding",
+"fore_name": "Ning",
+"affiliations": [
+"Beijing Key Laboratory of Long-Acting Targeted Delivery Technology and Application for Peptide and Nucleic Acid Drugs, Clinical and Research Center for Infectious Diseases, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"Sino-French Joint Laboratory for HIV/AIDS Research, Sino-French Joint Laboratory for Research on Humoral Immune Response to HIV Infection, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+},
+{
+"last_name": "Li",
+"fore_name": "Zhen",
+"affiliations": [
+"Beijing Key Laboratory of Long-Acting Targeted Delivery Technology and Application for Peptide and Nucleic Acid Drugs, Clinical and Research Center for Infectious Diseases, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"Sino-French Joint Laboratory for HIV/AIDS Research, Sino-French Joint Laboratory for Research on Humoral Immune Response to HIV Infection, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+},
+{
+"last_name": "Deng",
+"fore_name": "Zhuoya",
+"affiliations": [
+"Beijing Key Laboratory of Long-Acting Targeted Delivery Technology and Application for Peptide and Nucleic Acid Drugs, Clinical and Research Center for Infectious Diseases, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"Sino-French Joint Laboratory for HIV/AIDS Research, Sino-French Joint Laboratory for Research on Humoral Immune Response to HIV Infection, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+},
+{
+"last_name": "Yan",
+"fore_name": "Hongxia",
+"affiliations": [
+"Beijing Key Laboratory of Long-Acting Targeted Delivery Technology and Application for Peptide and Nucleic Acid Drugs, Clinical and Research Center for Infectious Diseases, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"Sino-French Joint Laboratory for HIV/AIDS Research, Sino-French Joint Laboratory for Research on Humoral Immune Response to HIV Infection, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+},
+{
+"last_name": "Zhang",
+"fore_name": "Tong",
+"affiliations": [
+"Beijing Key Laboratory of Long-Acting Targeted Delivery Technology and Application for Peptide and Nucleic Acid Drugs, Clinical and Research Center for Infectious Diseases, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"Sino-French Joint Laboratory for HIV/AIDS Research, Sino-French Joint Laboratory for Research on Humoral Immune Response to HIV Infection, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+},
+{
+"last_name": "Moog",
+"fore_name": "Christiane",
+"affiliations": [
+"Laboratoire d’ImmunoRhumatologie Moléculaire, Institut National de la Santé et de la Recherche Médicale (INSERM) UMR_S 1109, Institut Thématique Interdisciplinaire (ITI) de Médecine de Précision de Strasbourg, Transplantex NG, Faculté de Médecine, Fédération Hospitalo-Universitaire OMICARE, Fédération de Médecine Translationnelle de Strasbourg (FMTS), Université de Strasbourg, Strasbourg, France",
+"Sino-French Joint Laboratory for HIV/AIDS Research, Sino-French Joint Laboratory for Research on Humoral Immune Response to HIV Infection, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+},
+{
+"last_name": "Wei",
+"fore_name": "Feili",
+"affiliations": [
+"Beijing Institute of Hepatology, Beijing, China",
+"Clinical Laboratory Center, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+},
+{
+"last_name": "Su",
+"fore_name": "Bin",
+"affiliations": [
+"Beijing Key Laboratory of Long-Acting Targeted Delivery Technology and Application for Peptide and Nucleic Acid Drugs, Clinical and Research Center for Infectious Diseases, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"Central Laboratory, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"Sino-French Joint Laboratory for HIV/AIDS Research, Sino-French Joint Laboratory for Research on Humoral Immune Response to HIV Infection, Beijing Youan Hospital, Capital Medical University, Beijing, China",
+"The Scientific and Technological Achievement Transformation Center, Beijing Youan Hospital, Capital Medical University, Beijing, China"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo",
+"bio"
+],
+"got": "2026-12-24",
+"sources": [
+"OpenAlex"
+]
+},
+{
+"identifiers": {
+"pmid": "43226442",
+"doi": "10.1093/gigascience/giag109",
+"openalex": "W7253995793"
+},
+"title": "SIGMA: Signature-based identification of targeted cell types in scRNA-seq using Gaussian mixture models",
+"abstract": "BACKGROUND: Single-cell RNA sequencing (scRNA-seq) enables characterization of cellular states across tissues and conditions, but isolating a specific cell type across heterogeneous datasets remains challenging. Common workflows rely on clustering followed by manual annotation or supervised classifiers trained on reference datasets. These approaches can be sensitive to parameter choices, batch effects, and annotation quality, and are not specifically designed for selective extraction of target populations. Tools for quality control, doublet detection, and annotation are scattered across multiple libraries, complicating reproducibility. FINDINGS: We present SIGMA, a workflow for extracting user-defined cell populations from AnnData files containing count matrices using Gaussian mixture models applied to target and exclusion gene signatures. SIGMA offers quality control and doublet removal, selects candidates based on marker co-detection, estimates component-membership probabilities for target and exclusion signatures, and computes a composite score. Applied to three datasets, SIGMA extracted 2,509 effector memory cytotoxic T cells from an immune atlas, refined a megakaryocyte cluster by selecting 1,781 cells with consistent signatures while retaining cells expressing S100A8 and S100A9, and assigned low scores to all candidate cells in a mouse peripheral blood mononuclear cell (PBMC) dataset in which canonical follicular helper T cells are not expected, consistent with conserva",
+"journal": {
+"iso_abbreviation": "GigaScience",
+"title": "GigaScience"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "22"
+},
+"authors": [
+{
+"last_name": "Lemaire",
+"fore_name": "G.",
+"affiliations": [
+"Centre de Recherche ARThrite - Arthrite, Recherche, Traitements, Faculté de Médecine de l’Université Laval , Québec, QC, Canada",
+"Centre de Recherche du Centre Hospitalier Universitaire de Québec-Université Laval , Québec, QC, Canada",
+"Département de médecine moléculaire, Faculté de médecine, Université Laval , Québec, QC, Canada"
+]
+},
+{
+"last_name": "Leclercq",
+"fore_name": "Mickaël",
+"affiliations": [
+"Centre de Recherche du Centre Hospitalier Universitaire de Québec-Université Laval , Québec, QC, Canada",
+"Département de médecine moléculaire, Faculté de médecine, Université Laval , Québec, QC, Canada"
+]
+},
+{
+"last_name": "Boilard",
+"fore_name": "Éric",
+"affiliations": [
+"Centre de Recherche ARThrite - Arthrite, Recherche, Traitements, Faculté de Médecine de l’Université Laval , Québec, QC, Canada",
+"Centre de Recherche du Centre Hospitalier Universitaire de Québec-Université Laval , Québec, QC, Canada",
+"Département de Microbiologie et Immunologie, Faculté de médecine, Université Laval , Québec, QC, Canada"
+]
+},
+{
+"last_name": "Droit",
+"fore_name": "Arnaud",
+"affiliations": [
+"Centre de Recherche ARThrite - Arthrite, Recherche, Traitements, Faculté de Médecine de l’Université Laval , Québec, QC, Canada",
+"Centre de Recherche du Centre Hospitalier Universitaire de Québec-Université Laval , Québec, QC, Canada",
+"Département de médecine moléculaire, Faculté de médecine, Université Laval , Québec, QC, Canada",
+"Inria, Maasai team, Université Côte d’Azur , Nice, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-24",
+"sources": [
+"OpenAlex"
+],
+"fr": "SIGMA est un nouvel outil bio-informatique basé sur les mélanges gaussiens pour identifier des types cellulaires en scRNA-seq.",
+"fr_long": "L'analyse des données de séquenchement d'ARN monocyte-cellulaire reste complexe en raison des biais techniques et de la difficulté d'isoler des types cellulaires précis. Les méthodes actuelles reposent souvent sur un clustering manuel sujet à la variabilité. Les auteurs présentent SIGMA, un flux de travail utilisant des modèles de mélange gaussiens pour extraire des populations cibles. Cette méthode standardisée améliore la reproductibilité de l'annotation cellulaire."
+},
+{
+"identifiers": {
+"pmid": "43236527",
+"doi": "10.1002/mco2.71288"
+},
+"title": "Domain-Specific Sclerostin Control Delineates Treg-Dependent Atheroprotection.",
+"abstract": "Regulatory T cell (Treg) trafficking to inflamed vessels constrains atherosclerosis (AS), yet the precise cues governing this process remain incompletely defined. Sclerostin (SOST), a canonical Wnt inhibitor best known for its role in bone, has recently been implicated in immune metabolism. Here, we characterize SOST as an immunometabolic regulator of Treg trafficking and stability in vascular inflammation. Circulating SOST levels are diminished in patients with AS, correlating with reduced Treg numbers, impaired migratory capacity, and heightened disease severity. In murine models, SOST administration enhances Treg homing to aortic plaques, reinforces suppressive function, and confers atheroprotection. Mechanistically, SOST interacts with LRP5/6 to inhibit Wnt/β-catenin signaling, thereby reprogramming Treg metabolism toward glycolysis to enhance Treg migration and promoting Wnt-AMPK-mTOR-dependent autophagy. Domain mapping reveals that the SOST Loop2/3 region is indispensable for these SOST-mediated effects, mediating the integration of metabolic and autophagic programs that contribute to Treg function and atheroprotection. Together, these data establish SOST as an orchestrator of immunometabolic adaptation in Tregs, and suggest that modulation of the SOST-LRP5/6-Wnt pathway warrants further investigation for its potential to enhance Treg migration and limit AS progression.",
+"journal": {
+"iso_abbreviation": "MedComm (2020)",
+"title": "MedComm"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "23"
+},
+"authors": [
+{
+"last_name": "Huang",
+"fore_name": "Wenqiong",
+"affiliations": [
+"Phenome Research Center Hong Kong Baptist University Hong Kong China."
+]
+},
+{
+"last_name": "Yang",
+"fore_name": "Feng",
+"affiliations": [
+"Department of Cardiology School of Medicine The First Affiliated Hospital Zhejiang University Hangzhou China."
+]
+},
+{
+"last_name": "Meng",
+"fore_name": "Zongzhen",
+"affiliations": [
+"Phenome Research Center Hong Kong Baptist University Hong Kong China."
+]
+},
+{
+"last_name": "Huang",
+"fore_name": "Chaoyuan",
+"affiliations": [
+"The Second Affiliated Hospital Guangzhou University of Chinese Medicine Guangzhou China."
+]
+},
+{
+"last_name": "Loiola",
+"fore_name": "Rodrigo",
+"affiliations": [
+"Oroxcell, Parc Biocitech Romainville France."
+]
+},
+{
+"last_name": "Lyu",
+"fore_name": "Aiping",
+"affiliations": [
+"Phenome Research Center Hong Kong Baptist University Hong Kong China."
+]
+},
+{
+"last_name": "Cheung",
+"fore_name": "Kenneth Cp",
+"affiliations": [
+"Phenome Research Center Hong Kong Baptist University Hong Kong China."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"athero",
+"bio"
+],
+"got": "2026-12-24",
+"sources": [
+"PubMed"
+],
+"fr": "La sclérostine régule le trafic des lymphocytes T régulateurs et protège contre l'athérosclerose.",
+"fr_long": "Le recrutement des lymphocytes T régulateurs (Treg) dans les vaisseaux enflammés aide à limiter l'athérosclerose, mais les mécanismes exacts restent mal cernés. Les chercheurs ont étudié la sclérostine comme régulateur immunométabolique de ce processus. Chez l'humain, les taux circulants de sclérostine baissent dans l'athérosclerose, corrélés à un défaut des Treg. Chez la souris, l'administration de sclérostine stimule le ciblage des plaques et protège les vaisseaux."
+},
+{
+"identifiers": {
+"pmid": "43227695",
+"doi": "10.1016/j.jsbmb.2026.107167",
+"openalex": "W7254014743"
+},
+"title": "Cholesterol-derived oxysterols and epoxides in cancer: from sterol flux to functional sterol states",
+"abstract": "Cholesterol metabolism generates a structurally diverse repertoire of oxygenated and epoxidized sterols with activities that extend far beyond cholesterol homeostasis. In cancer, their biological consequences cannot be inferred from cholesterol abundance, enzyme expression or chemical classification alone. They depend on molecular identity, stereochemistry, metabolic connectivity, pathway flux, spatial organization and cellular responsiveness. Here, we review cholesterol-derived oxysterols and epoxides in cancer from a structure-metabolism-flux-decoding perspective. Established signaling metabolites illustrate how individual sterols engage distinct nuclear receptors, G protein-coupled receptors and intracellular sterol-sensing systems. The cholesterol Δ5,6-epoxide pathway provides a particularly informative model in which stereochemistry, substrate competition and iterative metabolism generate metabolites with opposing biological activities. Intercellular metabolic cooperation further extends this organization beyond individual cells. Moreover, sterol-induced responses can be propagated through secondary mediators, including extracellular vesicles, without requiring the transfer of the initiating sterol itself. We propose a framework that distinguishes functional sterol states, generated by metabolic flux and spatial organization, from their cell-specific decoding and the subsequent propagation of biological responses. This distinction has therapeutic implications: interventi",
+"journal": {
+"iso_abbreviation": "The Journal of Steroid Biochemistry and Molecular Biology",
+"title": "The Journal of Steroid Biochemistry and Molecular Biology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "22"
+},
+"authors": [
+{
+"last_name": "Silvente‐Poirot",
+"fore_name": "Sandrine",
+"affiliations": [
+"Cancer Research Center of Toulouse (CRCT), Inserm, CNRS, University of Toulouse, Team INOV, Cholesterol Metabolism and Therapeutic Innovations, Toulouse, France. Electronic address: sandrine.poirot@inserm.fr"
+]
+},
+{
+"last_name": "Buñay",
+"fore_name": "Julio",
+"affiliations": [
+"Cancer Research Center of Toulouse (CRCT), Inserm, CNRS, University of Toulouse, Team INOV, Cholesterol Metabolism and Therapeutic Innovations, Toulouse, France"
+]
+},
+{
+"last_name": "Ayadi",
+"fore_name": "Silia",
+"affiliations": [
+"Cancer Research Center of Toulouse (CRCT), Inserm, CNRS, University of Toulouse, Team INOV, Cholesterol Metabolism and Therapeutic Innovations, Toulouse, France"
+]
+},
+{
+"last_name": "Gressein",
+"fore_name": "Chloe",
+"affiliations": [
+"Cancer Research Center of Toulouse (CRCT), Inserm, CNRS, University of Toulouse, Team INOV, Cholesterol Metabolism and Therapeutic Innovations, Toulouse, France"
+]
+},
+{
+"last_name": "Médina",
+"fore_name": "Philippe de",
+"affiliations": [
+"Cancer Research Center of Toulouse (CRCT), Inserm, CNRS, University of Toulouse, Team INOV, Cholesterol Metabolism and Therapeutic Innovations, Toulouse, France. Electronic address: philippe.de-medina@inserm.fr"
+]
+},
+{
+"last_name": "Poirot",
+"fore_name": "Marc",
+"affiliations": [
+"Cancer Research Center of Toulouse (CRCT), Inserm, CNRS, University of Toulouse, Team INOV, Cholesterol Metabolism and Therapeutic Innovations, Toulouse, France. Electronic address: marc.poirot@inserm.fr"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"athero",
+"immuno",
+"bio"
+],
+"got": "2026-12-24",
+"sources": [
+"OpenAlex"
+],
+"fr": "Cette revue explore le rôle métabolique et fonctionnel des oxystérols et époxydes dérivés du cholestérol en cancérologie.",
+"fr_long": "Le métabolisme du cholestérol produit divers stérols oxygénés dont les fonctions dépassent la simple homéostasie lipidique. En cancérologie, leurs effets biologiques dépendent de leur structure chimique et de leur flux métabolique précis. Les auteurs passent en revue ces molécules sous l'angle de leur décodage par les récepteurs cellulaires. Cette synthèse éclaire l'impact de ces métabolites sur la progression tumorale."
+},
+{
+"identifiers": {
+"pmid": "43236642",
+"doi": "10.1002/hem3.70544"
+},
+"title": "Additional bridging therapy lines do not improve outcomes after axi-cel for LBCL: A LYSA study from DESCAR-T registry.",
+"abstract": "",
+"journal": {
+"iso_abbreviation": "Hemasphere",
+"title": "HemaSphere"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "23"
+},
+"authors": [
+{
+"last_name": "Manson",
+"fore_name": "Guillaume",
+"affiliations": [
+"Department of Hematology University Hospital of Rennes Rennes France."
+]
+},
+{
+"last_name": "Bachy",
+"fore_name": "Emmanuel",
+"affiliations": [
+"Department of Hematology Lyon Sud Hospital Pierre-Bénite France."
+]
+},
+{
+"last_name": "Houot",
+"fore_name": "Roch",
+"affiliations": [
+"Department of Hematology University Hospital of Rennes Rennes France."
+]
+},
+{
+"last_name": "Pizot",
+"fore_name": "Cécile",
+"affiliations": [
+"Department of Biostatistics LYSARC, Lyon Sud Hospital Pierre-Bénite France."
+]
+},
+{
+"last_name": "Thieblemont",
+"fore_name": "Catherine",
+"affiliations": [
+"Department of Hematology, Hôpital Saint-Louis, AP-HP Université Paris Cité Paris France."
+]
+},
+{
+"last_name": "Herbaux",
+"fore_name": "Charles",
+"affiliations": [
+"Department of Hematology Montpellier University Hospital, CNRS UMR 5535 Montpellier France."
+]
+},
+{
+"last_name": "Morschhauser",
+"fore_name": "Franck",
+"affiliations": [
+"Department of Hematology University Hospital of Lille Lille France."
+]
+},
+{
+"last_name": "Bories",
+"fore_name": "Pierre",
+"affiliations": [
+"Department of Hematology University Hospital of Toulouse Toulouse France."
+]
+},
+{
+"last_name": "Brisou",
+"fore_name": "Gabriel",
+"affiliations": [
+"Department of Hematology, Transplant and Cellular Immunotherapy Program, Institut Paoli-Calmettes Aix-Marseille University Marseille France."
+]
+},
+{
+"last_name": "Le Bras",
+"fore_name": "Fabien",
+"affiliations": [
+"Department of Hematology Hôpital Henri Mondor, AP-HP Créteil France."
+]
+},
+{
+"last_name": "Gros",
+"fore_name": "François-Xavier",
+"affiliations": [
+"Department of Hematology University Hospital of Bordeaux Bordeaux France."
+]
+},
+{
+"last_name": "Castilla-Llorente",
+"fore_name": "Cristina",
+"affiliations": [
+"Department of Hematology Gustave Roussy Cancer Campus Villejuif France."
+]
+},
+{
+"last_name": "Tessoulin",
+"fore_name": "Benoit",
+"affiliations": [
+"Department of Hematology University Hospital of Nantes Nantes France."
+]
+},
+{
+"last_name": "Guffroy",
+"fore_name": "Blandine",
+"affiliations": [
+"Department of Hematology Institut de Cancérologie Strasbourg Europe Strasbourg France."
+]
+},
+{
+"last_name": "Campidelli",
+"fore_name": "Arnaud",
+"affiliations": [
+"Department of Hematology CHRU de Nancy, CNRS UMR 7365 Nancy France."
+]
+},
+{
+"last_name": "Rossi",
+"fore_name": "Cédric",
+"affiliations": [
+"Department of Hematology University Hospital François Mitterrand, INSERM UMR 1231 Dijon France."
+]
+},
+{
+"last_name": "Haméon",
+"fore_name": "Clémence",
+"affiliations": [
+"Department of Hematology and Cell Therapy, Clinical Investigation Centre, INSERM U1415 University of Tours Tours France."
+]
+},
+{
+"last_name": "Bay",
+"fore_name": "Jacques-Olivier",
+"affiliations": [
+"Department of Hematology University Hospital of Clermont-Ferrand Clermont-Ferrand France."
+]
+},
+{
+"last_name": "Abraham",
+"fore_name": "Julie",
+"affiliations": [
+"Department of Hematology University Hospital of Limoges Limoges France."
+]
+},
+{
+"last_name": "Joris",
+"fore_name": "Magalie",
+"affiliations": [
+"Department of Hematology University Hospital of Amiens Amiens France."
+]
+},
+{
+"last_name": "Jardin",
+"fore_name": "Fabrice",
+"affiliations": [
+"Department of Hematology Centre Henri Becquerel Rouen France."
+]
+},
+{
+"last_name": "Mohty",
+"fore_name": "Mohamad",
+"affiliations": [
+"Department of Clinical Hematology and Cellular Therapy, Hôpital Saint-Antoine, AP-HP Sorbonne University Paris France."
+]
+},
+{
+"last_name": "Guidez",
+"fore_name": "Stéphanie",
+"affiliations": [
+"Department of Hematology CIC 1082, INSERM U1313, University Hospital of Poitiers Poitiers France."
+]
+},
+{
+"last_name": "Loschi",
+"fore_name": "Michael",
+"affiliations": [
+"Department of Hematology University Hospital of Nice Nice France."
+]
+},
+{
+"last_name": "Carras",
+"fore_name": "Sylvain",
+"affiliations": [
+"Institute for Advanced Biosciences, INSERM U1209, CNRS UMR 5309 University Hospital of Grenoble, University Grenoble Alpes La Tronche France."
+]
+},
+{
+"last_name": "Choquet",
+"fore_name": "Sylvain",
+"affiliations": [
+"Department of Hematology, Hôpital de la Pitié-Salpêtrière, AP-HP Sorbonne Université Paris France."
+]
+},
+{
+"last_name": "Decroocq",
+"fore_name": "Justine",
+"affiliations": [
+"Department of Clinical Hematology, Cochin Hospital, AP-HP Université Paris Cité Paris France."
+]
+},
+{
+"last_name": "Damaj",
+"fore_name": "Gandhi",
+"affiliations": [
+"Department of Hematology University Hospital of Caen Caen France."
+]
+},
+{
+"last_name": "Hermine",
+"fore_name": "Olivier",
+"affiliations": [
+"Imagine Institute, INSERM UMR 1163 Université Paris Cité, Hôpital Necker, AP-HP Paris France."
+]
+},
+{
+"last_name": "Chauchet",
+"fore_name": "Adrien",
+"affiliations": [
+"Department of Hematology University Hospital of Besançon Besançon France."
+]
+},
+{
+"last_name": "Schmidt-Tanguy",
+"fore_name": "Aline",
+"affiliations": [
+"Department of Hematology University Hospital of Angers, CRCINA INSERM, University of Nantes, University of Angers Angers France."
+]
+},
+{
+"last_name": "Herbreteau",
+"fore_name": "Laura",
+"affiliations": [
+"Department of Hematology University Hospital of Brest Brest France."
+]
+},
+{
+"last_name": "Lamure",
+"fore_name": "Sylvain",
+"affiliations": [
+"Department of Medical Oncology Centre Léon Bérard, UNICANCER Lyon France."
+]
+},
+{
+"last_name": "Malfuson",
+"fore_name": "Jean-Valère",
+"affiliations": [
+"Department of Hematology HIA Percy Clamart France."
+]
+},
+{
+"last_name": "Fouillet",
+"fore_name": "Ludovic",
+"affiliations": [
+"Department of Hematology and Cellular Therapy Institut de Cancérologie et d'Hématologie Universitaire de Saint-Étienne (I.CHU.SE) Saint-Étienne France."
+]
+},
+{
+"last_name": "Le Gouill",
+"fore_name": "Steven",
+"affiliations": [
+"Department of Hematology Institut Curie Paris France."
+]
+},
+{
+"last_name": "Duléry",
+"fore_name": "Rémy",
+"affiliations": [
+"Department of Clinical Hematology and Cellular Therapy, Hôpital Saint-Antoine, AP-HP Sorbonne University Paris France.",
+"Department of Medical Oncology Dana-Farber Cancer Institute, Harvard Medical School Boston Massachusetts United States of America."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno",
+"bio"
+],
+"got": "2026-12-24",
+"sources": [
+"PubMed"
+],
+"fr": "Une étude du registre DESCAR-T montre que les lignes de pontage supplémentaires n'améliorent pas l'efficacité de l'axi-cel dans les LBCL.",
+"fr_long": "Les patients atteints de lymphome à grandes cellules B reçoivent parfois des traitements de pontage avant la perfusion de cellules CAR-T par axi-cel. L'équipe a analysé les données du registre français LYSA pour évaluer l'impact de ces thérapies additionnelles. Les résultats indiquent que multiplier les lignes de pontage n'améliore pas le pronostic des patients. Ces conclusions aident à optimiser la prise en charge pré-thérapeutique."
+},
+{
+"identifiers": {
+"pmid": "43234680",
+"doi": "10.1016/j.eururo.2026.11.021"
+},
+"title": "2026 Updated EAU Guidelines on the Use of Adjuvant Immune Checkpoint Inhibitor Combination Therapy for Renal Cell Carcinoma.",
+"abstract": "In 2024, the European Association of Urology Renal Cell Carcinoma (RCC) Guidelines panel issued a strong recommendation for adjuvant pembrolizumab in patients with resected clear cell RCC (ccRCC) who met the KEYNOTE-564 criteria, following the achievement of statistical significance for overall survival (OS). In the LITESPARK-022 trial, the addition of belzutifan to pembrolizumab in a similar adjuvant setting led to significantly improved disease-free survival (DFS) compared with pembrolizumab plus placebo. OS was immature at interim analysis. This resulted in a weak recommendation for the combination of adjuvant pembrolizumab plus belzutifan in patients with resected ccRCC who met the LITESPARK-022 criteria. A second recent study (RAMPART) explored adjuvant durvalumab (D) plus tremelimumab (T) versus D alone or observation in a similar population, which also included patients with non-ccRCC. The combination, but not the monotherapy, significantly improved DFS compared with active monitoring. OS was immature. This study was terminated early and was underpowered. The D-alone arm appeared to have outcomes similar to those of the combination in the clear cell subgroup. The population with non-ccRCC was significantly underpowered. Based on lower significance levels, mixed patient populations, and existing alternatives, the panel reached a consensus not to recommend the use of adjuvant D + T. PATIENT SUMMARY: Treatment with pembrolizumab, an immune checkpoint inhibitor, and belzut",
+"journal": {
+"iso_abbreviation": "Eur Urol",
+"title": "European urology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "23"
+},
+"authors": [
+{
+"last_name": "Bedke",
+"fore_name": "Jens",
+"affiliations": [
+"Department of Urology and Transplantation Surgery & Eva Mayr-Stihl Cancer Center, Klinikum Stuttgart, Stuttgart, Germany."
+]
+},
+{
+"last_name": "Ghanem",
+"fore_name": "Yasmin Abu",
+"affiliations": [
+"Guy's and St Thomas' Hospital, Guy's and St Thomas' NHS Foundation Trust, London, UK."
+]
+},
+{
+"last_name": "Akdağcık",
+"fore_name": "Zeynep",
+"affiliations": [
+"Department of Urology, Dr. Abdurrahman Yurtaslan Ankara Oncology Training and Research Hospital, Ankara, Turkey."
+]
+},
+{
+"last_name": "Bonn",
+"fore_name": "Stephanie",
+"affiliations": [
+"Department of Medicine Huddinge, Karolinska Institutet, Stockholm, Sweden."
+]
+},
+{
+"last_name": "Campi",
+"fore_name": "Riccardo",
+"affiliations": [
+"Unit of Urology and Renal Transplantation, Oncology Department, Careggi University Hospital, Florence, Italy; Department of Experimental and Clinical Medicine, University of Florence, Florence, Italy; Department of Urology, Comprehensive Cancer Center, Medical University of Vienna, Vienna, Austria."
+]
+},
+{
+"last_name": "Capitanio",
+"fore_name": "Umberto",
+"affiliations": [
+"Department of Urology, San Raffaele Scientific Institute, Milan, Italy; Division of Experimental Oncology/Unit of Urology, Urological Research Institute, IRCCS San Raffaele Hospital, Milan, Italy."
+]
+},
+{
+"last_name": "Cheriyan",
+"fore_name": "Abhilash",
+"affiliations": [
+"Department of Urology, Aberdeen Royal Infirmary, Aberdeen, UK."
+]
+},
+{
+"last_name": "Colecchia",
+"fore_name": "Maurizio",
+"affiliations": [
+"Department of Pathology, Vita-Salute San Raffaele University, Milan, Italy; Pathology Unit, IRCCS San Raffaele Hospital, Milan, Italy."
+]
+},
+{
+"last_name": "Dabestani",
+"fore_name": "Saeed",
+"affiliations": [
+"Department of Translational Medicine, Division of Urological Cancers, Lund University, Malmö, Sweden."
+]
+},
+{
+"last_name": "Hora",
+"fore_name": "Milan",
+"affiliations": [
+"Department of Urology, University Hospital Pilsen, Pilsen, Czechia; Faculty of Medicine in Pilsen, Charles University, Pilsen, Czechia."
+]
+},
+{
+"last_name": "Klatt",
+"fore_name": "Tobias",
+"affiliations": [
+"Department of Urology, Städtisches Klinikum Braunschweig, Braunschweig, Germany; Faculty of Health Sciences Brandenburg, Brandenburg Medical School Theodor Fontane, Brandenburg, Germany."
+]
+},
+{
+"last_name": "Kuusk",
+"fore_name": "Teele",
+"affiliations": [
+"Department of Urology, St James's University Hospital, Leeds, UK."
+]
+},
+{
+"last_name": "Lund",
+"fore_name": "Lars",
+"affiliations": [
+"Department of Urology, Odense University Hospital, Odense, Denmark; Department of Clinical Research, University of Southern Denmark, Odense, Denmark."
+]
+},
+{
+"last_name": "Marconi",
+"fore_name": "Lorenzo",
+"affiliations": [
+"Department of Urology and Renal Transplantation, Unidade Local de Saúde de Coimbra, Coimbra, Portugal; Faculty of Medicine, University of Coimbra, Coimbra, Portugal."
+]
+},
+{
+"last_name": "Moch",
+"fore_name": "Holger",
+"affiliations": [
+"Department of Pathology and Molecular Pathology, University Hospital Zurich, Zurich, Switzerland; Faculty of Medicine, University of Zurich, Zurich, Switzerland."
+]
+},
+{
+"last_name": "Palumbo",
+"fore_name": "Carlotta",
+"affiliations": [
+"Division of Urology, Department of Translational Medicine, University of Eastern Piedmont, Novara, Italy; Maggiore della Carità Hospital, Novara, Italy."
+]
+},
+{
+"last_name": "Pignot",
+"fore_name": "Geraldine",
+"affiliations": [
+"Department of Surgical Oncology, Institut Paoli-Calmettes (IPC), Marseille, France."
+]
+},
+{
+"last_name": "Powles",
+"fore_name": "Thomas",
+"affiliations": [
+"Royal Free NHS Trust, London, UK; Barts Cancer Institute, Queen Mary University of London, London, UK."
+]
+},
+{
+"last_name": "Suárez",
+"fore_name": "Cristina",
+"affiliations": [
+"Medical Oncology, Vall d'Hebron Institute of Oncology (VHIO), Hospital Universitari Vall d'Hebron, Vall d'Hebron Barcelona Hospital Campus, Barcelona, Spain."
+]
+},
+{
+"last_name": "Schouten",
+"fore_name": "Natasha",
+"affiliations": [
+"European Association of Urology, Arnhem, Netherlands."
+]
+},
+{
+"last_name": "Tran",
+"fore_name": "Maxine",
+"affiliations": [
+"Division of Surgery and Interventional Sciences, University College London, London, UK; Department of Urology, Addenbrooke's Hospital, Cambridge University Hospitals, Cambridge, UK."
+]
+},
+{
+"last_name": "Woodward",
+"fore_name": "Rose",
+"affiliations": [
+"Action Kidney Cancer, Manchester, UK."
+]
+},
+{
+"last_name": "Zondervan",
+"fore_name": "Patricia",
+"affiliations": [
+"Department of Urology, Amsterdam University Medical Centers, Amsterdam, Netherlands; Imaging and Biomarkers, Cancer Center Amsterdam, Amsterdam, Netherlands."
+]
+},
+{
+"last_name": "Bex",
+"fore_name": "Axel",
+"affiliations": [
+"Department of Urology, Amsterdam University Medical Centers, Amsterdam, Netherlands; Division of Surgery and Interventional Sciences, University College London, London, UK; Department of Urology, The Netherlands Cancer Institute, Antoni van Leeuwenhoek Hospital, Amsterdam, Netherlands. Electronic address: a.bex@amsterdamumc.nl."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-24",
+"sources": [
+"PubMed"
+],
+"fr": "L'EAU met à jour ses recommandations sur les immunothérapies adjuvantes combinées dans le cancer du rein.",
+"fr_long": "En 2024, l'Association européenne d'urologie recommandait déjà le pembrolizumab adjuvant après résection d'un cancer du rein à cellules claires. Récemment, l'essai LITESPARK-022 a démontré un meilleur bénéfice en survie sans progression en associant le belzutifan au pembrolizumab. Suite à ces données, un panel d'experts a actualisé les lignes directrices pour intégrer cette association. Cette mise à jour offre de nouvelles options thérapeutiques en phase adjuvante."
+},
+{
+"identifiers": {
+"pmid": "43233889",
+"doi": "10.1016/j.ejca.2026.118239"
+},
+"title": "Radiotherapy-Durvalumab without prophylactic neck irradiation in squamous cell carcinoma of the head and neck: Results from the REWRITe-GORTEC 2018-02 study.",
+"abstract": "The multicenter, single-arm, phase II REWRITe-GORTEC 2018-02 trial evaluated regional nodal control in frail patients with squamous cell carcinoma of the head and neck (SCCHN) treated with durvalumab and radiotherapy (RT) restricted to the primary tumor and adjacent nodal areas, omitting prophylactic irradiation of N0 neck regions. Frail patients ineligible for concurrent chemoradiotherapy due to age, performance status, or comorbidities were enrolled with T1-T4, N0-N2b (non-palpable) SCCHN. RT delivered 69.96 Gy to the primary tumor and involved nodes, and 52.8 Gy to the immediately adjacent nodal level. Concomitant durvalumab was administered during RT and continued as maintenance for 6 months. The primary endpoint was 1-year regional nodal control in the unirradiated neck, analyzed using a competing-risk methodology. Fifty-seven patients were included. The 1-year regional nodal control rate in the unirradiated neck was 96.5% (95% CI: 89.0-99.4%), with two isolated nodal recurrences. Most failures occurred at the primary tumor site (n = 17). The 1- and 2-year overall survival rates were 70% and 61%, respectively. Concomitant durvalumab (three cycles) was completed by 46 patients (80%), and 29 patients (51%) completed the 6-month maintenance phase. While RT-related toxicity was limited, significant immune-related adverse events occurred, including three grade 5 events (two related to durvalumab alone, one to the concurrent RT-durvalumab combination). Omitting prophylactic ne",
+"journal": {
+"iso_abbreviation": "Eur J Cancer",
+"title": "European journal of cancer (Oxford, England : 1990)"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "19"
+},
+"authors": [
+{
+"last_name": "Castelli",
+"fore_name": "Joel",
+"affiliations": [
+"Univ Rennes, CLCC Eugène Marquis, Inserm, LTSI - UMR 1099, Rennes 35000, France. Electronic address: j.castelli@rennes.unicancer.fr."
+]
+},
+{
+"last_name": "Sun",
+"fore_name": "Xu Shan",
+"affiliations": [
+"Radiotherapy Department Hôpital Nord Franche-Comté, Montbéliard and Besançon, Montbéliard, France."
+]
+},
+{
+"last_name": "Neveu",
+"fore_name": "Estelle",
+"affiliations": [
+"Direction de la recherche clinique, Centre Eugene Marquis, Rennes, France."
+]
+},
+{
+"last_name": "Van Nguyen",
+"fore_name": "Thong",
+"affiliations": [
+"Radiotherapy Department Gustave-Roussy Institute, Villejuif, France."
+]
+},
+{
+"last_name": "Tao",
+"fore_name": "Yungan",
+"affiliations": [
+"Radiotherapy Department Gustave-Roussy Institute, Villejuif, France."
+]
+},
+{
+"last_name": "Martin",
+"fore_name": "Laurent",
+"affiliations": [
+"Radiotherapy Department Clinique des Ormeaux, Le Havre, France."
+]
+},
+{
+"last_name": "Schick",
+"fore_name": "Ulrike",
+"affiliations": [
+"Radiotherapy Department, centre hospitalier régional universitaire de Brest, 5, avenue Foch, Brest 29200, France."
+]
+},
+{
+"last_name": "Sire",
+"fore_name": "Christian",
+"affiliations": [
+"Radiotherapy Department Centre Hospitalier de Bretagne Sud, Lorient, France."
+]
+},
+{
+"last_name": "Leroy",
+"fore_name": "Thomas",
+"affiliations": [
+"Radiotherapy Department, centre de cancérologie les Dentellières, Valenciennes, France."
+]
+},
+{
+"last_name": "Vulquin",
+"fore_name": "Noemie",
+"affiliations": [
+"Radiotherapy Department Centre Georges Francois Leclerc, Radiation Oncology, Dijon, France."
+]
+},
+{
+"last_name": "Calderon",
+"fore_name": "Benoit",
+"affiliations": [
+"Département de radiothérapie, Sainte-Catherine Institut du cancer Avignon-Provence, Avignon, France."
+]
+},
+{
+"last_name": "Thariat",
+"fore_name": "Juliette",
+"affiliations": [
+"Laboratoire de physique corpusculaire UMR6534 IN2P3/ENSICAEN, Université de Caen, Normandie, France; Department of Radiation Oncology, Université~ de Caen, Laboratoire de physique corpusculaire UMR6534 IN2P3/ENSICAEN, Normandy, France."
+]
+},
+{
+"last_name": "Guihard",
+"fore_name": "Sébastien",
+"affiliations": [
+"Department of Radiation Oncology, Centre Paul Strauss, Strasbourg 67200, France."
+]
+},
+{
+"last_name": "Liem",
+"fore_name": "Xavier",
+"affiliations": [
+"Department of Radiotherapy and Brachytherapy, Oscar Lambret Center, Lille, France."
+]
+},
+{
+"last_name": "Arsene",
+"fore_name": "Olivier",
+"affiliations": [
+"Radiotherapy, Centre Hospitalier Simone Veil de Blois, Blois, France."
+]
+},
+{
+"last_name": "Gherga",
+"fore_name": "Elisabata",
+"affiliations": [
+"Radiotherapy Department Hôpital Nord Franche-Comté, Montbéliard and Besançon, Montbéliard, France."
+]
+},
+{
+"last_name": "Sinigaglia",
+"fore_name": "Laura",
+"affiliations": [
+"Clinical Research, GORTEC, Tours, France."
+]
+},
+{
+"last_name": "Maingon",
+"fore_name": "Philippe",
+"affiliations": [
+"APHP.Sorbonne University, GHU La Pitié Salpêtrière, Sorbonne University, Paris, France."
+]
+},
+{
+"last_name": "Campillo-Gimenez",
+"fore_name": "Boris",
+"affiliations": [
+"Univ Rennes, CLCC Eugène Marquis, Inserm, LTSI - UMR 1099, Rennes 35000, France."
+]
+},
+{
+"last_name": "Bourhis",
+"fore_name": "Jean",
+"affiliations": [
+"Radiation Oncology, Lausanne University Hospital, Switzerland and GORTEC Radiotherapy Oncology Group for Head and Neck, 4b av E. Zola 37000, Tours, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-24",
+"sources": [
+"PubMed"
+],
+"fr": "Évaluation du contrôle ganglionnaire régional par radiothérapie associée au durvalumab sans irradiation cervicale prophylactique chez des patients fragiles atteints de carcinome épidermoïde de la tête et du cou.",
+"fr_long": "L'essai clinique de phase II REWRITe-GORTEC 2018-02 a inclus des patients fragiles non éligibles à une chimioradiothérapie concomitante. Les chercheurs ont administré une radiothérapie ciblée sur la tumeur primaire et les aires ganglionnaires impliquées, combinée au durvalumab en concomitance puis en maintenance. L'objectif était d'évaluer l'efficacité de cette stratégie tout en épargnant les régions cervicales saines. Les résultats de cette approche thérapeutique innovante précisent le contrôle régional chez ces patients."
+},
+{
+"identifiers": {
+"pmid": "43165230",
+"doi": "10.1093/jleuko/qiag148"
+},
+"title": "Immunosuppression beyond sepsis: associations between mHLA-DR, lymphopenia, myeloid-derived suppressor cells, indoleamine 2,3-dioxygenase activity, and arginine and outcomes of nonseptic critical illness.",
+"abstract": "In critically ill patients admitted for nonseptic conditions, the immunological drivers of poor outcome remain unclear. We investigated whether immune alterations classically described in patients without sepsis and associated with infections acquired in the intensive care unit (ICU) and organ dysfunction also predict these outcomes in patients without sepsis. Using a post hoc analysis of the Immuno Nutrition by L-Citrulline for Critically Ill Patients (Immunocitre) randomized clinical trial, focusing on patients who underwent invasive ventilation without sepsis or septic shock at admission, we evaluated the early temporal dynamics of immune parameters during the first week of ICU stay. Failure to resolve lymphopenia and decreased monocytic HLA-DR expression were associated with ICU-acquired infections. In addition, persistent lymphopenia at day 7 and elevated indoleamine 2,3-dioxygenase activity at days 3 and 7 were associated with persistent organ dysfunction. These findings suggest that immunoparalysis extends beyond sepsis or trauma and represents a broader critical illness-associated immune dysfunction with potential implications for risk stratification.",
+"journal": {
+"iso_abbreviation": "J Leukoc Biol",
+"title": "Journal of leukocyte biology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "02"
+},
+"authors": [
+{
+"last_name": "Belicard",
+"fore_name": "Félicie",
+"affiliations": [
+"UMR 1236, Université de Rennes, INSERM, Établissement Français du Sang, Équipe Labellisée Ligue contre le cancer, 35043 Rennes, France.",
+"Medical Intensive Care Unit, Pontchaillou University Hospital, 2 rue Henri Le Guilloux, Rennes 35033, France."
+]
+},
+{
+"last_name": "Maamar",
+"fore_name": "Adel",
+"affiliations": [
+"Medical Intensive Care Unit, Pontchaillou University Hospital, 2 rue Henri Le Guilloux, Rennes 35033, France."
+]
+},
+{
+"last_name": "Grégoire",
+"fore_name": "Murielle",
+"affiliations": [
+"UMR 1236, Université de Rennes, INSERM, Établissement Français du Sang, Équipe Labellisée Ligue contre le cancer, 35043 Rennes, France."
+]
+},
+{
+"last_name": "Lesouhaitier",
+"fore_name": "Mathieu",
+"affiliations": [
+"UMR 1236, Université de Rennes, INSERM, Établissement Français du Sang, Équipe Labellisée Ligue contre le cancer, 35043 Rennes, France.",
+"Medical Intensive Care Unit, Pontchaillou University Hospital, 2 rue Henri Le Guilloux, Rennes 35033, France."
+]
+},
+{
+"last_name": "Moreau",
+"fore_name": "Caroline",
+"affiliations": [
+"Biochemistry and Molecular Biology Department, Rennes University Hospital, 2 rue Henri le Guilloux, Rennes 35000, France."
+]
+},
+{
+"last_name": "Tarte",
+"fore_name": "Karin",
+"affiliations": [
+"UMR 1236, Université de Rennes, INSERM, Établissement Français du Sang, Équipe Labellisée Ligue contre le cancer, 35043 Rennes, France."
+]
+},
+{
+"last_name": "Tadié",
+"fore_name": "Jean-Marc",
+"affiliations": [
+"UMR 1236, Université de Rennes, INSERM, Établissement Français du Sang, Équipe Labellisée Ligue contre le cancer, 35043 Rennes, France.",
+"Medical Intensive Care Unit, Pontchaillou University Hospital, 2 rue Henri Le Guilloux, Rennes 35033, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-24",
+"sources": [
+"PubMed"
+],
+"fr": "Analyse des marqueurs immunologiques et de leurs associations avec les devenirs cliniques chez des patients de réanimation non septiques.",
+"fr_long": "Les mécanismes immunitaires responsables des mauvais pronostics chez les patients gravement malades non septiques restent mal compris. Une analyse post-hoc de l'essai clinique randomisé Immunocitre a examiné la dynamique temporelle précoce de plusieurs paramètres immunitaires durant la première semaine en soins intensifs. L'équipe a mesuré des altérations telles que le mHLA-DR, la lymphopénie et l'activité de l'indoleamine 2,3-dioxygénase. L'étude montre comment ces altérations immunitaires prédisent les complications en l'absence de sepsis."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1093/ckj/sfag445",
+"openalex": "W7253986583"
+},
+"title": "Ten non-pharmacological tips to Maintain Long-Term Health After Kidney Transplantation",
+"abstract": "Kidney transplant (KT) is the preferred kidney replacement therapy (KRT) for suitable patients with kidney failure because it is associated with improved survival and quality of life. As long-term survival after KT has improved and increasingly approaches that of the general population, late allograft dysfunction and failure, often occurring 10 years or more after transplantation, have become increasingly recognized. At the same time, the older age of transplant recipients and prolonged exposure to immunosuppression increase the importance of preventing and managing cardiovascular, metabolic, infectious, and malignant complications, making nutritional care and healthy lifestyle interventions increasingly relevant to long-term outcomes. By combining current evidence with practical recommendations this review summarizes ten practical non-pharmacological tips to support long-term health after KT. Besides adherence to immunosuppressive therapy, they support the adoption of healthy dietary patterns, recognition of clinically relevant food–to-drug interactions, food safety practices, individualized management of electrolyte intake, hydration, and protein intake, prevention and management of obesity and diabetes, promotion of regular physical activity, and avoidance of harmful environmental exposures. The tips are framed within a patient-centered approach that recognizes the need to tailor nutritional advice according to patients’ preferences, graft function, follow-up after transpl",
+"journal": {
+"iso_abbreviation": "Clinical Kidney Journal",
+"title": "Clinical Kidney Journal"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "22"
+},
+"authors": [
+{
+"last_name": "Sabatino",
+"fore_name": "Alice",
+"affiliations": [
+"ME Hälsoprofessioner, Sektion Klinisk nutrition Vuxen, Tema Kvinnohälsa och Hälsoprofessioner, Karolinska Universitetssjukhuset, Sweden",
+"Renal Research Novum, Renal Medicine; Department of Clinical Science, Intervention and Technology (CLINTEC), Karolinska Institutet, Sweden"
+]
+},
+{
+"last_name": "Cupisti",
+"fore_name": "Adamasco",
+"affiliations": [
+"Department of Clinical and Experimental Medicine, University of Pisa, Italy"
+]
+},
+{
+"last_name": "Demir",
+"fore_name": "Erol",
+"affiliations": [
+"Division of Nephrology, Department of Internal Medicine, Okan University School of Medicine , Istanbul, Türkiye",
+"Transplant Immunology Research Center of Excellence TIREX, Koç University School of Medicine , Istanbul, Türkiye"
+]
+},
+{
+"last_name": "D’Alessandro",
+"fore_name": "Claudia",
+"affiliations": [
+"Department of Clinical and Experimental Medicine, University of Pisa, Italy"
+]
+},
+{
+"last_name": "Dedinská",
+"fore_name": "Ivana",
+"affiliations": [
+"Transplant-Nephrology Department, Nemocnica, University Hospital Martin, Slovakia"
+]
+},
+{
+"last_name": "Fleig",
+"fore_name": "Susanne V.",
+"affiliations": [
+"Rheumatology and Immunology (Medical Clinic II), medical faculty RWTH Aachen, Germany; Center of Excellence in Nephrology, University Hospitals Aachen Department of Nephrology and Hypertension, , Cologne, Dusseldorf ,"
+]
+},
+{
+"last_name": "Nagy",
+"fore_name": "Eman",
+"affiliations": [
+"Mansoura Nephrology and Dialysis Unit, Internal Medicine Department, Faculty of Medicine, Mansoura University , Mansoura, Egypt"
+]
+},
+{
+"last_name": "Davenport",
+"fore_name": "Andrew",
+"affiliations": [
+"UCL Centre for Kidney & Bladder Health. Royal Free Hospital. University College London, UK"
+]
+},
+{
+"last_name": "Piccoli",
+"fore_name": "Giorgina Barbara",
+"affiliations": [
+"Nephrologie, Centre Hospitalier Le Mans , Le Mans, France"
+]
+},
+{
+"last_name": "Gandolfini",
+"fore_name": "Ilaria",
+"affiliations": [
+"Nephrology Unit, University-Hospital of Parma , Parma, Italy"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-24",
+"sources": [
+"OpenAlex"
+],
+"fr": "Dix conseils non pharmacologiques pour préserver la santé à long terme après une transplantation rénale.",
+"fr_long": "La transplantation rénale améliore la survie et la qualité de vie des patients en insuffisance rénale. Cependant, le vieillissement des receveurs et l'immunosuppression prolongée augmentent le risque de complications cardiovasculaires, métaboliques et infectieuses. Les auteurs rappellent que la prévention des dysfonctions tardives du greffon nécessite des interventions ciblées sur le mode de vie. Dix conseils pratiques sont ainsi proposés pour optimiser les soins nutritionnels et le suivi à long terme."
+},
+{
+"identifiers": {
+"pmid": "43226282",
+"doi": "10.1128/spectrum.00152-26",
+"openalex": "W7253955306"
+},
+"title": "Commercial serological assays as reliable surrogates for neutralization in monitoring RSV vaccine responses in immunocompromised patients",
+"abstract": "RSV vaccines have demonstrated excellent efficacy in the elderly, both in randomized clinical trials and in real-world effectiveness studies. However, their protective effect appears reduced in immunocompromised individuals, particularly in patients who have undergone hematopoietic stem cell transplantation (HSCT), who are at especially high risk for severe RSV disease. In clinical trials, antibody responses to RSV vaccines have been assessed mainly using seroneutralization assays. While these assays provide valuable information on neutralizing humoral immunity, they are time-consuming, require specific infrastructure, and are therefore unlikely to become available and affordable in clinical practice. Reliable, standardized serological tools are needed to evaluate the immunogenicity of vaccines in an immunocompromised population. The objective of the study was to compare commercial RSV PreF serological assays against a reference neutralizing antibody assay at baseline and day 28 in RSVPreF-vaccinated immunocompromised individuals. A total of 110 serum samples were collected from 55 adult HSCT recipients before and 28 days after RSV PreF vaccination. All samples were analyzed using two commercial RSV PreF-specific IgG assays, and 103 of them were additionally analyzed using a reference neutralizing antibody assay. The two ELISA assays (A and B) demonstrated a strong correlation (Spearman rAB = 0.91, P < 0.0001). However, Bland-Altman analysis revealed a substantial mean bias o",
+"journal": {
+"iso_abbreviation": "Microbiology Spectrum",
+"title": "Microbiology Spectrum"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "22"
+},
+"authors": [
+{
+"last_name": "Softic",
+"fore_name": "Laurent",
+"affiliations": [
+"Department of Virology, Hôpital Henri Mondor, AP-HP, Université Paris-Est, Créteil, France",
+"Team \"Viruses, Hepatology, Cancer\", Institut Mondor, INSERM U955, Université Paris-Est, Créteil, France"
+]
+},
+{
+"last_name": "Munoz",
+"fore_name": "Théotime",
+"affiliations": [
+"Department of Virology, Hôpital Henri Mondor, AP-HP, Université Paris-Est, Créteil, France"
+]
+},
+{
+"last_name": "Caillault",
+"fore_name": "Amandine",
+"affiliations": [
+"Department of Virology, Hôpital Henri Mondor, AP-HP, Université Paris-Est, Créteil, France",
+"Team \"Viruses, Hepatology, Cancer\", Institut Mondor, INSERM U955, Université Paris-Est, Créteil, France"
+]
+},
+{
+"last_name": "Soocheta",
+"fore_name": "Karishma",
+"affiliations": [
+"Department of Virology, Hôpital Henri Mondor, AP-HP, Université Paris-Est, Créteil, France",
+"Team \"Viruses, Hepatology, Cancer\", Institut Mondor, INSERM U955, Université Paris-Est, Créteil, France"
+]
+},
+{
+"last_name": "Goff",
+"fore_name": "Marie Le",
+"affiliations": [
+"Intensive Care Unit, Centre Hospitalier Universitaire Henri Mondor, Assistance Publique-Hôpitaux de Paris, Créteil, France",
+"Team \"Viruses, Hepatology, Cancer\", Institut Mondor, INSERM U955, Université Paris-Est, Créteil, France"
+]
+},
+{
+"last_name": "Daumerie",
+"fore_name": "Pauline",
+"affiliations": [
+"Team \"Viruses, Hepatology, Cancer\", Institut Mondor, INSERM U955, Université Paris-Est, Créteil, France"
+]
+},
+{
+"last_name": "Soulier",
+"fore_name": "Alexandre",
+"affiliations": [
+"Department of Virology, Hôpital Henri Mondor, AP-HP, Université Paris-Est, Créteil, France",
+"Team \"Viruses, Hepatology, Cancer\", Institut Mondor, INSERM U955, Université Paris-Est, Créteil, France"
+]
+},
+{
+"last_name": "Ader",
+"fore_name": "Mohamed",
+"affiliations": [
+"Department of Virology, Hôpital Henri Mondor, AP-HP, Université Paris-Est, Créteil, France"
+]
+},
+{
+"last_name": "Robin",
+"fore_name": "Christine",
+"affiliations": [
+"Hematology Department, Henri Mondor Hospital, Assistance Publique-Hôpitaux de Paris, RedGene Federation, Créteil, France"
+]
+},
+{
+"last_name": "Redjoul",
+"fore_name": "Rabah",
+"affiliations": [
+"Hematology Department, Henri Mondor Hospital, Assistance Publique-Hôpitaux de Paris, RedGene Federation, Créteil, France"
+]
+},
+{
+"last_name": "Cabanne",
+"fore_name": "Ludovic",
+"affiliations": [
+"Hematology Department, Henri Mondor Hospital, Assistance Publique-Hôpitaux de Paris, RedGene Federation, Créteil, France"
+]
+},
+{
+"last_name": "Prost",
+"fore_name": "Nicolas de",
+"affiliations": [
+"Intensive Care Unit, Centre Hospitalier Universitaire Henri Mondor, Assistance Publique-Hôpitaux de Paris, Créteil, France",
+"Team \"Viruses, Hepatology, Cancer\", Institut Mondor, INSERM U955, Université Paris-Est, Créteil, France"
+]
+},
+{
+"last_name": "Pawlotsky",
+"fore_name": "Jean–Michel",
+"affiliations": [
+"Department of Virology, Hôpital Henri Mondor, AP-HP, Université Paris-Est, Créteil, France",
+"Team \"Viruses, Hepatology, Cancer\", Institut Mondor, INSERM U955, Université Paris-Est, Créteil, France"
+]
+},
+{
+"last_name": "Maury",
+"fore_name": "Sébastien",
+"affiliations": [
+"Hematology Department, Henri Mondor Hospital, Assistance Publique-Hôpitaux de Paris, RedGene Federation, Créteil, France"
+]
+},
+{
+"last_name": "Fourati",
+"fore_name": "Slim",
+"affiliations": [
+"Department of Virology, Hôpital Henri Mondor, AP-HP, Université Paris-Est, Créteil, France",
+"Team \"Viruses, Hepatology, Cancer\", Institut Mondor, INSERM U955, Université Paris-Est, Créteil, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"bio"
+],
+"got": "2026-12-24",
+"sources": [
+"OpenAlex"
+],
+"fr": "Validation de tests sérologiques commerciaux comme substituts de la neutralisation pour suivre la réponse vaccinale anti-VRS chez les immunodéprimés.",
+"fr_long": "Les vaccins contre le virus respiratoire syncytial offrent une bonne efficacité chez les personnes âgées mais leur protection est réduite chez les sujets immunodéprimés post-greffe de cellules souches hématopoïétiques. Les essais cliniques utilisent généralement des tests de séroneutralisation complexes et lents pour mesurer les anticorps. Les chercheurs ont évalué des dosages sérologiques commerciaux alternatifs plus accessibles. Ces outils se révèlent fiables pour surveiller la réponse immunitaire chez ces patients à haut risque."
+},
+{
+"identifiers": {
+"pmid": "43226194",
+"doi": "10.1177/1098612x261519184",
+"openalex": "W7253956470"
+},
+"title": "EXPRESS: Clinical outcomes of refractory feline chronic gingivostomatitis (caudal stomatitis) treated with oromucosal recombinant feline interferon omega: a retrospective study",
+"abstract": "OBJECTIVES: This study aimed to evaluate clinical outcomes of oromucosal recombinant feline interferon-ω (rFeIFN-ω) in 41 cats with feline chronic gingivostomatitis (FCGS) refractory to dental extractions. METHODS: Medical records from 41 cats diagnosed with FCGS refractory to dental extractions and treated with oromucosal rFeIFN-ω between January 2010 and December 2025 at a single referral hospital were retrospectively reviewed. Patient characteristics (history, age, baseline viral status), baseline and follow-up clinical parameters, and treatment-related variables were statistically analysed. RESULTS: Cure, substantial improvement and moderate improvement were achieved in 12.2% (n=5/41), 24.39% (n=10/41) and 14.63% (n=6/41) of cats respectively, with a median treatment duration of 4 months (IQR: 3-8). Among the variables analysed, only lingual ulceration was significantly associated with a poorer treatment response (p = 0.0254); age, disease duration, FHV or FIV status, lesion type and severity, and prior long-acting corticosteroid use were not (p > 0.05 for all). CONCLUSIONS AND RELEVANCE: Oromucosal rFeIFN-ω represents an effective and accessible immunomodulatory option for cats with refractory FCGS, achieving clinical cure or substantial improvement in over a third of cases (36.6%). Apart from lingual ulceration, which was associated with a poorer response in this cohort, no predictor of treatment failure was identified, supporting a therapeutic trial in refractory cats ",
+"journal": {
+"iso_abbreviation": "Journal of Feline Medicine and Surgery",
+"title": "Journal of Feline Medicine and Surgery"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "22"
+},
+"authors": [
+{
+"last_name": "Catelain",
+"fore_name": "Perrine",
+"affiliations": [
+"CHV AniCura ADVETIA, Vélizy-Villacoublay, France"
+]
+},
+{
+"last_name": "Labruère",
+"fore_name": "Catherine",
+"affiliations": [
+"IMB UMR 5584, Université de Bourgogne Europe, CNRS, Dijon, France"
+]
+},
+{
+"last_name": "Hennet",
+"fore_name": "Philippe R.",
+"affiliations": [
+"CHV AniCura ADVETIA, Vélizy-Villacoublay, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"bio"
+],
+"got": "2026-12-24",
+"sources": [
+"OpenAlex"
+],
+"fr": "Évaluation rétrospective de l'efficacité de l'interféron oméga félin recombinant oromuqueux dans la gingivostomatite chronique féline réfractaire.",
+"fr_long": "La gingivostomatite chronique féline est une pathologie difficile à traiter lorsque les extractions dentaires échouent. Une étude rétrospective a analysé 41 chats atteints de cette forme réfractaire et traités par interféron oméga félin recombinant par voie oromuqueuse entre 2010 et 2025. Les données cliniques initiales et de suivi ont été analysées statistiquement pour mesurer les issues thérapeutiques. Les observations montrent l'obtention de guérisons et d'améliorations substantielles ou modérées chez une partie des animaux."
+},
 {
 "identifiers": {
 "pmid": "43226915",
@@ -270,7 +1846,8 @@
 ],
 "got": "2026-12-23",
 "sources": [
-"PubMed"
+"PubMed",
+"OpenAlex"
 ],
 "fr": "L'article évalue l'impact clinique de faibles doses de cellules CD34+ après une autogreffe de souches hématopoïétiques.",
 "fr_long": "Le seuil minimal de cellules CD34+ nécessaire après une greffe reste débattu pour les lymphomes et troubles plasmocytaires. Des centres français ont mené une étude rétrospective sur des patients recevant de faibles greffes cellulaires. L'analyse mesure la récupération hématopoïétique et les résultats cliniques précoces. Ces données permettent de mieux caractériser l'efficacité des greffes avec peu de cellules."
@@ -1162,7 +2739,9 @@
 "got": "2026-12-23",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Des mutations du gène GTF3A entraînent un déficit en TFIIIA provoquant des immunodéficiences combinées sévères chez l'humain.",
+"fr_long": "Les erreurs monogéniques de l'immunité T apportent des progrès médicaux majeurs. Des chercheurs ont identifié de rares variants du gène GTF3A chez douze patients présentant des immunodéficiences. L'analyse clinique, immunologique et génétique a permis de caractériser l'expression et la localisation de la protéine déficiente. Ces travaux améliorent la compréhension des mécanismes moléculaires des immunodéficiences précoces."
 },
 {
 "identifiers": {
@@ -1285,7 +2864,9 @@
 "got": "2026-12-23",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Mise au point et évaluation de la sécurité d'un protocole de biopsie musculaire guidée par ultrasons pour les myopathies.",
+"fr_long": "L'obtention de tissus musculaires adéquats pour le diagnostic des myopathies nécessite des techniques standardisées. Une équipe a développé un protocole de biopsie assistée par ultrasons réalisable par des rhumatologues dans différents groupes musculaires. La méthode a d'abord été optimisée sur des spécimens cadavériques avant d'être appliquée à des patients consécutifs. La sécurité et la tolérance de la procédure ont également été évaluées avec succès."
 },
 {
 "identifiers": {
@@ -1385,7 +2966,9 @@
 "got": "2026-12-23",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Étude rétrospective sur la présence d'inclusions bleu-vert dans les leucocytes périphériques chez trente et un chiens et chats.",
+"fr_long": "Des inclusions ressemblant à la lipofuscine sont parfois observées dans les neutrophiles et phagocytes d'animaux. Des chercheurs ont examiné rétrospectivement des frottis sanguins de chats et de chiens recensés entre 2021 et 2024. Les critères d'inclusion exigeaient une autofluorescence confirmant la nature de ces inclusions. Les données cliniques et de laboratoire associées ont été collectées pour résumer les affections sous-jacentes et les issues."
 },
 {
 "identifiers": {
@@ -1513,7 +3096,9 @@
 "got": "2026-12-23",
 "sources": [
 "PubMed"
-]
+],
+"fr": "Correction d'un article de consensus sur l'évaluation et la gestion du risque cardiovasculaire en cas d'hypertriglycéridémie.",
+"fr_long": "Cet article correspond à une correction officielle apportée à une publication préalable. Le document d'origine émanait de l'International Atherosclerosis Society. Il portait sur la prise en charge du risque cardiovasculaire chez les patients hypertriglycéridémiques. Le texte corrigé rétablit les informations validées par le groupe d'experts."
 },
 {
 "identifiers": {
@@ -1711,7 +3296,9 @@
 "got": "2026-12-23",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Évaluation des propriétés psychométriques de l'échelle RUDAS pour le dépistage cognitif dans la drépanocytose.",
+"fr_long": "Les troubles neurocognitifs sont fréquents mais sous-diagnostiqués chez les adultes atteints de drépanocytose. Les auteurs ont évalué les propriétés psychométriques de l'échelle RUDAS dans deux langues auprès de patients recrutés au Canada et en France. Un sous-groupe a bénéficié d'une évaluation multidisciplinaire approfondie pour poser un diagnostic clinique de référence. L'objectif était de valider des outils pratiques de dépistage cognitif adaptés à cette population."
 },
 {
 "identifiers": {
@@ -1753,7 +3340,9 @@
 "got": "2026-12-23",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Évaluation prospective du fibro-athérome à chape fine pour prévenir les futurs événements cardiovasculaires.",
+"fr_long": "Le titre de cet article annonce une perspective axée sur le fibro-athérome à chape fine. Aucun résumé textuel n'a été fourni dans les données d'entrée. Le sujet concerne l'anticipation des événements cliniques liés à cette lésion coronarienne. Les cardiologues explorent de nouvelles pistes de prévention."
 },
 {
 "identifiers": {
@@ -1831,7 +3420,9 @@
 "got": "2026-12-23",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Revue exploratoire de l'utilisation du liquide péricardique humain dans les enquêtes médico-légales post-mortem.",
+"fr_long": "Le liquide péricardique est un biofluide en contact direct avec le myocarde mais reste peu étudié en médecine légale. Une revue exploratoire a été menée selon les directives PRISMA-ScR pour évaluer la qualité des preuves de son utilisation. Les bases PubMed et Scopus ont été interrogées de leur création à juillet 2026. Les études inclues analysant ce fluide péricardique ont fait l'objet d'une analyse critique."
 },
 {
 "identifiers": {
@@ -1901,7 +3492,9 @@
 "got": "2026-12-23",
 "sources": [
 "PubMed"
-]
+],
+"fr": "La profondeur de la régression tumorale ne prédit pas nécessairement la durabilité du contrôle tumoral avec les conjugués anticorps-médicament et l'immunothérapie.",
+"fr_long": "Les combinaisons de conjugués anticorps-médicament et d'immunothérapie sont de plus en plus utilisées, mais la résistance acquise reste mal comprise. Les chercheurs ont reconstitué des données individuelles à partir de courbes de survie publiées d'essais cliniques. La résistance acquise a été estimée chez des patients ayant tiré un bénéfice clinique initial. L'étude analyse si la profondeur de la réponse conserve sa valeur pronostique habituelle dans ce contexte."
 },
 {
 "identifiers": {
@@ -3124,7 +4717,8 @@
 ],
 "got": "2026-12-23",
 "sources": [
-"PubMed"
+"PubMed",
+"OpenAlex"
 ],
 "fr": "Le registre PHOENIX analyse les réponses exceptionnelles issues de 36 comités de tumeurs moléculaires en oncologie de précision.",
 "fr_long": "Les programmes d'oncologie de précision montrent qu'une minorité de patients tire un bénéfice durable des thérapies guidées par profilage moléculaire. Le registre multicentrique international PHOENIX a recueilli des données sur des patients ayant obtenu une réponse exceptionnelle grâce à une thérapie hors AMM. Trente-centre de soins ont contribué à répertorier ces cas cliniques particuliers pour évaluer l'impact des décisions thérapeutiques. Cette initiative cherche à mieux caractériser les altérations génétiques associées à ces bénéfices majeurs."
@@ -3637,7 +5231,8 @@
 ],
 "got": "2026-12-23",
 "sources": [
-"PubMed"
+"PubMed",
+"OpenAlex"
 ],
 "fr": "Analyse de la génétique hôte et du transcriptome sanguin pour prédire l'immunité vaccinale anti-grippale chez le porc.",
 "fr_long": "Le virus de l'influenza aviaire ou porcine pose de grands risques économiques et sanitaires. L'efficacité vaccinale varie fortement selon les individus. Pour comprendre cette variabilité, 187 porcelets ont été vaccinés et suivis longitudinalement. Les auteurs ont mesuré les réponses humorales et analysé les facteurs génétiques et moléculaires associés."

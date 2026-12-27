@@ -1,7 +1,1390 @@
 {
-"generated": "2026-12-26",
+"generated": "2026-12-27",
 "erreurs": [],
 "articles": [
+{
+"identifiers": {
+"pmid": "43242702",
+"doi": "10.1002/cncr.70739"
+},
+"title": "Autologous stem cell transplantation after checkpoint inhibitor salvage in R/R classical Hodgkin lymphoma: EBMT matched-pair analysis (CHECK-AUTO).",
+"abstract": "Immune checkpoint inhibitors (CPIs) are increasingly used as salvage therapy for relapsed or refractory classical Hodgkin lymphoma (R/R cHL), but outcomes after autologous stem cell transplantation (ASCT) remain insufficiently characterized. CHECK-AUTO was a retrospective European Society for Blood and Marrow Transplantation registry study evaluating 2476 adults with R/R cHL who underwent ASCT between 2016 and 2022 after at least two prior treatment lines. Outcomes after CPI-based salvage were assessed and compared with those of a contemporaneous non-CPI cohort using matched-pair analysis. Of the 2476 patients evaluated, 110 received CPI-based salvage in the third or subsequent treatment line. After a median follow-up of 2.6 years, 3-year overall survival (OS), progression-free survival (PFS), cumulative relapse incidence, and nonrelapse mortality were 89.5%, 70.8%, 26.4%, and 1.0%, respectively. Complete remission at ASCT was associated with superior PFS and a lower relapse risk. In the matched analysis, 93 CPI-treated patients were compared with 226 patients receiving non-CPI salvage. No significant differences were observed in 2-year OS, PFS, or relapse incidence, whereas nonrelapse mortality was lower after CPI-based salvage (0% vs 4.5%; p = .03). ASCT after CPI-based salvage is a safe and effective consolidation strategy for R/R cHL, with outcomes comparable to those achieved after non-CPI salvage. Disease status at transplantation remained an important prognostic factor",
+"journal": {
+"iso_abbreviation": "Cancer",
+"title": "Cancer"
+},
+"publication_date": {
+"year": "2027",
+"month": "1",
+"day": "01"
+},
+"authors": [
+{
+"last_name": "Martínez",
+"fore_name": "Carmen",
+"affiliations": [
+"Hematology Department, Institute of Cancer and Hematological Diseases (ICAMS), IDIBAPS, Hospital Clínic of Barcelona, Barcelona, Spain."
+]
+},
+{
+"last_name": "Khvedelidze",
+"fore_name": "Irma",
+"affiliations": [
+"EBMT LWP Paris Office Hôpital Saint-Antoine, Paris, France."
+]
+},
+{
+"last_name": "Ngoya",
+"fore_name": "Maud",
+"affiliations": [
+"EBMT LWP Paris Office Hôpital Saint-Antoine, Paris, France."
+]
+},
+{
+"last_name": "Maerevoet",
+"fore_name": "Marie",
+"affiliations": [
+"Institut Jules Bordet, Brussels, Belgium."
+]
+},
+{
+"last_name": "Kulagin",
+"fore_name": "Alexander",
+"affiliations": [
+"RM Gorbacheva Research Institute, Pavlov University, Saint Petersburg, Russian Federation."
+]
+},
+{
+"last_name": "Becchimanzi",
+"fore_name": "Cristina",
+"affiliations": [
+"Istituto Nazionale Tumori-IRCCS-Fondazione 'G. Pascale', Naples, Italy."
+]
+},
+{
+"last_name": "Halahleh",
+"fore_name": "Khalid",
+"affiliations": [
+"King Hussein Cancer Centre Adult BMT Program, Amman, Jordan."
+]
+},
+{
+"last_name": "Castronuño",
+"fore_name": "David Alonso",
+"affiliations": [
+"Hospital Clínico Universitario de Salamanca, Barcelona, Spain."
+]
+},
+{
+"last_name": "Ozdogu",
+"fore_name": "Hakan",
+"affiliations": [
+"Baskent University Hospital, Adana, Turkey."
+]
+},
+{
+"last_name": "Martino",
+"fore_name": "Massimo",
+"affiliations": [
+"Grande Ospedale Metropolitano Bianchi Melacrino Morelli - Centro Unico Trapianti A. Neri, Reggio Calabria, Italy."
+]
+},
+{
+"last_name": "Picardi",
+"fore_name": "Alessandra",
+"affiliations": [
+"Cardarelli Hospital, Napoli, Italy."
+]
+},
+{
+"last_name": "Elverdi",
+"fore_name": "Tugrul",
+"affiliations": [
+"Istanbul University-Cerrahpasa, Cerrahpasa Faculty of Medicine, Istanbul, Turkey."
+]
+},
+{
+"last_name": "Bloor",
+"fore_name": "Adrian",
+"affiliations": [
+"Christie Hospital Manchester, Manchester, UK."
+]
+},
+{
+"last_name": "Benedetti",
+"fore_name": "Edoardo",
+"affiliations": [
+"Azienda Ospedaliero Universitaria Pisana, Pisa, Italy."
+]
+},
+{
+"last_name": "Carpenter",
+"fore_name": "Ben",
+"affiliations": [
+"University College London Hospital, London, UK."
+]
+},
+{
+"last_name": "Bazarbachi",
+"fore_name": "Ali",
+"affiliations": [
+"Bone Marrow Transplantation Program, Department of Internal Medicine, American University of Beirut, Beirut, Lebanon."
+]
+},
+{
+"last_name": "Sureda",
+"fore_name": "Anna",
+"affiliations": [
+"Hematology Department, Institut Català d'Oncologia Hospitalet, IDIBELL, Universitat de Barcelona, Barcelona, Spain."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno",
+"bio"
+],
+"got": "2026-12-27",
+"sources": [
+"PubMed"
+],
+"fr": "Une analyse par appariement évalue la greffe de cellules souches autologues après un traitement de sauvetage par inhibiteurs de points de contrôle.",
+"fr_long": "Les inhibiteurs de points de contrôle immunitaires sont de plus utilisés comme thérapie de sauvetage pour le lymphome de Hodgkin classique relaps ou réfractaire. Cependant, les résultats cliniques après une greffe de cellules souches autologues restent insuffisamment caractérisés. L'étude rétrospective CHECK-AUTO a évalué 2476 adultes ayant subi une greffe après au moins deux lignes de traitement. Les résultats obtenus après un sauvetage par immunothérapie ont été comparés à une cohorte témoin sans immunothérapie."
+},
+{
+"identifiers": {
+"pmid": "43243380",
+"doi": "10.1016/j.carbpol.2026.126067"
+},
+"title": "Hyaluronic acid and dextran grafted-polycaprolactone nanoparticles for targeted delivery in triple-negative breast cancer.",
+"abstract": "Triple-negative breast cancer (TNBC) presents a major therapeutic challenge due to its aggressive nature and lack of targetable receptors, limiting treatment options to conventional chemotherapy. To improve drug delivery efficiency and reduce systemic toxicity, this study introduces amphiphilic graft copolymers of polycaprolactone-graft-dextran (PCL-g-Dex) and polycaprolactone-graft-hyaluronic acid (PCL-g-HA) as nanocarriers for the antineoplastic agent paclitaxel (PTX). These copolymers self-assembled into nanoparticles (NPs) with sizes ranging from 85 to 200 nm and surface charges from 2.9 to -29 mV. PTX-loaded NPs demonstrated drug loading in the range 10-13% and the ability to release their payload with a biphasic release profile extending beyond 15 days. HA-based NPs exhibited enhanced specificity and cytotoxicity toward TNBC cells (MDA-MB-231), with minimal toxicity to healthy fibroblasts (FC0024). In vivo evaluation using zebrafish tumor xenografts confirmed the biocompatibility and therapeutic superiority of PTX-loaded PCL-g-HA NPs over free PTX, demonstrating a 45% reduction in tumor growth following intratumoral injection. These results highlight the promise of HA-based graft copolymers as efficient drug delivery platforms for TNBC therapy.",
+"journal": {
+"iso_abbreviation": "Carbohydr Polym",
+"title": "Carbohydrate polymers"
+},
+"publication_date": {
+"year": "2026",
+"month": "11",
+"day": "23"
+},
+"authors": [
+{
+"last_name": "Benkhedim",
+"fore_name": "Anissa",
+"affiliations": [
+"Polymers for Health and Biomaterials, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France; Glyco and nano vectors for therapeutic targeting, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France."
+]
+},
+{
+"last_name": "Lichon",
+"fore_name": "Laure",
+"affiliations": [
+"Glyco and nano vectors for therapeutic targeting, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France."
+]
+},
+{
+"last_name": "Nottelet",
+"fore_name": "Benjamin",
+"affiliations": [
+"Polymers for Health and Biomaterials, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France; Department of Pharmacy, Nîmes University Hospital, 30900, Nimes, France. Electronic address: benjamin.nottelet@umontpellier.fr."
+]
+},
+{
+"last_name": "Montassier",
+"fore_name": "Justine",
+"affiliations": [
+"Polymers for Health and Biomaterials, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France."
+]
+},
+{
+"last_name": "Colin",
+"fore_name": "Camille",
+"affiliations": [
+"Polymers for Health and Biomaterials, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France."
+]
+},
+{
+"last_name": "Gonzalez",
+"fore_name": "Philippe",
+"affiliations": [
+"Polymers for Health and Biomaterials, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France."
+]
+},
+{
+"last_name": "Daurat",
+"fore_name": "Morgane",
+"affiliations": [
+"IRMB, University of Montpellier, INSERM U 1183, Hôpital Saint-Eloi, 80 Avenue Augustin Fliche, 34295, Montpellier, France."
+]
+},
+{
+"last_name": "Ali",
+"fore_name": "Lamiaa M A",
+"affiliations": [
+"Glyco and nano vectors for therapeutic targeting, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France."
+]
+},
+{
+"last_name": "Hadj Kaddour",
+"fore_name": "Kamel",
+"affiliations": [
+"Glyco and nano vectors for therapeutic targeting, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France."
+]
+},
+{
+"last_name": "Gary-Bobo",
+"fore_name": "Magali",
+"affiliations": [
+"Glyco and nano vectors for therapeutic targeting, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France. Electronic address: magali.gary-bobo@umontpellier.fr."
+]
+},
+{
+"last_name": "Van Den Berghe",
+"fore_name": "Hélène",
+"affiliations": [
+"Polymers for Health and Biomaterials, IBMM, UMR 5247, Univ Montpellier, CNRS, ENSCM, Montpellier, France. Electronic address: helene.van-den-berghe@umontpellier.fr."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo",
+"onco"
+],
+"got": "2026-12-27",
+"sources": [
+"PubMed"
+],
+"fr": "Des nanoparticules de polycaprolactone greffées à l'acide hyaluronique et au dextrane sont évaluées pour cibler le cancer du sein triple négatif.",
+"fr_long": "Le cancer du sein triple négatif pose un problème thérapeutique majeur en raison de son agressivité et du manque de récepteurs ciblables. Les chercheurs ont développé des copolymères amphiphiles pour encapsuler et transporter le paclitaxel. Ces nanoparticules auto-assemblées permettent un chargement efficace du médicament et contrôlent sa libération. Cette approche vise à améliorer l'efficacité du traitement tout en réduisant la toxicité systémique."
+},
+{
+"identifiers": {
+"pmid": "43243291",
+"doi": "10.1136/bmjopen-2026-127752"
+},
+"title": "Evaluating the efficacy, safety and long-term functional outcomes of percutaneous mechanical aspiration thrombectomy for treatment of intermediate-high risk pulmonary embolism using the AlphaVac Multipurpose Mechanical Aspiration (MMA) F1885 System (RECOVER-AV): study protocol for a prospective, multicentre, multinational, single-arm trial.",
+"abstract": "Acute intermediate-high risk pulmonary embolism (PE) is associated with substantial morbidity and mortality despite anticoagulation therapy. Percutaneous mechanical lytic-free thrombectomy has emerged as a promising reperfusion strategy that enables rapid thrombus removal to prevent haemodynamic decompensation and speed up right ventricular recovery; still, prospective data evaluating long-term outcomes remain limited. The RECOVER-AV trial is designed to evaluate the safety, efficacy and long-term functional outcomes of percutaneous mechanical thrombectomy using the AlphaVac Multipurpose Mechanical Aspiration (MMA) F1885 System in patients with acute intermediate-high risk PE. RECOVER-AV is a prospective, multicentre, multinational, single-arm clinical trial enrolling a minimum of 256 patients with symptomatic, CT pulmonary angiography (CTPA)-confirmed intermediate-high risk PE and evidence of right ventricular strain. Patients will undergo percutaneous mechanical thrombectomy using the AlphaVac MMA F1885 System and will be followed for 12 months. The primary efficacy endpoint is reduction in the right ventricular-to-left ventricular ratio from baseline to 48 hours assessed by paired CTPA and analysed by a blinded core laboratory. The primary safety endpoint is the incidence of adverse events through 12 months. Secondary endpoints include all-cause mortality, symptom burden, exercise capacity, patient-reported outcomes and hospital readmissions. A subset of patients will unde",
+"journal": {
+"iso_abbreviation": "BMJ Open",
+"title": "BMJ open"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "26"
+},
+"authors": [
+{
+"last_name": "Avgerinos",
+"fore_name": "Efthymios",
+"affiliations": [
+"2nd Department of Vascular Surgery, National and Kapodistrian University of Athens-Faculty of Medicine, Athens, Greece efavgerinos@gmail.com."
+]
+},
+{
+"last_name": "Huisman",
+"fore_name": "Menno V",
+"affiliations": [
+"Department of Medicine, Division of Thrombosis and Hemostasis, Leiden University Medical Center, Leiden, Netherlands."
+]
+},
+{
+"last_name": "Moriarty",
+"fore_name": "John M",
+"affiliations": [
+"Department of Radiology, Division of Interventional Radiology, David Geffen School of Medicine at UCLA, Los Angeles, California, USA."
+]
+},
+{
+"last_name": "Puślecki",
+"fore_name": "Mateusz",
+"affiliations": [
+"Department of Medical Rescue, Poznan University of Medical Sciences, Poznań, Greater Poland Voivodeship, Poland."
+]
+},
+{
+"last_name": "Stefaniak",
+"fore_name": "Sebastian",
+"affiliations": [
+"Department of Cardiac Surgery and Transplantology, Poznan University of Medical Sciences, Poznań, Greater Poland Voivodeship, Poland."
+]
+},
+{
+"last_name": "Lang",
+"fore_name": "Irene",
+"affiliations": [
+"Department of Internal Medicine II, Division of Cardiology, Medizinische Universitat Wien, Wien, Austria."
+]
+},
+{
+"last_name": "Helms",
+"fore_name": "Julie",
+"affiliations": [
+"Service de Médecine Intensive-Réanimation, Strasbourg University, Strasbourg, France."
+]
+},
+{
+"last_name": "Cadour",
+"fore_name": "Farah",
+"affiliations": [
+"Joint Department of Medical Imaging, University of Toronto and University Health Network, Toronto, Ontario, Canada."
+]
+},
+{
+"last_name": "Araszkiewicz",
+"fore_name": "Aleksander",
+"affiliations": [
+"Department of Cardiology, Poznan University of Medical Sciences, Poznań, Poland."
+]
+},
+{
+"last_name": "Klaudel",
+"fore_name": "Jacek",
+"affiliations": [
+"Department of Cardiology, St Adalbert's Hospital, Gdańsk, Poland."
+]
+},
+{
+"last_name": "Ptohis",
+"fore_name": "Nikolaos",
+"affiliations": [
+"Department of Interventional Radiology, General Hospital of Athens \"G.Gennimatas\", Athens, Greece, Athens, Greece."
+]
+},
+{
+"last_name": "Lemesle",
+"fore_name": "Gilles",
+"affiliations": [
+"Intensive Cardiac Care Unit, Heart and Lung Institute, CHU Lille, Lille, France.",
+"Institut Pasteur of Lille, Inserm U1011, Lille, France.",
+"University of Lille, Lille, France.",
+"French Alliance for Cardiovascular Trials (FACT), Paris, France."
+]
+},
+{
+"last_name": "Andersen",
+"fore_name": "Asger",
+"affiliations": [
+"Department of Cardiology, Aarhus University Hospital, Aarhus, Denmark."
+]
+},
+{
+"last_name": "Starck",
+"fore_name": "Christoph",
+"affiliations": [
+"Department of Cardiothoracic and Vascular Surgery, Deutsches Herzzentrum der Charité, Berlin, Germany."
+]
+},
+{
+"last_name": "Aweimer",
+"fore_name": "Assem",
+"affiliations": [
+"Department of Cardiology, University Hospital Bergmannsheil, Ruhr University, Bochum, Germany."
+]
+},
+{
+"last_name": "Tan",
+"fore_name": "Guangming",
+"affiliations": [
+"Division of Cardiology, Department of Medicine & Therapeutics, Faculty of Medicine, The Chinese University of Hong Kong, Hong Kong, Hong Kong."
+]
+},
+{
+"last_name": "Hadziomerovic",
+"fore_name": "Adnan",
+"affiliations": [
+"Division of Vascular and Interventional Radiology, Department of Medical Imaging, University of Ottawa, The Ottawa Hospital, Ottawa, Ontario, Canada."
+]
+},
+{
+"last_name": "Mafeld",
+"fore_name": "Sebastian",
+"affiliations": [
+"Division of Vascular and Interventional Radiology, Joint Department of Medical Imaging, University of Toronto, Toronto, Ontario, Canada."
+]
+},
+{
+"last_name": "Herget",
+"fore_name": "Eric",
+"affiliations": [
+"Division of Interventional Radiology, University of Calgary, Calgary, Alberta, Canada."
+]
+},
+{
+"last_name": "Merkely",
+"fore_name": "Béla P",
+"affiliations": [
+"Heart and Vascular Centre, Semmelweis University, Budapest, Hungary."
+]
+},
+{
+"last_name": "Klok",
+"fore_name": "Frederikus A",
+"affiliations": [
+"Department of Medicine, Division of Thrombosis and Hemostasis, Leiden University Medical Center, Leiden, Netherlands."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-27",
+"sources": [
+"PubMed"
+],
+"fr": "Le protocole de l'essai RECOVER-AV évalue l'efficacité et la sécurité d'une thrombectomie mécanique par aspiration pour l'embolie pulmonaire.",
+"fr_long": "L'embolie pulmonaire aiguë à risque intermédiaire-élevé est associée à une morbidité et une mortalité importantes malgré l'anticoagulation. La thrombectomie mécanique sans lysse émerge comme une stratégie de reperfusion prometteuse pour éliminer rapidement les caillots. L'essai clinique prospectif RECOVER-AV est conçu pour évaluer le système AlphaVac chez ces patients. L'objectif est de mesurer la sécurité, l'efficacité et les résultats fonctionnels à long terme."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1002/jha2.70477",
+"openalex": "W7254787679"
+},
+"title": "VeRavie Study: Real‐World Use and Effectiveness of Second‐Line Cytoreductive Treatments in Polycythemia Vera in France",
+"abstract": "Introduction: Polycythemia vera (PV) is a chronic myeloproliferative neoplasm associated with thromboembolic and hemorrhagic complications, and possible progression to myelofibrosis or acute myeloid leukemia. European LeukemiaNet (ELN) guidelines recommend cytoreductive strategies based on thrombotic risk. VeRavie aimed to describe real‐world second‐line cytoreductive treatment patterns for PV in France. Methods: This multicenter, retrospective study included adult patients diagnosed with PV after January 2014 who initiated second‐line cytoreductive treatment between January 2022 and December 2023. Data were collected from medical records with 12‐month follow‐up. Variables included patient characteristics, cytoreductive treatments, reasons for switching, effectiveness, and safety. Results: A total of 198 patients were included across 51 centers. Median age at second‐line initiation was 70.0 years (IQR: 60.0–78.0), and 83.8% were at high thrombotic risk. First‐line treatments were hydroxyurea (HU) (85.4%), pegylated interferon alfa‐2a (PEG‐IFNα2a) (13.6%), and anagrelide (1.0%). Second‐line treatments were ruxolitinib (62.1%), PEG‐IFNα2a (16.7%), pipobroman (10.6%), HU (9.6%), and anagrelide (1.0%). Intolerance was the main reason for switching treatments (74.7%). At 6 months, hematocrit control was achieved in 61.9% of patients and clinicohematologic response in 73.1%. Safety matched the known profiles of cytoreductive agents. Conclusion: In France, PV management aligns with ",
+"journal": {
+"iso_abbreviation": "eJHaem",
+"title": "eJHaem"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "25"
+},
+"authors": [
+{
+"last_name": "Soret",
+"fore_name": "Juliette",
+"affiliations": [
+"Centre d'Investigation Clinique 1427 Hôpital Saint‐Louis Assistance publique ‐ Hôpitaux de Paris  Paris France"
+]
+},
+{
+"last_name": "Benbrahim",
+"fore_name": "Omar",
+"affiliations": [
+"Centre Hospitalier Universitaire d'Orléans  Orléans France"
+]
+},
+{
+"last_name": "Meunier",
+"fore_name": "Mathieu",
+"affiliations": [
+"INSERM U1209 CNRS UMR 5309 CHU Grenoble Alpes Université Grenoble Alpes  Grenoble France"
+]
+},
+{
+"last_name": "Renzis",
+"fore_name": "Benoît De",
+"affiliations": [
+"Centre Hospitalier Universitaire de Clermont‐Ferrand  Clermont‐Ferrand France"
+]
+},
+{
+"last_name": "Corm",
+"fore_name": "Sélim",
+"affiliations": [
+"Médipôle de Savoie Hospital  Challes‐les‐Eaux France"
+]
+},
+{
+"last_name": "Legros",
+"fore_name": "Laurence",
+"affiliations": [
+"Hôpital Bicêtre Assistance publique ‐ Hôpitaux de Paris  Le Kremlin Bicêtre France"
+]
+},
+{
+"last_name": "Blouet",
+"fore_name": "Anaïse",
+"affiliations": [
+"Strasbourg Oncologie Libérale  Strasbourg France"
+]
+},
+{
+"last_name": "Wémeau",
+"fore_name": "Mathieu",
+"affiliations": [
+"Centre Hospitalier de Roubaix  Roubaix France"
+]
+},
+{
+"last_name": "Martiniuc",
+"fore_name": "Iuliana",
+"affiliations": [
+"Centre Hospitalier de Saint‐Brieuc  Saint‐Brieuc France"
+]
+},
+{
+"last_name": "Brini",
+"fore_name": "Fatma",
+"affiliations": [
+"Novartis  Rueil‐Malmaison France"
+]
+},
+{
+"last_name": "Pouriel",
+"fore_name": "Mathilde",
+"affiliations": [
+"Novartis  Rueil‐Malmaison France"
+]
+},
+{
+"last_name": "Ianotto",
+"fore_name": "Jean‐Christophe",
+"affiliations": [
+"Centre Hospitalier Universitaire de Brest  Brest France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-27",
+"sources": [
+"OpenAlex"
+],
+"fr": "L'étude VeRavie analyse l'utilisation et l'efficacité en vraie vie des traitements cytoréducteurs de seconde ligne dans la polycythémie vera en France.",
+"fr_long": "La polycythémie vera est un néoplasme myéloprolifératif chronique associé à des complications thromboemboliques et hémorragiques. Les recommandations européennes guident les stratégies cytoréductrices selon le risque thrombotique des patients. L'étude VeRavie a cherché à décrire les schémas réels de traitement de seconde ligne en France. Les données ont été recueillies à partir des dossiers médicaux de patients adultes diagnostiqués après janvier 2014."
+},
+{
+"identifiers": {
+"pmid": "43242534",
+"doi": "10.1111/jdv.70908"
+},
+"title": "Impact of systemic therapy for immune checkpoint inhibitor-induced psoriasis on cancer outcomes.",
+"abstract": "Psoriasis is a clinically relevant immune-related adverse event of immune checkpoint inhibitors (ICIs). Its management is challenging, as effective control of cutaneous inflammation must be balanced against the potential risk of attenuating antitumor immunity. To examine oncologic outcomes associated with systemic treatments used for ICI-induced psoriasis. We conducted a multicenter retrospective cohort study within the EADV Task Force 'Dermatology for Cancer Patients'. Adults who developed psoriasis after receiving ICIs between 2020 and 2024 were included. Post-psoriasis progression-free survival (PFS) and overall survival (OS) were analysed using time-dependent multivariable Cox regression models. A total of 217 patients were included (mean age 63.3 years; 71% male). The most common malignancies were non-small cell lung cancer (39.6%) and melanoma (20.3%), and 56.2% of patients had stage IV disease. Psoriasis was de novo in 68.2% of patients. Overall, 114 patients (52.5%) received systemic psoriasis treatment, including 24 (11.1%) who received biologics. In time-dependent multivariable Cox models, none of the systemic treatments was significantly associated with post-psoriasis OS or PFS (joint Wald p = 0.565 and p = 0.750, respectively). Systemic corticosteroid exposure was not associated with OS (HR 1.02; 95% CI 0.45-2.28) or PFS (HR 1.13; 95% CI 0.60-2.13). Stage IV disease was associated with shorter OS (HR 4.43; 95% CI 1.04-18.88) and PFS (HR 2.93; 95% CI 1.15-7.43). A ",
+"journal": {
+"iso_abbreviation": "J Eur Acad Dermatol Venereol",
+"title": "Journal of the European Academy of Dermatology and Venereology : JEADV"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "26"
+},
+"authors": [
+{
+"last_name": "Tsimpidakis",
+"fore_name": "Antonis",
+"affiliations": [
+"1st Department of Dermatology and Venereology, Medical School, National and Kapodistrian University of Athens, 'A. Sygros' Hospital for Skin and Venereal Diseases, Athens, Greece."
+]
+},
+{
+"last_name": "Sibaud",
+"fore_name": "Vincent",
+"affiliations": [
+"Oncodermatology Department, Univ Toulouse, Oncopole Claudius Regaud, IUCT-Oncopole, Cancer Research Center of Toulouse (CRCT), Toulouse, France."
+]
+},
+{
+"last_name": "Apalla",
+"fore_name": "Zoe",
+"affiliations": [
+"Department of Dermatology, Aristotle University of Thessaloniki, Thessaloniki, Greece."
+]
+},
+{
+"last_name": "Alamon-Reig",
+"fore_name": "Francesc",
+"affiliations": [
+"Hospital Clínic de Barcelona, Barcelona, Spain."
+]
+},
+{
+"last_name": "Koumaki",
+"fore_name": "Dimitra",
+"affiliations": [
+"Department of Dermatology and Venereology, University Hospital of Heraklion, Heraklion, Crete, Greece."
+]
+},
+{
+"last_name": "Pantazis",
+"fore_name": "Nikos",
+"affiliations": [
+"Department of Statistics, Faculty of Medicine, National and Kapodistrian University of Athens, Athens, Greece."
+]
+},
+{
+"last_name": "Sollena",
+"fore_name": "Pietro",
+"affiliations": [
+"Dermatologia, Dipartimento di Scienze Mediche e Chirurgiche, Fondazione Policlinico Universitario A. Gemelli IRCCS, Rome, Italy."
+]
+},
+{
+"last_name": "Jaka",
+"fore_name": "Ane",
+"affiliations": [
+"Department of Dermatology, Hospital Universitari Germans Trias i Pujol, Universitat Autònoma de Barcelona, IGTP, Badalona, Spain."
+]
+},
+{
+"last_name": "Fattore",
+"fore_name": "Davide",
+"affiliations": [
+"Section of Dermatology, Department of Clinical Medicine and Surgery, University of Naples Federico II, Naples, Italy."
+]
+},
+{
+"last_name": "Delli",
+"fore_name": "Florentina",
+"affiliations": [
+"State Dermatology Department, Hippokratio General Hospital of Thessaloniki, Thessaloniki, Greece."
+]
+},
+{
+"last_name": "Segura",
+"fore_name": "Sonia",
+"affiliations": [
+"Department of Dermatology, Hospital del Mar, Hospital del Mar Research Institute, Barcelona, Spain."
+]
+},
+{
+"last_name": "Starace",
+"fore_name": "Michela",
+"affiliations": [
+"Dermatology Unit, IRCCS Azienda Ospedaliero-Universitaria di Bologna, Bologna, Italy."
+]
+},
+{
+"last_name": "Torre",
+"fore_name": "Ana Clara",
+"affiliations": [
+"Dermatology Department, Hospital Italiano de Buenos Aires, Buenos Aires, Argentina."
+]
+},
+{
+"last_name": "Radevic",
+"fore_name": "Tatjana",
+"affiliations": [
+"Department of Dermatovenereology, Military Medical Academy, Belgrade, Serbia."
+]
+},
+{
+"last_name": "Oikonomou",
+"fore_name": "Chrysa",
+"affiliations": [
+"Department of Dermatology, School of Medicine, University Hospital of Patras, University of Patras, Patras, Greece."
+]
+},
+{
+"last_name": "Freites-Martinez",
+"fore_name": "Azael",
+"affiliations": [
+"Oncodermatology Clinic, Hospital Ruber Juan Bravo and Universidad Europea, Madrid, Spain."
+]
+},
+{
+"last_name": "Grafanaki",
+"fore_name": "Katerina",
+"affiliations": [
+"Department of Dermatology, School of Medicine, University Hospital of Patras, University of Patras, Patras, Greece."
+]
+},
+{
+"last_name": "Ducharme",
+"fore_name": "Oceane",
+"affiliations": [
+"Dermatology Department, CHU Bordeaux, Bordeaux, France.",
+"Bordeaux Institute of Oncology, BRIC U1312 INSERM, Bordeaux, France."
+]
+},
+{
+"last_name": "Rapparini",
+"fore_name": "Luca",
+"affiliations": [
+"Dermatology Unit, IRCCS Azienda Ospedaliero-Universitaria di Bologna, Bologna, Italy.",
+"Department of Medical and Surgical Sciences, Alma Mater Studiorum University of Bologna, Bologna, Italy."
+]
+},
+{
+"last_name": "Juan-Carpena",
+"fore_name": "Gloria",
+"affiliations": [
+"Dr Balmis University General Hospital, Alicante, Spain.",
+"Morales Meseguer University General Hospital, Murcia, Spain."
+]
+},
+{
+"last_name": "Blanes-Martinez",
+"fore_name": "Mar",
+"affiliations": [
+"Dr Balmis University General Hospital, Alicante, Spain."
+]
+},
+{
+"last_name": "Robles",
+"fore_name": "Joaquín López",
+"affiliations": [
+"Morales Meseguer University General Hospital, Murcia, Spain."
+]
+},
+{
+"last_name": "Riganti",
+"fore_name": "Julia",
+"affiliations": [
+"Dermatology Department, Hospital Italiano de Buenos Aires, Buenos Aires, Argentina."
+]
+},
+{
+"last_name": "Koumprentziotis",
+"fore_name": "Ioannis-Alexios",
+"affiliations": [
+"1st Department of Dermatology and Venereology, Medical School, National and Kapodistrian University of Athens, 'A. Sygros' Hospital for Skin and Venereal Diseases, Athens, Greece."
+]
+},
+{
+"last_name": "Filoni",
+"fore_name": "Angela",
+"affiliations": [
+"Section of Dermatology, Department of Biomedical Science and Human Oncology, University of Bari, Bari, Italy."
+]
+},
+{
+"last_name": "Mangas",
+"fore_name": "Cristina",
+"affiliations": [
+"Department of Dermatology and Oncology, Oncology Institute of Southern Switzerland, Ente Ospedaliero Cantonale, Bellinzona, Switzerland."
+]
+},
+{
+"last_name": "Granja",
+"fore_name": "Barbara",
+"affiliations": [
+"Department of Dermatology and Venereology, Unidade Local de Saúde São João, Porto, Portugal."
+]
+},
+{
+"last_name": "Gaide",
+"fore_name": "Olivier",
+"affiliations": [
+"Department of Dermatology and Venereology, CHUV, Lausanne University Hospital, Lausanne, Switzerland."
+]
+},
+{
+"last_name": "Mateeva",
+"fore_name": "Valeria",
+"affiliations": [
+"Department of Dermatology and Venereology, Medical University of Sofia, Sofia, Bulgaria."
+]
+},
+{
+"last_name": "Mayor",
+"fore_name": "Ander",
+"affiliations": [
+"Servicio de Dermatología, Hospital Universitario La Paz, Madrid, Spain."
+]
+},
+{
+"last_name": "Arenbergerova",
+"fore_name": "Monika",
+"affiliations": [
+"Department of Dermatovenereology, Third Faculty of Medicine, Charles University and Královské Vinohrady University Hospital, Prague, Czech Republic."
+]
+},
+{
+"last_name": "Elshot",
+"fore_name": "Yannick S",
+"affiliations": [
+"Department of Dermatology, Amsterdam UMC, University of Amsterdam, Amsterdam, Netherlands."
+]
+},
+{
+"last_name": "Riera",
+"fore_name": "Jose",
+"affiliations": [
+"Hospital Clínic de Barcelona, Barcelona, Spain."
+]
+},
+{
+"last_name": "Giavedoni",
+"fore_name": "Priscila",
+"affiliations": [
+"Hospital Clínic de Barcelona, Barcelona, Spain."
+]
+},
+{
+"last_name": "Parriel",
+"fore_name": "Estelle",
+"affiliations": [
+"Oncodermatology Department, Univ Toulouse, Oncopole Claudius Regaud, IUCT-Oncopole, Cancer Research Center of Toulouse (CRCT), Toulouse, France."
+]
+},
+{
+"last_name": "Kemanetzi",
+"fore_name": "Christina",
+"affiliations": [
+"Department of Dermatology, Aristotle University of Thessaloniki, Thessaloniki, Greece."
+]
+},
+{
+"last_name": "Roccuzzo",
+"fore_name": "Gabriele",
+"affiliations": [
+"Department of Medical Sciences, Section of Dermatology, University of Turin, Turin, Italy."
+]
+},
+{
+"last_name": "Boada",
+"fore_name": "Aram",
+"affiliations": [
+"Department of Dermatology, Hospital Universitari Germans Trias i Pujol, Universitat Autònoma de Barcelona, IGTP, Badalona, Spain."
+]
+},
+{
+"last_name": "Lazaridou",
+"fore_name": "Elizabeth",
+"affiliations": [
+"Department of Dermatology, Aristotle University of Thessaloniki, Thessaloniki, Greece."
+]
+},
+{
+"last_name": "Stratigos",
+"fore_name": "Alexander",
+"affiliations": [
+"1st Department of Dermatology and Venereology, Medical School, National and Kapodistrian University of Athens, 'A. Sygros' Hospital for Skin and Venereal Diseases, Athens, Greece."
+]
+},
+{
+"last_name": "Nikolaou",
+"fore_name": "Vasiliki",
+"affiliations": [
+"1st Department of Dermatology and Venereology, Medical School, National and Kapodistrian University of Athens, 'A. Sygros' Hospital for Skin and Venereal Diseases, Athens, Greece."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno",
+"bio"
+],
+"got": "2026-12-27",
+"sources": [
+"PubMed",
+"OpenAlex"
+],
+"fr": "Une étude évalue l'impact des traitements systémiques du psoriasis induit par les inhibiteurs de points de contrôle sur les résultats oncologiques.",
+"fr_long": "Le psoriasis est un effet indésirable immunologique pertinent des inhibiteurs de points de contrôle immunitaires. Sa prise en charge est complexe car il faut équilibrer le contrôle cutané et le maintien de l'immunité antitumorale. Les chercheurs ont mené une cohorte rétrospective multicentrique pour examiner les résultats oncologiques associés aux traitements systémiques. La survie sans progression et la survie globale après l'apparition du psoriasis ont été analysées."
+},
+{
+"identifiers": {
+"pmid": "43242895",
+"doi": "10.1016/j.lungcan.2026.109733"
+},
+"title": "Real-world outcomes with standard chemotherapy beyond first-line treatment in extensive-stage small cell lung cancer: A retrospective analysis of the national French epidemiological strategy and medical economics database.",
+"abstract": "Patients with relapsed extensive-stage small cell lung cancer (ES-SCLC) have poor prognosis and limited treatment options. To better characterize the unmet need in the second-line-and-beyond settings, we investigated patient characteristics, treatment patterns, and effectiveness outcomes in the chemoimmunotherapy era. This study is a retrospective, observational analysis of real-world data from a French electronic medical record-derived database (NCT03848052). Patients with ES-SCLC who received ≥2 lines of therapy, including first-line platinum-based chemotherapy (PBC), from January 1, 2019, through March 23, 2024, with potential follow-up through September 23, 2024, were included. The primary objective was to evaluate real-world progression-free survival (rwPFS) and real-world overall survival (rwOS) from second-line therapy initiation. A total of 930 patients were included; 627 (67.4%) received first-line PBC plus immunotherapy. Second-line treatment was heterogeneous; the most common were PBC without immunotherapy (36.8%), lurbinectedin (20.6%), and topotecan (13.2%). From second-line therapy initiation, median rwPFS was 2.6 months (95% CI, 2.3-2.8) and median rwOS was 6.4 months (95% CI, 6.1-7.0); median rwPFS and rwOS (95% CI) were 3.9 (3.5-4.2) and 8.4 (7.8-8.8) months in the platinum-sensitive subgroup, respectively, and 1.9 (1.7-2.0) and 4.8 (4.3-5.2) months in the platinum-resistant/refractory subgroup, respectively. This study demonstrated that among patients with r",
+"journal": {
+"iso_abbreviation": "Lung Cancer",
+"title": "Lung cancer (Amsterdam, Netherlands)"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "13"
+},
+"authors": [
+{
+"last_name": "Gobbini",
+"fore_name": "Elisa",
+"affiliations": [
+"Institut Curie, Paris, France; James Cancer Center, The Ohio State University, Columbus, OH, USA. Electronic address: Elisa.Gobbini@osumc.edu."
+]
+},
+{
+"last_name": "Macouillard",
+"fore_name": "Pauline",
+"affiliations": [
+"Unicancer, Paris, France."
+]
+},
+{
+"last_name": "Eberl",
+"fore_name": "Marian",
+"affiliations": [
+"Daiichi Sankyo Europe GmbH, Munich, Germany."
+]
+},
+{
+"last_name": "Hunter",
+"fore_name": "Shannon",
+"affiliations": [
+"Daiichi Sankyo, Inc., Basking Ridge, NJ, USA."
+]
+},
+{
+"last_name": "Ahmed",
+"fore_name": "Sajid",
+"affiliations": [
+"Daiichi Sankyo, Inc., Basking Ridge, NJ, USA."
+]
+},
+{
+"last_name": "Chouaid",
+"fore_name": "Christos",
+"affiliations": [
+"Centre Hospitalier Intercommunal de Créteil, Créteil, France."
+]
+},
+{
+"last_name": "Quantin",
+"fore_name": "Xavier",
+"affiliations": [
+"Institut du Cancer de Montpellier, Montpellier, France."
+]
+},
+{
+"last_name": "Guen",
+"fore_name": "Yannick Le",
+"affiliations": [
+"Centre Hospitalier Universitaire de Rennes, Rennes, France."
+]
+},
+{
+"last_name": "Girard",
+"fore_name": "Nicolas",
+"affiliations": [
+"Institut Curie, Paris, France."
+]
+},
+{
+"last_name": "Debieuvre",
+"fore_name": "Didier",
+"affiliations": [
+"Groupe Hospitalier de la Région de Mulhouse et Sud-Alsace, Mulhouse, France."
+]
+},
+{
+"last_name": "Audigier-Valette",
+"fore_name": "Clarisse",
+"affiliations": [
+"Centre Hospitalier Intercommunal de Toulon, Toulon, France."
+]
+},
+{
+"last_name": "Bosquet",
+"fore_name": "Lise",
+"affiliations": [
+"Unicancer, Paris, France."
+]
+},
+{
+"last_name": "Coerts",
+"fore_name": "Friso",
+"affiliations": [
+"Daiichi Sankyo Nederland B.V., Schiphol-Rijk, the Netherlands."
+]
+},
+{
+"last_name": "Pérol",
+"fore_name": "Maurice",
+"affiliations": [
+"Centre Léon Bérard, Lyon, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-27",
+"sources": [
+"PubMed"
+],
+"fr": "Une analyse rétrospective française évalue les résultats en vraie vie de la chimiothérapie au-delà de la première ligne dans le cancer du poumon à petites cellules.",
+"fr_long": "Les patients atteints d'un cancer du poumon à petites cellules au stade étendu en rechute ont un pronostic défavorable et peu d'options thérapeutiques. L'étude a enquêté sur les caractéristiques des patients et les schémas thérapeutiques dans l'ère de la chimio-immunothérapie. Les données proviennent d'une base de données électronique française en vie réelle incluant des patients traités entre 2019 et 2024. L'objectif était de mieux caractériser les besoins non satisfaits en seconde ligne et au-delà."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1002/anbr.70192",
+"openalex": "W7254783005"
+},
+"title": "Intranasal Lipid Nanoparticles for Targeted Microglial Reprogramming and Neuroinflammatory Attenuation: From Radiation‐Induced Brain Injury to Neurodegenerative Diseases",
+"abstract": "Neuroinflammation is a causative factor for neurodegenerative diseases, stroke, traumatic brain injury, and delayed neurological toxicities following cranial radiotherapy. However, effective therapeutic intervention remains constrained by the blood–brain barrier and the systemic adverse effects of many anti‐inflammatory agents. Intranasal delivery of lipid‐based nanoparticles offers a noninvasive strategy to bypass these limitations through direct nose‐to‐brain transport via the olfactory and trigeminal pathways. This review critically examines the design, biological interactions, and translational potential of lipid nanocarriers for targeted modulation of neuroinflammation, with particular emphasis on microglial reprogramming. We compare ionizable lipid nanoparticles, solid lipid nanoparticles, nanostructured lipid carriers, liposomes, and lyotropic liquid‐crystalline nanoparticles and highlight how physicochemical properties, internal nanostructure, surface engineering, and cargo selection influence mucus penetration, epithelial transport, brain distribution, and cellular specificity. Special attention is given to advanced targeting approaches, including peptide‐functionalized and adaptive interfaces, and to the context‐dependent phenotypes of microglia beyond the traditional M1/M2 framework. Although preclinical findings are promising, further advances in biodistribution assessment, safety evaluation, manufacturability, and clinically relevant models are required to realiz",
+"journal": {
+"iso_abbreviation": "Advanced NanoBiomed Research",
+"title": "Advanced NanoBiomed Research"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "25"
+},
+"authors": [
+{
+"last_name": "Wu",
+"fore_name": "Yu",
+"affiliations": [
+"Institute of Pathology and Southwest Cancer Center The First Affiliated Hospital Third Military Medical University Key Laboratory of Tumor Immunopathology Ministry of Education of China  Chongqing P.R. China"
+]
+},
+{
+"last_name": "Angelova",
+"fore_name": "Angelina",
+"affiliations": [
+"Université Paris‐Saclay CNRS Institut Galien Paris‐Saclay  Orsay France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco",
+"bio"
+],
+"got": "2026-12-27",
+"sources": [
+"OpenAlex"
+],
+"fr": "Une revue examine l'utilisation de nanoparticules lipidiques intranasales pour cibler la neuroinflammation et reprogrammer la microglie.",
+"fr_long": "La neuroinflammation est un facteur causal des maladies neurodégénératives, des accidents vasculaires cérébraux et des toxicités liées à la radiothérapie. Les interventions thérapeutiques sont limitées par la barrière hémato-encéphalique et les effets systémiques des anti-inflammatoires. L'administration intranasale de nanoparticules lipidiques offre une stratégie non invasive contournant ces obstacles. Cette revue analyse la conception et le potentiel translationnel de ces nanovecteurs pour moduler la neuroinflammation."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.namjnl.2026.100176",
+"openalex": "W7254289800"
+},
+"title": "Coupling, not mirroring: complementarity and credibility in microphysiological system–digital twin integration",
+"abstract": "Microphysiological systems (MPS) and digital twins (DTs) are increasingly combined to predict human drug disposition, toxicity and disease mechanisms, and are routinely called complementary, yet what that complementarity consists of is rarely made precise. We argue that the two do different jobs: the MPS measures - it gives direct, though narrow, access to what can be observed in the device; the DT infers - it estimates internal states, mechanisms and rates that no instrument reads out, and projects behaviour into conditions the experiment has not tested. Coupling them is worthwhile only when each side receives information it did not already hold: a model checked only against the data used to build it has shown that it can describe them, not that it can predict. The question is now practical: regulators encourage non-animal new approach methodologies and need ways to judge whether the resulting evidence is credible. We mapped 42 studies linking an MPS to a computational model, classifying each by experimental configuration, model type, purpose and direction of information flow. Twenty-three compare a model output with evidence not used to build it, two build and evaluate a configuration chosen by the model, fifteen do neither, and two mention a comparison without reporting it; under the alternative readings of the conventions we declare, the studies with an evaluated output or design range from twenty-two to twenty-seven. Six platforms close a real-time loop, but in none does",
+"journal": {
+"iso_abbreviation": "NAM Journal",
+"title": "NAM Journal"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "24"
+},
+"authors": [
+{
+"last_name": "Bertani",
+"fore_name": "Francesca Romana",
+"affiliations": [
+"Institute for Photonics and Nanotechnologies , National Research Council of Italy (CNR-IFN) , Rome , Italy"
+]
+},
+{
+"last_name": "Moghaddam",
+"fore_name": "Farnaz Dabbagh",
+"affiliations": [
+"Institute for Photonics and Nanotechnologies , National Research Council of Italy (CNR-IFN) , Rome , Italy"
+]
+},
+{
+"last_name": "Maaß",
+"fore_name": "Christian",
+"affiliations": [
+"MPSlabs , ESQlabs GmbH , Saterland , Germany"
+]
+},
+{
+"last_name": "Baruffaldi",
+"fore_name": "Désirée",
+"affiliations": [
+"Department of Applied Science and Technology (DISAT) and PolitoBIOMed Lab , Politecnico di Torino , Turin , Italy"
+]
+},
+{
+"last_name": "Cece",
+"fore_name": "Enza",
+"affiliations": [
+"Istituto Superiore di Sanità , National Centre for Innovative Technologies in Public Health , Rome , Italy"
+]
+},
+{
+"last_name": "Preziosi",
+"fore_name": "Luigi",
+"affiliations": [
+"Department of Mathematical Sciences \"G. L. Lagrange\" (DISMA) and PolitoBIOMed Lab , Politecnico di Torino , Turin , Italy"
+]
+},
+{
+"last_name": "Ruscone",
+"fore_name": "Marco",
+"affiliations": [
+"Institut Curie , Université PSL ; INSERM U900 ; Mines Paris -PSL , Paris , France"
+]
+},
+{
+"last_name": "Scognamiglio",
+"fore_name": "Chiara",
+"affiliations": [
+"Center for Life Nano-& Neuro-Science , Istituto Italiano di Tecnologia , Rome , Italy"
+]
+},
+{
+"last_name": "Cisbani",
+"fore_name": "Evaristo",
+"affiliations": [
+"Istituto Superiore di Sanità , National Centre for Innovative Technologies in Public Health , Rome , Italy"
+]
+},
+{
+"last_name": "Blandino",
+"fore_name": "Giovanni",
+"affiliations": [
+"IRCCS Regina Elena National Cancer Institute , Rome , Italy"
+]
+},
+{
+"last_name": "Bretti",
+"fore_name": "Gabriella",
+"affiliations": [
+"Institute for Applied Computing \"Mauro Picone\" , National Research Council of Italy (CNR-IAC) , Rome , Italy"
+]
+},
+{
+"last_name": "Ninno",
+"fore_name": "Adele De",
+"affiliations": [
+"Institute for Photonics and Nanotechnologies , National Research Council of Italy (CNR-IFN) , Rome , Italy"
+]
+},
+{
+"last_name": "Frascella",
+"fore_name": "Francesca",
+"affiliations": [
+"Department of Applied Science and Technology (DISAT) and PolitoBIOMed Lab , Politecnico di Torino , Turin , Italy"
+]
+},
+{
+"last_name": "Gerardino",
+"fore_name": "Annamaria",
+"affiliations": [
+"Institute for Photonics and Nanotechnologies , National Research Council of Italy (CNR-IFN) , Rome , Italy"
+]
+},
+{
+"last_name": "Gori",
+"fore_name": "Manuele",
+"affiliations": [
+"Institute of Biochemistry and Cell Biology , National Research Council of Italy (CNR-IBBC) , Rome , Italy"
+]
+},
+{
+"last_name": "Manganaro",
+"fore_name": "Lorenzo",
+"affiliations": [
+"aizoOn Technology & Consulting , Turin , Italy"
+]
+},
+{
+"last_name": "Menci",
+"fore_name": "Marta",
+"affiliations": [
+"Departmental Faculty of Engineering , Università Campus Bio-Medico di Roma , Rome , Italy"
+]
+},
+{
+"last_name": "Napione",
+"fore_name": "Lucia",
+"affiliations": [
+"Department of Applied Science and Technology (DISAT) and PolitoBIOMed Lab , Politecnico di Torino , Turin , Italy"
+]
+},
+{
+"last_name": "Natalini",
+"fore_name": "Roberto",
+"affiliations": [
+"Institute for Applied Computing \"Mauro Picone\" , National Research Council of Italy (CNR-IAC) , Rome , Italy"
+]
+},
+{
+"last_name": "Netti",
+"fore_name": "Paolo Antonio",
+"affiliations": [
+"Interdisciplinary Research Centre on Biomaterials (CRIB) , Department of Chemical, Materials and Production Engineering , University of Naples Federico II , Naples , Italy"
+]
+},
+{
+"last_name": "Tonon",
+"fore_name": "Giovanni",
+"affiliations": [
+"Functional Genomics of Cancer Unit , Division of Experimental Oncology and Center for Omics Sciences , IRCCS San Raffaele Scientific Institute , Milan , Italy"
+]
+},
+{
+"last_name": "Martinelli",
+"fore_name": "Eugenio",
+"affiliations": [
+"Department of Electronic Engineering , University of Rome Tor Vergata , Rome , Italy"
+]
+},
+{
+"last_name": "Businaro",
+"fore_name": "Luca",
+"affiliations": [
+"Institute for Photonics and Nanotechnologies , National Research Council of Italy (CNR-IFN) , Rome , Italy"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-27",
+"sources": [
+"OpenAlex"
+],
+"fr": "Cet article discute de la complémentarité et de l'intégration entre les systèmes microphysiologiques et les jumeaux numériques.",
+"fr_long": "Les systèmes microphysiologiques et les jumeaux numériques sont combinés pour prédire la disposition des médicaments et les mécanismes des maladies. Bien que qualifiés de complémentaires, la nature exacte de cette complémentarité est rarement précisée. Le système microphysiologique mesure directement ce qui est observable dans le dispositif expérimental. Le jumeau numérique quant à lui infère et estime les états internes inobservables ainsi que les comportements non testés."
+},
+{
+"identifiers": {
+"pmid": "43243280",
+"doi": "10.1136/bmjopen-2026-123596"
+},
+"title": "PALETTE - adaptive platform trial for personalisation of sepsis treatment in children and adults: study protocol for a multinational, treatable traits-guided, adaptive, exploratory, Bayesian basket trial.",
+"abstract": "Sepsis remains a leading cause of mortality worldwide, with no effective targeted therapies beyond antimicrobials and supportive care. Previous randomised trials have largely failed, likely due to the marked biological heterogeneity of sepsis. Precision medicine approaches based on identifiable 'treatable traits' may improve outcomes by matching patients to targeted therapies. The PALETTE trial aims to evaluate a biomarker-guided, adaptive platform strategy to personalise treatment in sepsis across adult and paediatric populations. PALETTE is an international, multicentre, adaptive platform trial enrolling patients with suspected or confirmed infection and acute organ dysfunction. Patients are assessed for predefined treatable traits (including hyperinflammation, immunosuppression, coagulopathy and macrophage activation-like syndrome) using clinical criteria, biomarkers and algorithm-based tools. Eligible patients may be randomised within one or more trait-specific domains to receive targeted interventions versus standard care. The trial uses a Bayesian adaptive design with balanced randomisation within each trait and Bayesian adaptive stopping rules. Two co-primary endpoints are evaluated: all-cause mortality and life-support-free days at day 28. The platform allows the addition or removal of interventions and traits over time, enabling continuous evaluation of emerging therapies. Recruitment is planned across multiple countries and includes both adult and paediatric populat",
+"journal": {
+"iso_abbreviation": "BMJ Open",
+"title": "BMJ open"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "26"
+},
+"authors": [
+{
+"last_name": "Chaix",
+"fore_name": "Clotilde",
+"affiliations": [
+"Unité de Recherche Clinique, Hopital Saint-Louis, Paris, Île-de-France, France."
+]
+},
+{
+"last_name": "Tissieres",
+"fore_name": "Pierre",
+"affiliations": [
+"Service de réanimation pédiatrique, Médecine néonatale et Urgences pédiatriques, Hôpital Bicêtre, Le Kremlin-Bicêtre, Île-de-France, France."
+]
+},
+{
+"last_name": "Heming",
+"fore_name": "Nicholas",
+"affiliations": [
+"Institut Hospitalo-Universitaire (IHU) SEPSIS PROMETHEUS Comprehensive Sepsis Centre, Hôpital Raymond-Poincaré, Garches, France.",
+"Service de médecine intensive réanimation, Hopital Raymond-Poincare, Garches, Île-de-France, France."
+]
+},
+{
+"last_name": "Fleuriet",
+"fore_name": "Jérôme",
+"affiliations": [
+"Institut Hospitalo-Universitaire (IHU) SEPSIS PROMETHEUS Comprehensive Sepsis Centre, Hôpital Raymond-Poincaré, Garches, France."
+]
+},
+{
+"last_name": "Dinh",
+"fore_name": "Aurélien",
+"affiliations": [
+"Service de maladies infectieuses et tropicales, Hopital Raymond-Poincare, Garches, Île-de-France, France."
+]
+},
+{
+"last_name": "Helms",
+"fore_name": "Julie",
+"affiliations": [
+"Service de médecine intensive réanimation, Fédération Hospitalo-Universitaire (FHU) TARGET, Centre Hospitalier Universitaire de Strasbourg, Strasbourg, Grand Est, France."
+]
+},
+{
+"last_name": "Meziani",
+"fore_name": "Ferhat",
+"affiliations": [
+"Service de médecine intensive réanimation, Fédération Hospitalo-Universitaire (FHU) TARGET, Centre Hospitalier Universitaire de Strasbourg, Strasbourg, Grand Est, France."
+]
+},
+{
+"last_name": "Tibi",
+"fore_name": "Annick",
+"affiliations": [
+"Département Essais Cliniques, Agence Générale des Equipements et Produits de Santé, Assistance Publique - Hopitaux de Paris, Paris, Île-de-France, France."
+]
+},
+{
+"last_name": "Bugnet",
+"fore_name": "Emmanuelle",
+"affiliations": [
+"Département Essais Cliniques, Agence Générale des Equipements et Produits de Santé, Assistance Publique - Hopitaux de Paris, Paris, Île-de-France, France."
+]
+},
+{
+"last_name": "Camus",
+"fore_name": "Marine D",
+"affiliations": [
+"Direction de la Recherche Clinique et de l'innovation, Assistance Publique - Hopitaux de Paris, Paris, Île-de-France, France."
+]
+},
+{
+"last_name": "Touat",
+"fore_name": "Katya",
+"affiliations": [
+"Direction de la Recherche Clinique et de l'innovation, Assistance Publique - Hopitaux de Paris, Paris, Île-de-France, France."
+]
+},
+{
+"last_name": "Bureau",
+"fore_name": "Serge",
+"affiliations": [
+"Direction de la Recherche Clinique et de l'innovation, Assistance Publique - Hopitaux de Paris, Paris, Île-de-France, France."
+]
+},
+{
+"last_name": "Bracke",
+"fore_name": "Krista",
+"affiliations": [
+"Sepsis Stronger Together, Ghent University, Ghent, Flanders, Belgium."
+]
+},
+{
+"last_name": "Lambert",
+"fore_name": "Jérôme",
+"affiliations": [
+"Unité de Recherche Clinique, Hopital Saint-Louis, Paris, Île-de-France, France."
+]
+},
+{
+"last_name": "Vinnat",
+"fore_name": "Valentin",
+"affiliations": [
+"Unité de Recherche Clinique, Hopital Saint-Louis, Paris, Île-de-France, France."
+]
+},
+{
+"last_name": "Chevret",
+"fore_name": "Sylvie",
+"affiliations": [
+"Unité de Recherche Clinique, Hopital Saint-Louis, Paris, Île-de-France, France."
+]
+},
+{
+"last_name": "Annane",
+"fore_name": "Djillali",
+"affiliations": [
+"Institut Hospitalo-Universitaire (IHU) SEPSIS PROMETHEUS Comprehensive Sepsis Centre, Hôpital Raymond-Poincaré, Garches, France djillali.annane@aphp.fr.",
+"Service de médecine intensive réanimation, Hopital Raymond-Poincare, Garches, Île-de-France, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"bio"
+],
+"got": "2026-12-27",
+"sources": [
+"PubMed"
+],
+"fr": "Un essai adaptatif multinational évalue une stratégie personnalisée guidée par des biomarqueurs pour traiter la septicémie.",
+"fr_long": "La septicémie reste une cause majeure de mortalité sans thérapie ciblée en raison de sa forte hétérogénéité biologique. L'essai PALETTE utilise une approche de médecine de précision basée sur des traits traitables pour personnaliser les traitements. Cet essai international multicentrique évalue une stratégie adaptative guidée par biomarqueurs chez des patients adultes et pédiatriques. Cette méthode vise à améliorer les résultats cliniques en associant les patients à des thérapies adaptées."
+},
 {
 "identifiers": {
 "pmid": "43242203",
@@ -168,11 +1551,13 @@
 ],
 "source": "PubMed",
 "themes": [
-"bio"
+"bio",
+"hemo"
 ],
 "got": "2026-12-26",
 "sources": [
-"PubMed"
+"PubMed",
+"OpenAlex"
 ],
 "fr": "L'étude évalue l'utilisation réelle des échanges plasmatiques et de l'immuno-adsorption dans les neuropathies inflammatoires réfractaires.",
 "fr_long": "Les échanges plasmatiques et l'immuno-adsorption sont des techniques de filtration utilisées dans la polyradiculoneuropathie inflammatoire démyélinisante chronique réfractaire. Une cohorte internationale multicentrique a examiné la réponse thérapeutique à ces traitements d'induction et de maintenance. Les cliniciens ont mesuré l'amélioration clinique dans les quatre semaines suivant l'intervention. L'étude rapporte également les taux de rechute et les délais d'efficacité."
@@ -6279,7 +7664,8 @@
 ],
 "got": "2026-12-23",
 "sources": [
-"PubMed"
+"PubMed",
+"OpenAlex"
 ],
 "fr": "Le cas décrit des mutations du gène RNF213 associées à un trouble prénatal sévère avec dysfonctionnement cardiaque.",
 "fr_long": "Le gène RNF213 est un déterminant majeur de la maladie de Moyamoya, habituellement observée chez l'adulte. Des variants pédiatriques plus sévères touchent également d'autres organes mais aucun cas fœtal n'avait été documenté. Les auteurs rapportent le cas d'un fœtus féminin décédé in utero avec des atteintes cardiaques et un hydramnios. Cette observation élargit le spectre phénotypique des mutations de RNF213 à la période prénatale."

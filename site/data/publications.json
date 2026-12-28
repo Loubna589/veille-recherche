@@ -1,7 +1,707 @@
 {
-"generated": "2026-12-27",
+"generated": "2026-12-28",
 "erreurs": [],
 "articles": [
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.37051/mir-35-002357",
+"openalex": "W7254847984"
+},
+"title": "Hémostase et cirrhose : to bleed or not to bleed ? Telle est la question du réanimateur !",
+"abstract": "En réanimation, le patient cirrhotique est classiquement perçu comme à haut risque hémorragique, en raison de la diminution du taux de prothrombine (TP), l’élévation de l’International Normalized Ratio (INR), la thrombopénie et la diminution des facteurs de coagulation plasmatiques. Les données physiopathologiques et cliniques récentes ont profondément remis en question ce dogme. La cirrhose est désormais reconnue comme un état d'« hémostase rééquilibrée » (rebalanced hemostasis), résultant d'une diminution parallèle des facteurs procoagulants et anticoagulants. Cet équilibre demeure toutefois fragile et dynamique, particulièrement susceptible de se déséquilibrer sous l'effet de facteurs intercurrents tels que le sepsis, l'insuffisance rénale ou les défaillances d'organes. Les anomalies de l’hémostase primaire, notamment la thrombopénie, sont partiellement compensées par l’augmentation du facteur von Willebrand et la diminution de l’ADAMTS13. Par ailleurs, les tests fonctionnels tels que la génération de thrombine, la thromboélastographie ou la thromboélastométrie rotationnelle, dont certains sont disponibles et potentiellement utiles au lit du patient, ont montré que la génération de thrombine reste préservée voire augmentée chez le patient cirrhotique, malgré un INR élevé, ce qui rend ce dernier inadapté à l’évaluation du risque hémorragique. Le fibrinogène apparaît comme un marqueur plus pertinent, tandis que les anomalies de la fibrinolyse jouent un rôle central dans cert",
+"journal": {
+"iso_abbreviation": "Médecine Intensive Réanimation",
+"title": "Médecine Intensive Réanimation"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "27"
+},
+"authors": [
+{
+"last_name": "Pinceaux",
+"fore_name": "Kieran",
+"affiliations": [
+"CHU de Rennes, Rennes, France"
+]
+},
+{
+"last_name": "L’Hermite",
+"fore_name": "Sébastien",
+"affiliations": [
+"CHU de Rennes, Rennes, France"
+]
+},
+{
+"last_name": "Artru",
+"fore_name": "Florent",
+"affiliations": [
+"CHU de Rennes, Rennes, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-28",
+"sources": [
+"OpenAlex"
+],
+"fr": "La réévaluation de l'hémostase chez le patient cirrhotique en réanimation remet en cause le risque hémorragique.",
+"fr_long": "En réanimation, le patient cirrhotique était perçu comme étant à haut risque hémorragique à cause de ses paramètres biologiques. Les données récentes montrent que la cirrhose correspond plutôt à un état d'hémostase rééquilibrée entre facteurs procoagulants et anticoagulants. Cet équilibre reste fragile et sensible aux variations cliniques."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "",
+"openalex": "W7254821556"
+},
+"title": "Phytochemical analysis of sub-fractions derived from the ether extract of the red algal genus Laurencia",
+"abstract": "Algae are an important source of structurally diverse natural products. Species of the genus Laurencia are particularly noteworthy for their abundance of halogenated secondary metabolites, especially sesquiterpenes, monoterpenes, and C15-acetogenins. This study aimed to investigate and identify the secondary metabolites present in the ether extract of the red alga Laurencia sp., collected from the eastern Algerian coast, using gas chromatography–mass spectrometry (GC–MS) analysis. The application of this technique resulted in the separation and identification of numerous chemical constituents, most of which belonged to the steroid class, including: Cholestan-3-one 2; Cholest-7-en-3-one (5a) 3 ; 22,23-Dyhydrospinasterone 4; Lanost-8-en-3-ol, (3b) 7; 9,19-Cyclolanostan-3-ol, 24-Methylène, (3b) 9; Cholestanol 16; Ergostanol 17; Ergost-8-en-3-ol, 14-Methyl, (3b, 5b) 18 and Stigmastan-3-ol, (3b, 5a) 19, in addition to other compounds, such as: Squalene 1; Butylated Hydroxytoluene 5; Phytol 6; b-Amyrin 8; Cyclododecane 10; Eurucylamide 11; Docozanoique acid 12; 9-Octadecanoic acid (E) 13; Octadecanoic acid 14 and Thiophene, 3-methyl-2-pentadecyl 15. The structures of these compounds were elucidated by comparison with published literature data. A review of the available literature on the genus Laurencia, with particular emphasis on sterol constituents, suggests that most of the sterols identified in this study have not previously been reported from this genus.",
+"journal": {
+"iso_abbreviation": "International Journal of Natural and Engineering Sciences",
+"title": "International Journal of Natural and Engineering Sciences"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "25"
+},
+"authors": [
+{
+"last_name": "Kolli",
+"fore_name": "Elhadj",
+"affiliations": [
+"Laboratory of LSPN, Faculty of Science and Technology , University of May 8, 1945 Guelma"
+]
+},
+{
+"last_name": "Kedjadja",
+"fore_name": "Allaoua",
+"affiliations": [
+"University of August 20 , 1955 , Faculty of Science ,"
+]
+},
+{
+"last_name": "Zeroual",
+"fore_name": "Samir",
+"affiliations": [
+"University Mohamed Khider , Faculty of Exact Sciences and Nature Sciences and the Life , Laboratory of Genetics , Biotechnology and Valorization of Bio-resources , Biskra , Algeria"
+]
+},
+{
+"last_name": "Habibatni",
+"fore_name": "Sofiane",
+"affiliations": [
+"University of Abbes Laghrour , Faculty of Nature and Life Sciences, Biotechnology, Water, Environment and Health Laboratory , Khenchela , Algeria"
+]
+},
+{
+"last_name": "Benayache",
+"fore_name": "Samir",
+"affiliations": [
+"Department of Chemistry , Skikda 21000 , Algeria",
+"University of Mentouri Brothers Constantine"
+]
+},
+{
+"last_name": "Benayache",
+"fore_name": "Fadila",
+"affiliations": [
+"University of Mentouri Brothers Constantine"
+]
+},
+{
+"last_name": "Kornprobst",
+"fore_name": "Jeau-Michel",
+"affiliations": [
+"University of Nantes , Faculty of Pharmacy , ISOMer Institute , SMAB group , B. P. 1024 , 44035 Nantes , Cedex 01 , France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-28",
+"sources": [
+"OpenAlex"
+],
+"fr": "Analyse phytochimique par chromatographie des métabolites secondaires de l'algue rouge Laurencia sp. en Algérie.",
+"fr_long": "Les algues du genre Laurencia sont connues pour leurs métabolites secondaires variés. Ce travail visait à analyser l'extrait d'éther d'une espèce récoltée sur la côte algérienne. La chromatographie couplée à la spectrométrie de masse a permis d'identifier de nombreux constituants, principalement des stéroïdes."
+},
+{
+"identifiers": {
+"pmid": "43240795",
+"doi": "10.1016/j.jogoh.2026.103361",
+"openalex": "W7213415066"
+},
+"title": "Total vaginal NOTES hysterectomy: a standardized ten-step technique (with video)",
+"abstract": "",
+"journal": {
+"iso_abbreviation": "Journal of Gynecology Obstetrics and Human Reproduction",
+"title": "Journal of Gynecology Obstetrics and Human Reproduction"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "24"
+},
+"authors": [
+{
+"last_name": "MANSOOR",
+"fore_name": "Aslam",
+"affiliations": [
+"Department of Gynecology and Obstetrics, Centre Hospitalier Paul Ardier, Issoire, France. Electronic address: amansoor@ch-issoire.fr"
+]
+},
+{
+"last_name": "Bourdin",
+"fore_name": "J.",
+"affiliations": [
+"Department of Gynecology and Obstetrics, Clermont-Ferrand University Hospital, Clermont-Ferrand, France"
+]
+},
+{
+"last_name": "Velemir",
+"fore_name": "Luka",
+"affiliations": [
+"Department of Gynecology and Obstetrics, Polyclinique Santa Maria, Nice, France"
+]
+},
+{
+"last_name": "Curinier",
+"fore_name": "Sandra",
+"affiliations": [
+"Department of Gynecology and Obstetrics, Clermont-Ferrand University Hospital, Clermont-Ferrand, France"
+]
+},
+{
+"last_name": "Canis",
+"fore_name": "Michel J.",
+"affiliations": [
+"Department of Gynecology and Obstetrics, Clermont-Ferrand University Hospital, Clermont-Ferrand, France"
+]
+},
+{
+"last_name": "Bruhat",
+"fore_name": "Clément",
+"affiliations": [
+"Department of Gynecology and Obstetrics, Centre Hospitalier Paul Ardier, Issoire, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-28",
+"sources": [
+"OpenAlex"
+],
+"fr": "Description d'une technique chirurgicale standardisée en dix étapes pour l'hystérectomie vaginale NOTES.",
+"fr_long": "Aucun résumé n'est fourni pour cet article concernant une technique chirurgicale. Le titre indique qu'il s'agit d'une hystérectomie vaginale NOTES en dix étapes avec vidéo. Aucune information supplémentaire n'est disponible dans le texte."
+},
+{
+"identifiers": {
+"pmid": "43243013",
+"doi": "10.1016/j.euroneuro.2026.113907",
+"openalex": "W7164882242"
+},
+"title": "Large fluid - crystallised discrepancy profiles as a pragmatic cross-sectional proxy for an atypical cognitive trajectory in bipolar disorder: a multi-cohort reproducibility and meta-analytic study from the ICONIC‐BD",
+"abstract": "A large within-person discrepancy between fluid and crystallised cognition may represent a sensitive cross-sectional proxy for an atypical cognitive trajectory. However, this proxy has not been widely studied in bipolar disorder (BD), and replication data regarding the prevalence and predictors of large discrepancy profiles in BD are therefore lacking. Using a shared analytic pipeline, we analysed cross-sectional cognitive data from 16 independent BD cohorts across 10 countries (n = 3339). Fluid-crystallised discrepancy profiles (FCDPs) were defined as the within-cohort standardised difference between fluid and crystallised cognition. A large (≥0.5SD difference) negative FCDP (reflecting a fluid cognition weakness) was taken as a proxy for an atypical cognitive trajectory. We estimated the prevalence of large FCDPs in each cohort and examined sociodemographic and clinical predictors using regression, then compared, synthesised, and meta-analysed the results. In two cohorts with prospective data, we calculated FCDPs in follow up data as well as longitudinal short-term (∼1-2 years) fluid cognitive change scores. The pooled prevalence of large FCDPs was 34%, with similar proportions across cohorts despite differences in age, illness duration and clinical features. Clinical course variables showed little or no association with large FCDPs. In the prospective cohorts, large FCDPs were highly stable over ∼2 years but largely unrelated to short-term longitudinal cognitive change. No",
+"journal": {
+"iso_abbreviation": "European Neuropsychopharmacology",
+"title": "European Neuropsychopharmacology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "26"
+},
+"authors": [
+{
+"last_name": "Rheenen",
+"fore_name": "Tamsyn E. Van",
+"affiliations": [
+"Department of Psychiatry, Faculty of Medicine Dentistry and Health Sciences, University of Melbourne, Melbourne, Australia; Centre for Mental Health and Brain Sciences, School of Health Sciences, Swinburne University, Melbourne, Australia. Electronic address: tamsyn.van@unimelb.edu.au"
+]
+},
+{
+"last_name": "Ringin",
+"fore_name": "Elysha",
+"affiliations": [
+"Department of Psychiatry, Faculty of Medicine Dentistry and Health Sciences, University of Melbourne, Melbourne, Australia"
+]
+},
+{
+"last_name": "Pantelis",
+"fore_name": "Christos",
+"affiliations": [
+"Department of Psychiatry, Faculty of Medicine Dentistry and Health Sciences, University of Melbourne, Melbourne, Australia; Florey Institute of Neuroscience and Mental Health, The University of Melbourne, Parkville, VIC, Australia; Monash Institute of Pharmaceutical Sciences (MIPS), Monash University, Royal Parade, Parkville, Victoria, Australia"
+]
+},
+{
+"last_name": "Young",
+"fore_name": "Allan H",
+"affiliations": [
+"Department of Brain Sciences, Faculty of Medicine, Imperial College London, London, UK; Department of Psychological Medicine, Institute of Psychiatry, Psychology and Neuroscience, King's College London, London, UK"
+]
+},
+{
+"last_name": "Yocum",
+"fore_name": "Anastasia K.",
+"affiliations": [
+"Department of Psychiatry, University of Michigan, Ann Arbor, MI, United States"
+]
+},
+{
+"last_name": "Yatham",
+"fore_name": "Lakshmi N.",
+"affiliations": [
+"Department of Psychiatry, University of British Columbia, Vancouver, Canada"
+]
+},
+{
+"last_name": "Yalın",
+"fore_name": "Nefize",
+"affiliations": [
+"Department of Psychological Medicine, Institute of Psychiatry, Psychology and Neuroscience, King's College London, London, UK"
+]
+},
+{
+"last_name": "Wong",
+"fore_name": "Timothy R.",
+"affiliations": [
+"Youth Mental Health and Technology Team, Brain and Mind Centre, University of Sydney, Australia"
+]
+},
+{
+"last_name": "Vieta",
+"fore_name": "Eduard",
+"affiliations": [
+"Bipolar and Depressive Disorders Unit, Hospital Clínic de Barcelona, Barcelona, Spain; Departament de Medicina, Facultat de Medicina i Ciències de la Salut, Institut de Neurociències (UBNeuro), Universitat de Barcelona (UB), Barcelona, Spain; Fundació Clínic-Institut d'Investigacions Biomèdiques August Pi I Sunyer (IDIBAPS), Barcelona, Spain; Centro de Investigación Biomédica en Red de Salud Mental (CIBERSAM), Instituto de Salud Carlos III, Barcelona, Spain"
+]
+},
+{
+"last_name": "Tsapekos",
+"fore_name": "Dimosthenis",
+"affiliations": [
+"Department of Brain Sciences, Faculty of Medicine, Imperial College London, London, UK; Department of Psychological Medicine, Institute of Psychiatry, Psychology and Neuroscience, King's College London, London, UK"
+]
+},
+{
+"last_name": "Torres",
+"fore_name": "Ivan J.",
+"affiliations": [
+"Department of Psychiatry, University of British Columbia, Vancouver, Canada"
+]
+},
+{
+"last_name": "Topolski",
+"fore_name": "Natasha L",
+"affiliations": [
+"Faillace Department of Psychiatry and Behavioral Sciences, McGovern Medical School, University of Texas Health Science Center at Houston, (UTHealth), 77054, Houston, TX, USA; Center of Excellence in Mood Disorders, The University of Texas Health Science Center at Houston, 1941 East Rd, 77054, Houston, TX, USA; Neuroscience Graduate Program, The University of Texas MD Anderson Cancer Center UTHealth Graduate School of Biomedical Sciences, 77054, Houston, TX, USA"
+]
+},
+{
+"last_name": "Sutherland",
+"fore_name": "Ashley",
+"affiliations": [
+"Department of Psychiatry, University of California San Diego, La Jolla, CA, USA"
+]
+},
+{
+"last_name": "Strawbridge",
+"fore_name": "Rebecca",
+"affiliations": [
+"Department of Psychological Medicine, Institute of Psychiatry, Psychology and Neuroscience, King's College London, London, UK"
+]
+},
+{
+"last_name": "Solé",
+"fore_name": "Brisa",
+"affiliations": [
+"Bipolar and Depressive Disorders Unit, Hospital Clínic de Barcelona, Barcelona, Spain; Institut d'Investigacions Biomèdiques August Pi i Sunyer (IDIBAPS), Department of Child and Adolescent Psychiatry and Psychology, 2025SGR00427, Institut Clinic de Neurociències, Hospital Clínic Barcelona, Barcelona, Spain"
+]
+},
+{
+"last_name": "Soares",
+"fore_name": "Jair C.",
+"affiliations": [
+"Faillace Department of Psychiatry and Behavioral Sciences, McGovern Medical School, University of Texas Health Science Center at Houston, (UTHealth), 77054, Houston, TX, USA; Neuroscience Graduate Program, The University of Texas MD Anderson Cancer Center UTHealth Graduate School of Biomedical Sciences, 77054, Houston, TX, USA; Center of Excellence in Mood Disorders, Faillace Department of Psychiatry and Behavioral Sciences, McGovern Medical School, The University of Texas Health Science Center at Houston, 1941 East Rd, 77054, Houston, TX, USA; UTHealth Houston School of Behavioral Health Sciences, 1941 East Rd, Houston, TX, 77054, USA"
+]
+},
+{
+"last_name": "Scott",
+"fore_name": "Elizabeth",
+"affiliations": [
+"Youth Mental Health and Technology Team, Brain and Mind Centre, University of Sydney, Australia"
+]
+},
+{
+"last_name": "Schwan",
+"fore_name": "Raymund",
+"affiliations": [
+"Université de Lorraine, Inserm U 1114, Pôle Hospitalo-Universitaire de Psychiatrie d'Adultes et d'Addictologie CPN, Laxou, France"
+]
+},
+{
+"last_name": "Ryan",
+"fore_name": "Kelly A.",
+"affiliations": [
+"Department of Psychiatry, University of Michigan, Ann Arbor, MI, United States"
+]
+},
+{
+"last_name": "Roux",
+"fore_name": "Paul",
+"affiliations": [
+"Service Hospitalo-Universitaire de psychiatrie d'adulte et d'addictologie, Centre Hospitalier de Versailles; INSERM UMR1018, DisAP-Moods-CESP, Université de Versailles Saint-Quentin-en-Yvelines, Université Paris-Saclay, Gif-sur-Yvette, France; Service de Psychiatrie du secteur 78G18, Centre Hospitalier de Plaisir, Plaisir, France"
+]
+},
+{
+"last_name": "Reddy",
+"fore_name": "Rajakumari Pampa",
+"affiliations": [
+"Department of Psychiatry, University of British Columbia, Vancouver, Canada"
+]
+},
+{
+"last_name": "Porter",
+"fore_name": "Richard",
+"affiliations": [
+"Department of Psychological Medicine, University of Otago, Christchurch, New Zealand; Specialist Mental Health Services, Te Whatu Ora: Health New Zealand, Christchurch, New Zealand"
+]
+},
+{
+"last_name": "Pompili",
+"fore_name": "Enrico",
+"affiliations": [
+"Integrated Department of Mental Health, Child and Adolescent Neuropsychiatry, and Addictive Disorders. ASL Rome 5 Colleferro, Rome. Italy"
+]
+},
+{
+"last_name": "Polosan",
+"fore_name": "Mircea",
+"affiliations": [
+"Univerisity of Grenoble Alpes, CHU de Grenoble et des Alpes, Grenoble Institut des Neurosciences (GIN) Inserm U 1216, Grenoble, France"
+]
+},
+{
+"last_name": "Orhan",
+"fore_name": "Melis",
+"affiliations": [
+"Department of Research and Innovation, GGZ inGeest, Amsterdam, Netherlands"
+]
+},
+{
+"last_name": "Emilie",
+"fore_name": "Olie",
+"affiliations": [
+"IGF, Univ. Montpellier, CNRS, INSERM, Department of Emergency Psychiatry and Acute Care, CHU Montpellier, Fondation Fondamental, Montpellier, France"
+]
+},
+{
+"last_name": "Nicolo",
+"fore_name": "Giuseppe",
+"affiliations": [
+"Integrated Department of Mental Health, Child and Adolescent Neuropsychiatry, and Addictive Disorders. ASL Rome 5 Colleferro, Rome. Italy"
+]
+},
+{
+"last_name": "Moot",
+"fore_name": "Will",
+"affiliations": [
+"Department of Psychological Medicine, University of Otago, Christchurch, New Zealand"
+]
+},
+{
+"last_name": "Miskowiak",
+"fore_name": "Kamilla Woznica",
+"affiliations": [
+"Neurocognition and Emotion Across Disorders of the Brain (NEAD) Centre, Mental Health Centre Copenhagen, Copenhagen, Denmark"
+]
+},
+{
+"last_name": "Mentuccia",
+"fore_name": "Valentina",
+"affiliations": [
+"Integrated Department of Mental Health, Child and Adolescent Neuropsychiatry, and Addictive Disorders. ASL Rome 5 Colleferro, Rome. Italy"
+]
+},
+{
+"last_name": "McInnis",
+"fore_name": "Melvin G.",
+"affiliations": [
+"Department of Psychiatry, University of Michigan, Ann Arbor, MI, United States"
+]
+},
+{
+"last_name": "Martínez‐Arán",
+"fore_name": "Anabel",
+"affiliations": [
+"Bipolar and Depressive Disorders Unit, Hospital Clínic de Barcelona, Barcelona, Spain; Fundació Clínic-Institut d'Investigacions Biomèdiques August Pi I Sunyer (IDIBAPS), Barcelona, Spain; Centro de Investigación Biomédica en Red de Salud Mental (CIBERSAM), Instituto de Salud Carlos III, Barcelona, Spain; Departament de Psicologia Clínica i Psicobiologia, Facultat de Medicina i Ciències de la Salut, Institut de Neurociències (UBNeuro), Universitat de Barcelona (UB), Barcelona, Spain"
+]
+},
+{
+"last_name": "Majd",
+"fore_name": "Marzieh",
+"affiliations": [
+"Department of Psychiatry, Brigham and Women's Hospital, Boston, MA, USA; Department of Psychiatry, Harvard Medical School, Boston, MA, USA"
+]
+},
+{
+"last_name": "M’Baïlara",
+"fore_name": "Katia",
+"affiliations": [
+"Centre expert Trouble bipolaire, Pôle de Psychiatrie Générale et Universitaire, Centre Hospitalier Charles Perrens, Bordeaux, France; Univ. Bordeaux, LabPsy, UR 4139, F-33000 Bordeaux, France"
+]
+},
+{
+"last_name": "Lefrere",
+"fore_name": "Antoine",
+"affiliations": [
+"Pôle de Psychiatrie, Assistance Publique Hôpitaux de Marseille, Marseille, France"
+]
+},
+{
+"last_name": "Leboyer",
+"fore_name": "Marion",
+"affiliations": [
+"Département Médico-Universitaire de Psychiatrie et d'Addictologie (DMU IMPACT), University Paris-Est Créteil (UPEC); INSERM U955, IMRB, Translational NeuroPsychiatry laboratory; Fondation FondaMental; University Hospital Henri Mondor (AP-HP), Créteil 94000, France"
+]
+},
+{
+"last_name": "Klaus",
+"fore_name": "Federica",
+"affiliations": [
+"Department of Psychiatry, University of California San Diego, La Jolla, CA, USA"
+]
+},
+{
+"last_name": "Kjærstad",
+"fore_name": "Hanne Lie",
+"affiliations": [
+"Neurocognition and Emotion Across Disorders of the Brain (NEAD) Centre, Mental Health Centre Copenhagen, Copenhagen, Denmark"
+]
+},
+{
+"last_name": "Kessing",
+"fore_name": "Lars Vedel",
+"affiliations": [
+"Department of Clinical Medicine, University of Copenhagen, Copenhagen, Denmark; Copenhagen Affective Disorder research Center (CADIC), Psychiatric Center Copenhagen, Denmark"
+]
+},
+{
+"last_name": "Hickie",
+"fore_name": "Ian Bernard",
+"affiliations": [
+"Youth Mental Health and Technology Team, Brain and Mind Centre, University of Sydney, Australia"
+]
+},
+{
+"last_name": "Haffen",
+"fore_name": "E",
+"affiliations": [
+"Clinical Psychiatry Department, Treatment-Resistant Depression Fondamental Expert Center, EA 481 Neurosciences, Bourgogne Franche Comté University, Besançon, France"
+]
+},
+{
+"last_name": "Godin",
+"fore_name": "Ophélia",
+"affiliations": [
+"Univ Paris Est Créteil, INSERM U955, IMRB, Team Translational NeuroPsychiatry, Fondation Fondamental, Créteil, France"
+]
+},
+{
+"last_name": "Fries",
+"fore_name": "Gabriel Rodrigo",
+"affiliations": [
+"Faillace Department of Psychiatry and Behavioral Sciences, McGovern Medical School, University of Texas Health Science Center at Houston, (UTHealth), 77054, Houston, TX, USA; Neuroscience Graduate Program, The University of Texas MD Anderson Cancer Center UTHealth Graduate School of Biomedical Sciences, 77054, Houston, TX, USA; Center of Excellence in Mood Disorders, Faillace Department of Psychiatry and Behavioral Sciences, McGovern Medical School, The University of Texas Health Science Center at Houston, 1941 East Rd, 77054, Houston, TX, USA; UTHealth Houston School of Behavioral Health Sciences, 1941 East Rd, Houston, TX, 77054, USA"
+]
+},
+{
+"last_name": "Eyler",
+"fore_name": "Lisa",
+"affiliations": [
+"Department of Psychiatry, University of California San Diego, La Jolla, CA, USA"
+]
+},
+{
+"last_name": "Etain",
+"fore_name": "Bruno",
+"affiliations": [
+"Hôpital Fernand Widal, Département de Psychiatrie et de Médecine Addictologique, Université Paris Cité, INSERM UMR-S 1144, Optimisation Thérapeutique en Neuropharmacologie OTeN, Paris, France; Fondation Fondamental; AP-HP, Groupe Hospitalo-Universitaire AP-HP Nord, DMU Neurosciences, Paris, France"
+]
+},
+{
+"last_name": "Dubertret",
+"fore_name": "Caroline",
+"affiliations": [
+"Université Paris Cité, INSERM UMR1266, AP-HP, Groupe Hospitalo-Universitaire AP-HP Nord, DMU ESPRIT, service de Psychiatrie et Addictologie, Hôpital Louis Mourier, Colombes, France"
+]
+},
+{
+"last_name": "Douglas",
+"fore_name": "Katie",
+"affiliations": [
+"Department of Psychological Medicine, University of Otago, Christchurch, New Zealand"
+]
+},
+{
+"last_name": "Dols",
+"fore_name": "Annemieke",
+"affiliations": [
+"Department of Psychiatry, Division Brain, University Medical Center Utrecht, Utrecht University, Utrecht, Netherlands"
+]
+},
+{
+"last_name": "Crouse",
+"fore_name": "Jacob J.",
+"affiliations": [
+"Youth Mental Health and Technology Team, Brain and Mind Centre, University of Sydney, Australia"
+]
+},
+{
+"last_name": "Bernabei",
+"fore_name": "Laura",
+"affiliations": [
+"Integrated Department of Mental Health, Child and Adolescent Neuropsychiatry, and Addictive Disorders. ASL Rome 5 Colleferro, Rome. Italy"
+]
+},
+{
+"last_name": "Burdick",
+"fore_name": "Katherine",
+"affiliations": [
+"Department of Psychiatry, Columbia University Medical Center and New York State Psychiatric Institute, NY, USA"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"athero"
+],
+"got": "2026-12-28",
+"sources": [
+"OpenAlex"
+],
+"fr": "Évaluation par méta-analyse des profils de discordance cognitive dans les troubles bipolaires à partir de plusieurs cohortes.",
+"fr_long": "Une forte discordance entre cognition fluide et cristallisée peut indiquer une trajectoire cognitive atypique. Ce marqueur a été analysé chez 3339 patients répartis dans 16 cohortes internationales. L'objectif était d'évaluer la reproductibilité et la prévalence de ces profils de discordance dans le trouble bipolaire."
+},
+{
+"identifiers": {
+"pmid": "43242756",
+"doi": "10.1093/bjd/ljag556",
+"openalex": "W7254778416"
+},
+"title": "Survival after diagnosis of melanoma in Norway 1983–2019: trends by tumour thickness and spread of disease",
+"abstract": "BACKGROUND: Melanoma thickness and disease spread at diagnosis are important prognostic factors. OBJECTIVES: We investigated net survival, conditional net survival, and cumulative incidence of melanoma-specific and other-cause deaths according to tumour thickness and spread. We also compared melanoma deaths before and after systemic therapy introduction in Norway for metastatic melanoma. METHODS: We ascertained all melanomas diagnosed 1983-2019 from the Cancer Registry of Norway, and estimated net survival up to 15 years, conditional net survival, and cumulative incidence of deaths from melanoma or other causes. We stratified by sex, thickness (T1: ≤1.0; T2: >1.0-2.0; T3: >2.0-4.0; T4: >4.0 mm) and disease spread (localized, regional, distant), and by age, site and histopathology (localized melanoma). RESULTS: Among 44,337 melanoma patients, 17,297 with localized T1 tumours had almost 100% net survival over 15 years. For localized T2-T4 melanoma, net survival decreased with increasing T category from 78% (T2) to 38% (T4) in men at 15 years, and from 81% to 51% in women, regardless of age, site and subtype. Inverse trends also occurred for T2-T4 tumours with regional spread. Five-year net survival conditional on being alive 5 years after localized melanoma diagnosis, ranged from 92% for T2 to 80% for T4 melanoma in men and from 95% to 90% in women. Other-cause deaths exceeded melanoma-specific deaths throughout 15 years after localized T1 melanoma, and after 5 years (women) an",
+"journal": {
+"iso_abbreviation": "British Journal of Dermatology",
+"title": "British Journal of Dermatology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "26"
+},
+"authors": [
+{
+"last_name": "Rimal",
+"fore_name": "Raju",
+"affiliations": [
+"Oslo Centre for Biostatistics and Epidemiology, Department of Biostatistics, Institute of Basic Medical Sciences, University of Oslo , Oslo, Norway"
+]
+},
+{
+"last_name": "Robsahm",
+"fore_name": "Trude Eid",
+"affiliations": [
+"Department of Research, Cancer Registry of Norway, Norwegian Institute of Public Health , Oslo ,"
+]
+},
+{
+"last_name": "Green",
+"fore_name": "Adèle C.",
+"affiliations": [
+"Department of Population Health, QIMR Berghofer Medical Research Institute , Brisbane, Australia",
+"School of Biological Sciences, University of Manchester , Manchester, UK"
+]
+},
+{
+"last_name": "Ghiasvand",
+"fore_name": "Reza",
+"affiliations": [
+"Department of Research, Cancer Registry of Norway, Norwegian Institute of Public Health , Oslo ,",
+"Oslo Centre for Biostatistics and Epidemiology, Oslo University Hospital , Oslo, Norway"
+]
+},
+{
+"last_name": "Rueegg",
+"fore_name": "Corina S.",
+"affiliations": [
+"Epidemiology, Biostatistics & Prevention Institute (EBPI), University of Zurich , Zurich, Switzerland",
+"Oslo Centre for Biostatistics and Epidemiology, Oslo University Hospital , Oslo, Norway"
+]
+},
+{
+"last_name": "Bassarova",
+"fore_name": "Assia V.",
+"affiliations": [
+"Department of Pathology, Oslo University Hospital – Ullevål , Oslo, Norway"
+]
+},
+{
+"last_name": "Gjersvik",
+"fore_name": "Petter Jensen",
+"affiliations": [
+"Department of Dermatology, Institute of Clinical Medicine, University of Oslo , Oslo, Norway"
+]
+},
+{
+"last_name": "Weiderpass",
+"fore_name": "Elisabete",
+"affiliations": [
+"International Agency for Research on Cancer , Lyon, France"
+]
+},
+{
+"last_name": "Møller",
+"fore_name": "Bjørn",
+"affiliations": [
+"Department of Registration, Cancer Registry of Norway , Oslo ,"
+]
+},
+{
+"last_name": "Perrier",
+"fore_name": "Flavie",
+"affiliations": [
+"Oslo Centre for Biostatistics and Epidemiology, Department of Biostatistics, Institute of Basic Medical Sciences, University of Oslo , Oslo, Norway"
+]
+},
+{
+"last_name": "Veierød",
+"fore_name": "Marit Bragelien",
+"affiliations": [
+"Oslo Centre for Biostatistics and Epidemiology, Department of Biostatistics, Institute of Basic Medical Sciences, University of Oslo , Oslo, Norway"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"immuno"
+],
+"got": "2026-12-28",
+"sources": [
+"OpenAlex"
+],
+"fr": "Analyse de la survie du mélanome en Norvège de 1983 à 2019 selon l'épaisseur tumorale et l'extension.",
+"fr_long": "L'épaisseur tumorale et l'extension au diagnostic sont des facteurs pronostiques majeurs du mélanome. Les auteurs ont analysé les données du registre norvégien du cancer entre 1983 et 2019. Ils ont estimé la net-survie jusqu'à 15 ans et la mortalité spécifique en fonction de ces paramètres."
+},
 {
 "identifiers": {
 "pmid": "43242702",
@@ -432,7 +1132,8 @@
 ],
 "got": "2026-12-27",
 "sources": [
-"PubMed"
+"PubMed",
+"OpenAlex"
 ],
 "fr": "Le protocole de l'essai RECOVER-AV évalue l'efficacité et la sécurité d'une thrombectomie mécanique par aspiration pour l'embolie pulmonaire.",
 "fr_long": "L'embolie pulmonaire aiguë à risque intermédiaire-élevé est associée à une morbidité et une mortalité importantes malgré l'anticoagulation. La thrombectomie mécanique sans lysse émerge comme une stratégie de reperfusion prometteuse pour éliminer rapidement les caillots. L'essai clinique prospectif RECOVER-AV est conçu pour évaluer le système AlphaVac chez ces patients. L'objectif est de mesurer la sécurité, l'efficacité et les résultats fonctionnels à long terme."
@@ -1376,11 +2077,13 @@
 ],
 "source": "PubMed",
 "themes": [
-"bio"
+"bio",
+"hemo"
 ],
 "got": "2026-12-27",
 "sources": [
-"PubMed"
+"PubMed",
+"OpenAlex"
 ],
 "fr": "Un essai adaptatif multinational évalue une stratégie personnalisée guidée par des biomarqueurs pour traiter la septicémie.",
 "fr_long": "La septicémie reste une cause majeure de mortalité sans thérapie ciblée en raison de sa forte hétérogénéité biologique. L'essai PALETTE utilise une approche de médecine de précision basée sur des traits traitables pour personnaliser les traitements. Cet essai international multicentrique évalue une stratégie adaptative guidée par biomarqueurs chez des patients adultes et pédiatriques. Cette méthode vise à améliorer les résultats cliniques en associant les patients à des thérapies adaptées."

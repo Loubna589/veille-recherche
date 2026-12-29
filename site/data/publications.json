@@ -1,7 +1,1343 @@
 {
-"generated": "2026-12-28",
-"erreurs": [],
+"generated": "2026-12-29",
+"erreurs": [
+"OpenAlex onco : HTTP Error 429: Too Many Requests"
+],
 "articles": [
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1055/a-3037-6921",
+"openalex": "W7254880514"
+},
+"title": "Are Soluble Platelet Biomarkers Valid Surrogates for Platelet Function Tests? A Systematic Review and Individual Patient Data Meta-analysis",
+"abstract": "Background. Soluble platelet-derived biomarkers are widely used as surrogates for platelet reactivity, but whether they reflect the reactivity captured by platelet function tests (PFT) has not been systematically assessed. Objectives. To determine the strength of the association between soluble platelet-derived biomarkers and platelet reactivity measured by PFT in cardiovascular patients. Methods. We conducted a systematic review and individual patient data meta-analysis. Embase, Web of Science and PubMed were searched for studies reporting both a soluble platelet biomarker and a PFT in patients with cardiovascular disease. Corresponding authors were invited to contribute individual patient data. Associations were quantified by Spearman correlation. Results. Nine studies provided data, yielding six cohorts and 1,415 patients. Three biomarkers were analyzable: soluble P-selectin (sCD62P), soluble CD40 ligand (sCD40L) and platelet factor 4 (PF4). Across 13 estimable biomarker–PFT pairs, correlations were consistently weak (rho −0.07 to 0.20). Only sCD62P with arachidonic acid-induced Multiplate aggregation remained significant after correction (rho 0.19, 95% CI 0.13–0.26, n=886), corresponding to less than 5% of shared variance. Pooled correlation within the thromboxane-pathway PFT was 0.09 (95% CI 0.05–0.14), and null for the ADP pathway (−0.02, 95% CI −0.12 to 0.09). Neither sCD40L nor PF4 correlated with any PFT. No effect modification by sex, age, antiplatelet therapy, C-re",
+"journal": {
+"iso_abbreviation": "Thrombosis and Haemostasis",
+"title": "Thrombosis and Haemostasis"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Fontana",
+"fore_name": "Pierre",
+"affiliations": [
+"Hopitaux Universitaires Geneve, GE, Switzerland, Geneva"
+]
+},
+{
+"last_name": "Combescure",
+"fore_name": "Christophe",
+"affiliations": [
+"University of Geneva, Clinical Research Centre, Geneva University Hospitals, GE, Switzerland"
+]
+},
+{
+"last_name": "Grove",
+"fore_name": "Erik Lerkevang",
+"affiliations": [
+"Aarhus University Hospital, DK, Denmark"
+]
+},
+{
+"last_name": "Brunner",
+"fore_name": "Stefan",
+"affiliations": [
+"LMU University Hospital, Ludwig-Maximilians-University Munich, Germany"
+]
+},
+{
+"last_name": "Dikshit",
+"fore_name": "Madhu",
+"affiliations": [
+"CSIR - Central Drug Research Institute, Uttar Pradesh, India, Lucknow"
+]
+},
+{
+"last_name": "Lee",
+"fore_name": "Craig R.",
+"affiliations": [
+"University of North Carolina at Chapel Hill, North Carolina, United States"
+]
+},
+{
+"last_name": "Ramotowski",
+"fore_name": "Bogumił",
+"affiliations": [
+"Centre of Postgraduate Medical Education, Grochowski Hospital, Masovian Voivodeship, Poland, Warsaw"
+]
+},
+{
+"last_name": "Yamazaki",
+"fore_name": "Masako",
+"affiliations": [
+"Chiba University, Chiba, Japan"
+]
+},
+{
+"last_name": "Christiansen",
+"fore_name": "Morten Krogh",
+"affiliations": [
+"Aarhus Universitet, Viborg Regional Hospital, Central Denmark Region, Denmark"
+]
+},
+{
+"last_name": "Jourdi",
+"fore_name": "Georges",
+"affiliations": [
+"Hopital Lariboisiere, France, Paris",
+"Université Paris Descartes, Ile de France, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-29",
+"sources": [
+"OpenAlex"
+],
+"fr": "Méta-analyse visant à déterminer si les biomarqueurs plaquettaires solubles remplacent valablement les tests de fonction plaquettaire.",
+"fr_long": "Les biomarqueurs solubles dérivés des plaquettes sont fréquemment utilisés comme substituts de la réactivité plaquettaire chez les patients cardiovasculaires. Les auteurs ont réalisé une revue systématique et une méta-analyse sur données individuelles pour évaluer la validité de cette substitution. Ils ont interrogé plusieurs bases de données bibliographiques pour corréler les dosages solubles aux tests fonctionnels classiques. L'analyse précise la pertinence réelle de ces biomarqueurs en pratique clinique."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.3393/ac.2026.00563.0080",
+"openalex": "W7254883119"
+},
+"title": "Italian Unitary Society of Colon-Proctology (SIUCP: Società Italiana Unitaria di Colonproctologia) guidelines for the management of obstetric anal sphincter injuries",
+"abstract": "To present a consensus position from members of the Italian Unitary Society of Colon-Proctology (SIUCP: Società Italiana Unitaria di Colonproctologia), on the diagnosis and management of obstetric anal sphincter injuries (OASIS), to guide physicians in selecting the best treatment option based on the available literature. The SIUCP Board appointed an expert panel to formulate key questions on OASIS management, search multiple databases thoroughly for each topic, and develop evidence-based answers summarized as statements. The panel discussed all clinical questions in 1 Delphi round and reached the predefined consensus threshold in each statement. Questions were formulated using the patients, intervention, comparison, and outcome criteria, and statements were developed using the GRADE (Grading of Recommendations Assessment, Development and Evaluation) methodology. Lacerations are common after vaginal birth. Severe perineal lacerations extending into or through the anal sphincter complex are less frequent but are more commonly associated with an increased risk of pelvic floor injury, fecal and urinary incontinence, pain, and sexual dysfunction. For patients with OASIS, implementing these guidelines offers the benefits of improved diagnosis of anoperineal lesions, optimal functional outcomes after repair, and evidence-based counseling for future childbirth.",
+"journal": {
+"iso_abbreviation": "Annals of Coloproctology",
+"title": "Annals of Coloproctology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Talento",
+"fore_name": "Pasquale",
+"affiliations": [
+"Department of Surgery, Pelvic Floor Center, AUSL-IRCCS Reggio Emilia, Reggio Emilia, Italy"
+]
+},
+{
+"last_name": "Brusciano",
+"fore_name": "Luigi",
+"affiliations": [
+"Department of Advanced Medical and Surgical Sciences, University of Campania L. Vanvitelli, Naples, Italy"
+]
+},
+{
+"last_name": "Ascanelli",
+"fore_name": "Simona",
+"affiliations": [
+"UOC di Chirurgia Mini-Invasiva e Robotica dell'Apparato Digerente, Azienda Ospedaliero Universitaria Ferrara, Ferrara, Italy"
+]
+},
+{
+"last_name": "Cremonini",
+"fore_name": "Giorgio",
+"affiliations": [
+"Department of Medical Sciences, Institute of Obstetrics and Gynecology, University of Ferrara, Ferrara, Italy"
+]
+},
+{
+"last_name": "Parri",
+"fore_name": "Fabiana",
+"affiliations": [
+"Department of Medical Sciences, Institute of Obstetrics and Gynecology, University of Ferrara, Ferrara, Italy"
+]
+},
+{
+"last_name": "Piccolotti",
+"fore_name": "Irene",
+"affiliations": [
+"Department of Medical Sciences, Institute of Obstetrics and Gynecology, University of Ferrara, Ferrara, Italy"
+]
+},
+{
+"last_name": "Ferreri",
+"fore_name": "Giovanni",
+"affiliations": [
+"Department of Surgery, Pelvic Floor Center, AUSL-IRCCS Reggio Emilia, Reggio Emilia, Italy"
+]
+},
+{
+"last_name": "Chimisso",
+"fore_name": "Laura",
+"affiliations": [
+"Del Delta Hospital, AUSL Ferrara, Ferrara, Italy"
+]
+},
+{
+"last_name": "Agradi",
+"fore_name": "Sergio",
+"affiliations": [
+"U.O. Proctologia e Pelviperineologia, Policlinico San Pietro, Ponte San Pietro, Italy"
+]
+},
+{
+"last_name": "Babic",
+"fore_name": "Francesca",
+"affiliations": [
+"General Surgery Unit, Cattinara Hospital (ASUGI), Trieste, Italy"
+]
+},
+{
+"last_name": "Contul",
+"fore_name": "Riccardo Brachet",
+"affiliations": [
+"USL Valle D'Aosta, Aosta, Italy"
+]
+},
+{
+"last_name": "Braini",
+"fore_name": "Andrea",
+"affiliations": [
+"Azienda Sanitaria Friuli Occidentale, Pordenone, Italy"
+]
+},
+{
+"last_name": "Bussotti",
+"fore_name": "Alessandro",
+"affiliations": [
+"San Carlo di Nancy Hospital, Rome, Italy"
+]
+},
+{
+"last_name": "Calomino",
+"fore_name": "Natale",
+"affiliations": [
+"Department of Medical and Surgical Sciences and Neurosciences, University of Siena, Siena, Italy"
+]
+},
+{
+"last_name": "Colangelo",
+"fore_name": "Antonio",
+"affiliations": [
+"SSD Chirurgia a Ciclo Breve (Day and Week Surgery), Spilimbergo, Italy"
+]
+},
+{
+"last_name": "D’Ambra",
+"fore_name": "Michele",
+"affiliations": [
+"Department of Public Health, University of Naples Federico II, Naples, Italy"
+]
+},
+{
+"last_name": "Pozzo",
+"fore_name": "Francesca Da",
+"affiliations": [
+"Department of Surgery, Santa Maria dei Battuti Hospital, San Vito al Tagliamento, Pordenone, Italy"
+]
+},
+{
+"last_name": "Antropoli",
+"fore_name": "Carmine",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Pagano",
+"fore_name": "Gianluca",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Nuzzo",
+"fore_name": "Maria Michela Di",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Lanza",
+"fore_name": "Michele",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Antropoli",
+"fore_name": "Massimo",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Foroni",
+"fore_name": "Fabrizio",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Grillo",
+"fore_name": "Maurizio",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Maglio",
+"fore_name": "Mauro Natale",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Palladino",
+"fore_name": "Elisa",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Palumbo",
+"fore_name": "Alessio",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Iacobellis",
+"fore_name": "Francesca",
+"affiliations": [
+"Department of General and Emergency Radiology, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Caruso",
+"fore_name": "Martina",
+"affiliations": [
+"Department of General and Emergency Radiology, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Renzo",
+"fore_name": "Raffaella Marina Di",
+"affiliations": [
+"Chirurgia Oncologica, Casa di Cura Pierangeli, Pescara, Italy"
+]
+},
+{
+"last_name": "Leo",
+"fore_name": "Alberto Di",
+"affiliations": [
+"Department of General and Minimally Invasive Surgery, San Camillo Hospital, Trento, Italy"
+]
+},
+{
+"last_name": "Favetta",
+"fore_name": "Umberto",
+"affiliations": [
+"Pelvic Surgery and Proctology Unit, Istituto di Cura Città di Pavia, Pavia, Italy"
+]
+},
+{
+"last_name": "Gallese",
+"fore_name": "Nando",
+"affiliations": [
+"Unit of Proctologic Surgery, Sant'Antonio Clinic, Cagliari, Italy"
+]
+},
+{
+"last_name": "Geremia",
+"fore_name": "Carmelo",
+"affiliations": [
+"UCP Reggio Calabria, Reggio Calabria, Italy"
+]
+},
+{
+"last_name": "Giordano",
+"fore_name": "Alfredo",
+"affiliations": [
+"Department of General and Emergency Surgery, Mercato San Severino Hospital, Salerno, Italy"
+]
+},
+{
+"last_name": "Laforgia",
+"fore_name": "Rita",
+"affiliations": [
+"Bari University Hospital, Bari, Italy"
+]
+},
+{
+"last_name": "Pezzolla",
+"fore_name": "Angela",
+"affiliations": [
+"Bari University Hospital, Bari, Italy"
+]
+},
+{
+"last_name": "Marotta",
+"fore_name": "Aurora",
+"affiliations": [
+"Ferrara University Hospital, Ferrara, Italy"
+]
+},
+{
+"last_name": "Lenisa",
+"fore_name": "Leonardo",
+"affiliations": [
+"Department of Surgery, Surgery Unit, Pelvic Floor Centre, Humanitas San Pio X, Milano, Italy"
+]
+},
+{
+"last_name": "Mozzon",
+"fore_name": "Marta",
+"affiliations": [
+"Chirurgia Generale, Azienda Ospedaliero Universitaria (ASUFC), Udine, Italy"
+]
+},
+{
+"last_name": "Oliva",
+"fore_name": "Monica",
+"affiliations": [
+"Department of Surgery, Pelvic Floor Center, AUSL-IRCCS Reggio Emilia, Reggio Emilia, Italy"
+]
+},
+{
+"last_name": "PENNACCHIO",
+"fore_name": "Marianna",
+"affiliations": [
+"AORN Cardarelli, Naples, Italy"
+]
+},
+{
+"last_name": "Pezzatini",
+"fore_name": "Massimo",
+"affiliations": [
+"Dei Castelli Hospital, ASL Roma 6, Rome, Italy"
+]
+},
+{
+"last_name": "Rispoli",
+"fore_name": "Corrado",
+"affiliations": [
+"General Surgery Unit, Monaldi Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Visconte",
+"fore_name": "Michele Schiano di",
+"affiliations": [
+"Colorectal and Pelvic Floor Diseases Center, Santa Maria Dei Battuti Hospital, Conegliano, Italy"
+]
+},
+{
+"last_name": "Stazi",
+"fore_name": "Alessandro",
+"affiliations": [
+"General Surgery Unit, Madonna delle Grazie Clinic, Velletri, Italy"
+]
+},
+{
+"last_name": "Urbani",
+"fore_name": "Monica",
+"affiliations": [
+"Casa di Cura Sanatorio Triestino (GHC), Trieste, Italy"
+]
+},
+{
+"last_name": "Vallo",
+"fore_name": "Antonio",
+"affiliations": [
+"ASREM, Department of General Surgery, Hospital of Termoli, Termoli, Italy"
+]
+},
+{
+"last_name": "Asciore",
+"fore_name": "Lorenzo",
+"affiliations": [
+"Department of Surgery, Ave Gratia Plena Hospital, ALS CE, Piedimonte Matese, Italy"
+]
+},
+{
+"last_name": "Bartolini",
+"fore_name": "Carolina",
+"affiliations": [
+"Department of Public Health, University of Naples Federico II, Naples, Italy"
+]
+},
+{
+"last_name": "Bianchi",
+"fore_name": "Pierluigi",
+"affiliations": [
+"Department of Surgery, Ave Gratia Plena Hospital, ALS CE, Piedimonte Matese, Italy"
+]
+},
+{
+"last_name": "Candilio",
+"fore_name": "Giuseppe",
+"affiliations": [
+"Department of Surgery, Pineta Grande Hospital, Castel Volturno, Italy"
+]
+},
+{
+"last_name": "Cantore",
+"fore_name": "Grazia",
+"affiliations": [
+"Madonna del Buonconsiglio-Fatebenefratelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Casiraghi",
+"fore_name": "Chiara",
+"affiliations": [
+"IRCCS Policlinico San Donato, San Donato Milanese, Italy"
+]
+},
+{
+"last_name": "Ciarleglio",
+"fore_name": "Francesco Antonio",
+"affiliations": [
+"Ospedale Valli del Noce-Cles, APSS, Trento, Italy"
+]
+},
+{
+"last_name": "Cocozza",
+"fore_name": "Umberto",
+"affiliations": [
+"Santa Maria degli Angeli Hospital, Putignano, Italy"
+]
+},
+{
+"last_name": "D’Oriano",
+"fore_name": "Giuseppe",
+"affiliations": [
+"Department of Surgery, San Paolo Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Vito",
+"fore_name": "Domenico de",
+"affiliations": [
+"Unit of Surgery, Pineta Grande Hospital, Sanatrix Clinic, Naples, Italy"
+]
+},
+{
+"last_name": "Gambardella",
+"fore_name": "Claudio",
+"affiliations": [
+"Department of Advanced Medical and Surgical Sciences, University of Campania L. Vanvitelli, Naples, Italy"
+]
+},
+{
+"last_name": "Ioia",
+"fore_name": "Giovanna",
+"affiliations": [
+"UOC Chirurgia Generale ed Oncologica, PO Andrea Tortora, Pagani, Italy"
+]
+},
+{
+"last_name": "Izzo",
+"fore_name": "Domenico",
+"affiliations": [
+"General Surgery Unit, Santa Maria delle Grazie Hospital, Pozzuoli, Italy"
+]
+},
+{
+"last_name": "Lamanna",
+"fore_name": "Giovanni Luca",
+"affiliations": [
+"Department of Surgery, A. Moscati Hospital, ASL CE, Aversa, Italy"
+]
+},
+{
+"last_name": "Mosca",
+"fore_name": "Vinicio",
+"affiliations": [
+"Department of Surgery, A. Moscati Hospital, ASL CE, Aversa, Italy"
+]
+},
+{
+"last_name": "Landolfi",
+"fore_name": "Adriana Maria",
+"affiliations": [
+"Istituto Scientifico Euromedica, Milan, Italy"
+]
+},
+{
+"last_name": "Landolfi",
+"fore_name": "Vincenzo",
+"affiliations": [
+"AORN Moscati, Avellino, Italy"
+]
+},
+{
+"last_name": "Marino",
+"fore_name": "G.",
+"affiliations": [
+"Department of Surgery, Acireale Hospital, Catania, Italy"
+]
+},
+{
+"last_name": "Masci",
+"fore_name": "Bruno",
+"affiliations": [
+"San Carlo di Nancy Hospital, Rome, Italy"
+]
+},
+{
+"last_name": "Menna",
+"fore_name": "Maria Paola",
+"affiliations": [
+"CHU Nimes, Nimes, France"
+]
+},
+{
+"last_name": "Osman",
+"fore_name": "Nadine",
+"affiliations": [
+"UOC Chirurgia Generale, ASST Melegnano Martesana, Vizzolo Predabissi, Italy"
+]
+},
+{
+"last_name": "Renzi",
+"fore_name": "Adolfo",
+"affiliations": [
+"Madonna del Buonconsiglio-Fatebenefratelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Frezza",
+"fore_name": "Giovanna",
+"affiliations": [
+"Department of Surgery, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Alderisio",
+"fore_name": "Alfonso",
+"affiliations": [
+"General Surgery Unit, San Michele Hospital, Maddaloni, Italy"
+]
+},
+{
+"last_name": "Andriani",
+"fore_name": "Adelaide",
+"affiliations": [
+"Department of General Surgery, ASST Valcamonica Ospedale di Esine, Esine, Italy"
+]
+},
+{
+"last_name": "Annicchiarico",
+"fore_name": "Alfredo",
+"affiliations": [
+"Fidenza Hospital, Fidenza, Italy"
+]
+},
+{
+"last_name": "Antonacci",
+"fore_name": "Nicola",
+"affiliations": [
+"Week Surgery and Day Surgery Unit, AUSL Romagna, Bufalini Hospital, Cesena, Italy"
+]
+},
+{
+"last_name": "Ascari",
+"fore_name": "Francesca",
+"affiliations": [
+"Ramazzini Hospital of Carpi, AUSL Modena, Modena, Italy"
+]
+},
+{
+"last_name": "Barbaro",
+"fore_name": "Cristina",
+"affiliations": [
+"U.O.C. General and Obesity Surgery, University of Campania Luigi Vanvitelli, Naples, Italy"
+]
+},
+{
+"last_name": "Bellanova",
+"fore_name": "Giovanni",
+"affiliations": [
+"General Surgery, D. Camberlingo Hospital, Francavilla Fontana, Bari, Italy"
+]
+},
+{
+"last_name": "Benegiamo",
+"fore_name": "Guido",
+"affiliations": [
+"UOC Chirurgia Generale, ASST Melegnano Martesana, Vizzolo Predabissi, Italy"
+]
+},
+{
+"last_name": "Bergna",
+"fore_name": "Alessandro",
+"affiliations": [
+"Department of Surgery, Surgery Unit, Pelvic Floor Centre, Humanitas San Pio X, Milano, Italy"
+]
+},
+{
+"last_name": "Boccolini",
+"fore_name": "Andrea",
+"affiliations": [
+"Villa Aprica GSD, Como, Italy"
+]
+},
+{
+"last_name": "Calabrò",
+"fore_name": "Giuseppe",
+"affiliations": [
+"Unit of Colonproctology, Euromedica Scientific Institute, Milan, Italy"
+]
+},
+{
+"last_name": "Calu",
+"fore_name": "Valentin",
+"affiliations": [
+"University of Medicine and Pharmacy Carol Davila, Bucharest, Romania"
+]
+},
+{
+"last_name": "Convertino",
+"fore_name": "Cosimo",
+"affiliations": [
+"General Surgery Unit, Cattinara Hospital (ASUGI), Trieste, Italy"
+]
+},
+{
+"last_name": "Cristofaro",
+"fore_name": "Marianna",
+"affiliations": [
+"Pelvic Floor Rehabilitation Specialist, Private Center, Torino, Italy"
+]
+},
+{
+"last_name": "Cudazzo",
+"fore_name": "Eugenio",
+"affiliations": [
+"General Surgery Unit, Montecchio Hospital, Reggio Emilia, Italy"
+]
+},
+{
+"last_name": "Matteis",
+"fore_name": "Antonio De",
+"affiliations": [
+"General Surgery, D. Camberlingo Hospital, Francavilla Fontana, Bari, Italy"
+]
+},
+{
+"last_name": "Desantis",
+"fore_name": "Mariangela",
+"affiliations": [
+"Clinique Kantys Santa Maria, Nice, France"
+]
+},
+{
+"last_name": "Luise",
+"fore_name": "Carla Di",
+"affiliations": [
+"Department of Specialized Rehabilitation, A. Cardarelli Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Ferrando",
+"fore_name": "Raffaella",
+"affiliations": [
+"IRCCS Policlinico San Donato, San Donato Milanese, Italy"
+]
+},
+{
+"last_name": "Ferrante",
+"fore_name": "Ilaria",
+"affiliations": [
+"General and Laparoscopic Surgery Unit, Nuova Villa Esther Private Clinic, Avellino, Italy"
+]
+},
+{
+"last_name": "Ferrari",
+"fore_name": "Mara",
+"affiliations": [
+"Department of Surgery, Pelvic Floor Center, AUSL-IRCCS Reggio Emilia, Reggio Emilia, Italy"
+]
+},
+{
+"last_name": "Folliero",
+"fore_name": "Cristina",
+"affiliations": [
+"General Surgery, Fracastoro Hospital, Verona, Italy"
+]
+},
+{
+"last_name": "Formisano",
+"fore_name": "Carmen",
+"affiliations": [
+"Federico II University Hospital, Naples, Italy"
+]
+},
+{
+"last_name": "Franceschilli",
+"fore_name": "Luana",
+"affiliations": [
+"General Surgery Unit, Madonna delle Grazie Clinic, Velletri, Italy"
+]
+},
+{
+"last_name": "Gasparrini",
+"fore_name": "Marcello",
+"affiliations": [
+"Oncologic Colorectal Unit, Sant'Andrea University Hospital, Rome, Italy"
+]
+},
+{
+"last_name": "Gatto",
+"fore_name": "Francesca",
+"affiliations": [
+"General Surgery Unit, Ospedale Vittorio Emanuele III, Salemi, Italy"
+]
+},
+{
+"last_name": "Ghiglione",
+"fore_name": "Francesco",
+"affiliations": [
+"General Surgery Unit, Humanitas Gradenigo Institute, Turin, Italy"
+]
+},
+{
+"last_name": "Gianfreda",
+"fore_name": "Valeria",
+"affiliations": [
+"General Surgery Unit, MG Vannini Hospital, Rome, Italy"
+]
+},
+{
+"last_name": "Greco",
+"fore_name": "Ettore",
+"affiliations": [
+"Department of Surgery, P. Colombo Hospital, Velletri, Italy"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-29",
+"sources": [
+"OpenAlex"
+],
+"fr": "Élaboration de recommandations consensuelles par la Société italienne unitaire de colon-proctologie pour la prise en charge des lésions sphinctériennes anales obstétricales.",
+"fr_long": "La Société italienne unitaire de colon-proctologie a réuni un panel d'experts pour guider les médecins face aux lésions obstétricales du sphincter anal. La méthode a reposé sur une revue de la littérature et un processus de consensus Delphi en un tour. Les participants ont ainsi formulé des déclarations fondées sur des données probantes pour le diagnostic et le traitement. L'objectif est d'aider les cliniciens à sélectionner la meilleure option thérapeutique disponible."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1136/bcr-2026-277120",
+"openalex": "W7254887555"
+},
+"title": "Recurrent abdominal pain and melaena after small bowel volvulus detorsion: consider superior mesenteric venous thrombosis",
+"abstract": "A previously healthy boy in middle childhood presented with acute abdominal pain, vomiting and failure to pass stool or flatus. The initial contrast-enhanced CT demonstrated small bowel obstruction with absent enhancement of the ileum and distal jejunum, prompting emergency laparotomy.",
+"journal": {
+"iso_abbreviation": "BMJ Case Reports",
+"title": "BMJ Case Reports"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Montazeaud",
+"fore_name": "Adrien",
+"affiliations": [
+"Pediatric Surgery, CHRU de Nancy, Nancy, France"
+]
+},
+{
+"last_name": "Pierson",
+"fore_name": "Ludovic",
+"affiliations": [
+"Vascular Medicine, CHRU de Nancy, Nancy, France"
+]
+},
+{
+"last_name": "Cherubin",
+"fore_name": "Tanguy",
+"affiliations": [
+"Pediatric Radiology, CHRU de Nancy, Nancy, France"
+]
+},
+{
+"last_name": "Lemelle",
+"fore_name": "Jean‐Louis",
+"affiliations": [
+"Pediatric Surgery, CHRU de Nancy, Nancy, France",
+"Regional Hospital Centre Metz-Thionville, Metz, France"
+]
+},
+{
+"last_name": "Lienard",
+"fore_name": "Julie",
+"affiliations": [
+"Pediatric Surgery, CHRU de Nancy, Nancy, France"
+]
+},
+{
+"last_name": "Berte",
+"fore_name": "N",
+"affiliations": [
+"Pediatric Surgery, CHRU de Nancy, Nancy, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-29",
+"sources": [
+"OpenAlex"
+],
+"fr": "Rapport de cas soulignant la nécessité de suspecter une thrombose veineuse mésentérique supérieure après une torsion du grêle.",
+"fr_long": "Un garçon sans antécédents médicaux s'est présenté avec des douleurs abdominales aiguës et des vomissements nécessitant une laparotomie d'urgence. Le scanner initial a révélé une occlusion de l'intestin grêle associée à une absence de rehaussement de l'iléon et du jéjunum distal. Le suivi a mis en avant l'importance d'envisager une thrombose veineuse mésentérique supérieure devant des douleurs récurrentes après la détorsion. Cette complication vasculaire rare doit être repérée précocement pour éviter l'ischémie intestinale."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.3390/jpm0004694222",
+"openalex": "W7254876908"
+},
+"title": "High-Sensitivity Cardiac Troponin: From Diagnostic Revolution to Precision Cardiovascular Risk Stratification",
+"abstract": "High-sensitivity cardiac troponin (hs-cTn) enables early recognition of myocardial injury, but improved analytical sensitivity can be counterproductive when testing is performed without a clinical question. This narrative review examines how assay selection, patient characteristics, clinical presentation and the intended decision shape the value of hs-cTn. We critically appraise sixth-generation hs-cTnT and point-of-care assays, compare international recommendations for suspected acute coronary syndromes, and discuss the 2026 Fifth Universal Definition of Myocardial Infarction. Particular attention is paid to patients without symptoms or electrocardiographic evidence suggestive of ischaemia, in whom indiscriminate testing may lead to inappropriate investigation and treatment. Beyond acute coronary syndromes (ACS), we differentiate established disease-specific applications from prognostic associations and unproven biomarker-guided interventions. We propose a five-domain conceptual framework encompassing analytical validity, patient-specific context, diagnostic inference, absolute risk estimation and clinical actionability. Personalisation requires not merely more precise measurement but a demonstrable improvement in decisions for individual patients. Prospective validation, assessment of net benefit and clinical impact studies are essential before broader troponin-guided management can be adopted. An illustrative bedside case demonstrates how the domains complement established",
+"journal": {
+"iso_abbreviation": "Journal of Personalized Medicine",
+"title": "Journal of Personalized Medicine"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "26"
+},
+"authors": [
+{
+"last_name": "Sabouret",
+"fore_name": "Pierre François",
+"affiliations": [
+"ACTION Study Group, INSERM UMRS1166, Heart Institute, Pitié-Salpêtrière Hospital, Sorbonne University, 75013 Paris, France"
+]
+},
+{
+"last_name": "Giamundo",
+"fore_name": "Domenico Mario",
+"affiliations": [
+"Department of Movement, Human and Health Sciences, University of Rome “Foro Italico”, 00135 Rome, Italy",
+"Division of Cardiology, Policlinico Casilino, 00169 Rome, Italy"
+]
+},
+{
+"last_name": "Mamas",
+"fore_name": "Mamas A.",
+"affiliations": [
+"Keele Cardiovascular Research Group, School of Medicine, Keele University, Stoke-on-Trent ST4 6QG, UK"
+]
+},
+{
+"last_name": "Kernéis",
+"fore_name": "Mathieu",
+"affiliations": [
+"ACTION Study Group, INSERM UMRS1166, Heart Institute, Pitié-Salpêtrière Hospital, Sorbonne University, 75013 Paris, France"
+]
+},
+{
+"last_name": "Zaki",
+"fore_name": "Sara T.",
+"affiliations": [
+"Faculty of Pharmacy, Badr University in Cairo, Badr City 11829, Egypt"
+]
+},
+{
+"last_name": "Granata",
+"fore_name": "Lucio Giuseppe",
+"affiliations": [
+"Cardiology Division, Garibaldi-Nesima Hospital, ARNAS Garibaldi, 95122 Catania, Italy"
+]
+},
+{
+"last_name": "Asher",
+"fore_name": "Elad",
+"affiliations": [
+"Jesselson Integrated Heart Center, Shaare Zedek Medical Center, Faculty of Medicine, Hebrew University of Jerusalem, Jerusalem 9103102, Israel"
+]
+},
+{
+"last_name": "Atar",
+"fore_name": "Dan",
+"affiliations": [
+"Department of Cardiology, Oslo University Hospital, Ullevål, 0450 Oslo, Norway",
+"Institute of Clinical Medicine, University of Oslo, 0318 Oslo, Norway"
+]
+},
+{
+"last_name": "Andò",
+"fore_name": "Giuseppe",
+"affiliations": [
+"Cardiology Division, Azienda Ospedaliera Papardo, 98158 Messina, Italy",
+"Department of Clinical and Experimental Medicine, University of Messina, 98125 Messina, Italy"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-29",
+"sources": [
+"OpenAlex"
+],
+"fr": "Revue narrative examinant l'utilisation de la troponine cardiaque à haute sensibilité pour la stratification du risque cardiovasculaire.",
+"fr_long": "La troponine cardiaque à haute sensibilité permet une reconnaissance précoce des lésions myocardiques mais son utilisation sans question clinique précise peut nuire au diagnostic. Les auteurs proposent une revue narrative évaluant l'impact du choix des dosages, des caractéristiques des patients et des définitions internationales de l'infarctus. L'analyse critique les essais de sixième génération et les recommandations pour les syndromes coronariens aigus. Une attention particulière est portée aux patients asymptomatiques ou sans signes d'ischémie."
+},
+{
+"identifiers": {
+"pmid": "43248774",
+"doi": "10.1016/j.ajpc.2026.101822"
+},
+"title": "Coronary artery calcification and cardiovascular events in familial and severe hypercholesterolemia: A systematic review and meta-analysis.",
+"abstract": "Coronary artery calcification (CAC) is heterogeneous in familial hypercholesterolemia (FH). Few studies have compared the prevalence of CAC in severe hypercholesterolemia (SH) to FH and evaluated the risk of atherosclerotic cardiovascular disease (ASCVD) events across CAC strata. We aimed to systematically assess the presence and burden of CAC and examine the risk of ASCVD events among those with FH and SH. In this systematic review and meta-analysis, we included studies involving patients with clinically or genetically diagnosed heterozygous FH, and those with SH (defined as low-density lipoprotein cholesterol [LDL-C] ≥190 mg/dL) with complete data on CAC. We also assessed the risk of ASCVD events across CAC strata. A total of 19 studies (n = 8509 individuals) were included (mean age: 52.8 [SD 10.3] years; 52.9% female; untreated LDL-C: 203.6 [SD 49.0] mg/dL). Participants with SH were older and had a higher prevalence of hypertension and smoking history but less statin use compared to those with FH. The pooled prevalence of CAC=0 was 44% (SH: 51% vs. FH: 39%, p = 0.05), while the prevalence of CAC 1-100 was 34% (SH: 36% vs. FH: 34%, p = 0.58) and 23% for CAC > 100 (SH: 14% vs. FH: 27%, p = 0.02). Individuals with CAC = 0 had a lower ASCVD event rate (per 1000 person-years) (2.06 [95% CI, 0.68-4.01]) compared to those with CAC > 0 (25.49 [95% CI, 18.14-34.02]) (p < 0.001). Those with SH had a higher prevalence of CAC = 0 and a lower prevalence of CAC > 100 than those with FH",
+"journal": {
+"iso_abbreviation": "Am J Prev Cardiol",
+"title": "American journal of preventive cardiology"
+},
+"publication_date": {
+"year": "2026",
+"month": "9",
+"day": "14"
+},
+"authors": [
+{
+"last_name": "Mszar",
+"fore_name": "Reed",
+"affiliations": [
+"Department of Chronic Disease Epidemiology, Yale School of Public Health, New Haven, CT, United States."
+]
+},
+{
+"last_name": "Miname",
+"fore_name": "Marcio H",
+"affiliations": [
+"Lipid Clinic Heart Institute (InCor) University of Sao Paulo Medical School Hospital, Sao Paulo, Brazil."
+]
+},
+{
+"last_name": "Gunderson",
+"fore_name": "Craig G",
+"affiliations": [
+"Department of Medicine, Yale School of Medicine, New Haven, CT, United States.",
+"VA Connecticut Healthcare System, West Haven, CT, United States."
+]
+},
+{
+"last_name": "Grimshaw",
+"fore_name": "Alyssa A",
+"affiliations": [
+"Harvey Cushing/John Hay Whitney Medical Library, Yale University, New Haven, CT, United States."
+]
+},
+{
+"last_name": "Khan",
+"fore_name": "Safi U",
+"affiliations": [
+"Department of Cardiovascular Medicine, Houston Methodist DeBakey Heart and Vascular Center, Houston, TX, United States."
+]
+},
+{
+"last_name": "Al-Kindi",
+"fore_name": "Sadeer G",
+"affiliations": [
+"Department of Cardiovascular Medicine, Houston Methodist DeBakey Heart and Vascular Center, Houston, TX, United States."
+]
+},
+{
+"last_name": "Hagan",
+"fore_name": "Kobina",
+"affiliations": [
+"Department of Epidemiology, Gillings School of Global Public Health, University of North Carolina at Chapel Hill, Chapel Hill, NC, United States."
+]
+},
+{
+"last_name": "Grandhi",
+"fore_name": "Gowtham R",
+"affiliations": [
+"Virginia Commonwealth University Health Pauley Heart Center, Virginia Commonwealth University School of Medicine, Richmond, VA, United States."
+]
+},
+{
+"last_name": "Sharma",
+"fore_name": "Garima",
+"affiliations": [
+"Inova Schar Heart and Vascular, Inova Health System, Falls Church, VA, United States."
+]
+},
+{
+"last_name": "Gallo",
+"fore_name": "Antonio",
+"affiliations": [
+"Sorbonne University, INSERM UMR1166, IHU ICAN, Lipidology and cardiovascular prevention Unit, Department of Nutrition, Pitié-Salpêtrière Hospital, AP-HP, Paris, France."
+]
+},
+{
+"last_name": "Cainzos-Achirica",
+"fore_name": "Miguel",
+"affiliations": [
+"Department of Cardiology, Hospital del Mar and Hospital del Mar Research Institute, Barcelona, Spain.",
+"Universitat Pompeu Fabra, Barcelona, Spain."
+]
+},
+{
+"last_name": "Blaha",
+"fore_name": "Michael J",
+"affiliations": [
+"Ciccarone Center for the Prevention of Cardiovascular Disease, Johns Hopkins University School of Medicine, Baltimore, MD, United States.",
+"Division of Cardiology, Department of Medicine, Johns Hopkins University School of Medicine, Baltimore, MD, United States."
+]
+},
+{
+"last_name": "Tada",
+"fore_name": "Hayato",
+"affiliations": [
+"Department of Cardiovascular Medicine, Graduate School of Medical Sciences, Kanazawa University, Japan."
+]
+},
+{
+"last_name": "Nasir",
+"fore_name": "Khurram",
+"affiliations": [
+"Department of Cardiovascular Medicine, Houston Methodist DeBakey Heart and Vascular Center, Houston, TX, United States."
+]
+},
+{
+"last_name": "Santos",
+"fore_name": "Raul D",
+"affiliations": [
+"Lipid Clinic Heart Institute (InCor) University of Sao Paulo Medical School Hospital, Sao Paulo, Brazil.",
+"Academic Research Organization Hospital Israelita Albert Einstein, Sao Paulo, Brazil."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"athero"
+],
+"got": "2026-12-29",
+"sources": [
+"PubMed"
+],
+"fr": "Une méta-analyse évalue la calcification coronaire et le risque cardiovasculaire dans l'hypercholestérolémie familiale et sévère.",
+"fr_long": "La calcification coronaire varie beaucoup dans l'hypercholestérolémie familiale et sévère. Les auteurs ont analysé la présence de ces calcifications et le risque d'événements cardiovasculaires associés. L'analyse intègre les patients diagnostiqués avec une forme hétérozygote ou un LDL-cholestérol élevé. Ces travaux aident à mieux estimer le risque athéromateux."
+},
+{
+"identifiers": {
+"pmid": "43248405",
+"doi": "10.3389/fonc.2026.1905547"
+},
+"title": "Systemic ICIs in BCG-naïve high-risk non-muscle-invasive bladder cancer: the additive benefit to intravesical BCG. A critical narrative review of four pivotal phase 3 trials.",
+"abstract": "Intravesical Bacillus Calmette-Guérin (BCG) after transurethral resection has been the standard of care for high-risk non-muscle-invasive bladder cancer (NMIBC) for over four decades, yet 30-40% of patients experience recurrence or progression within two years, and effective bladder-sparing alternatives have been lacking in the BCG-naïve setting. BCG-induced PD-L1 expression provides a rationale for combining BCG with immune checkpoint inhibitors (ICIs). Four phase 3 trials have evaluated ICI-BCG combinations in high-risk NMIBC: CREST (sasanlimab), ALBAN (atezolizumab), KEYNOTE-676 (pembrolizumab), and POTOMAC (durvalumab). Beyond the pooled estimate of a recent meta-analysis, we examine what can, and cannot, be inferred from differences in design, endpoints, BCG exposure, absolute benefit, toxicity, and biomarkers, keeping directly tested findings, indirect comparisons, mechanistic hypotheses, and clinical recommendations distinct. Three trials have reported. CREST and POTOMAC met their primary endpoints (event-free and disease-free survival, respectively; both HR 0.68), whereas ALBAN did not (HR 0.98). Absolute gains were modest: 82.1% vs 74.8% at 36 months in CREST (number needed to treat [NNT] ≈14) and 86.5% vs 81.6% at 24 months in POTOMAC (NNT ≈20). Progression was infrequent and similar between arms, and no overall survival benefit has been shown. The divergence may reflect differences in BCG maintenance (1 vs 2 years), ICI duration, endpoint definitions, populations, ",
+"journal": {
+"iso_abbreviation": "Front Oncol",
+"title": "Frontiers in oncology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "11"
+},
+"authors": [
+{
+"last_name": "Habibian",
+"fore_name": "Lea",
+"affiliations": [
+"Department of Hematology-Oncology, University Medical Center Hôtel-Dieu de France, Faculty of Medicine, Saint Joseph University of Beirut, Beirut, Lebanon."
+]
+},
+{
+"last_name": "Jabbour",
+"fore_name": "Jad",
+"affiliations": [
+"Department of Hematology-Oncology, University Medical Center Hôtel-Dieu de France, Faculty of Medicine, Saint Joseph University of Beirut, Beirut, Lebanon."
+]
+},
+{
+"last_name": "Alawieh",
+"fore_name": "Rita",
+"affiliations": [
+"Department of Hematology-Oncology, University Medical Center Hôtel-Dieu de France, Faculty of Medicine, Saint Joseph University of Beirut, Beirut, Lebanon."
+]
+},
+{
+"last_name": "Kattan",
+"fore_name": "Joseph",
+"affiliations": [
+"Department of Hematology-Oncology, University Medical Center Hôtel-Dieu de France, Faculty of Medicine, Saint Joseph University of Beirut, Beirut, Lebanon."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-29",
+"sources": [
+"PubMed"
+],
+"fr": "Une revue critique analyse quatre essais de phase 3 sur l'ajout d'inhibiteurs immunitaires au BCG pour le cancer de la vessie.",
+"fr_long": "Le BCG reste la référence pour le cancer de la vessie à haut risque, malgré de fréquents échecs. L'expression induite de PD-L1 justifie l'association entre le BCG et des immunothérapies. La revue examine quatre essais cliniques majeurs évaluant ces combinaisons. L'objectif est de mesurer le bénéfice additionnel de ces traitements."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.3390/scipharm0004688565",
+"openalex": "W7254869235"
+},
+"title": "Marine Red Algae Lectins of the Alsidium Genus Exhibit Antiproliferative Activity Against Human Lung Adenocarcinoma Cells",
+"abstract": "Lectins isolated from seaweeds possess unique molecular structures and have emerged as promising biomolecules capable of modulating cell death pathways and inhibiting mechanisms essential for tumor progression. This study aimed to investigate the in vitro antiproliferative potential of lectins isolated from Alsidium triquetrum (BTL) and Alsidium seaforthii (BSL) against A549 human lung adenocarcinoma cells. The results demonstrated that both BTL and BSL significantly reduced metabolic activity and cell viability while increasing cytotoxicity. Neither lectin significantly reduced the metabolic activity of L929 murine fibroblasts under the tested conditions. Flow cytometric analysis showed a significant reduction in the G0/G1 population with both lectins, whereas a significant increase in the estimated sub-G1 fraction was detected only with BTL. Both lectins increased Annexin V/7-AAD double-positive cell populations. Confocal microscopy showed compact DAPI-stained nuclei consistent with chromatin condensation. Furthermore, both lectins increased the measured activities of caspase-3/7 and caspase-9. In the trypan blue exclusion assay, A549 cell viability was 52.8% after treatment with BTL at 175.03 µg/mL and 45.1% after treatment with BSL at 103.75 µg/mL, their respective MTS-derived IC50 concentrations. Both lectins also markedly reduced clonogenic capacity, decreasing colony formation by up to 95.05% following 48 h of exposure and a subsequent 14-day recovery period in lectin-",
+"journal": {
+"iso_abbreviation": "Scientia Pharmaceutica",
+"title": "Scientia Pharmaceutica"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "26"
+},
+"authors": [
+{
+"last_name": "Silva",
+"fore_name": "Renally Barbosa da",
+"affiliations": [
+"Federal Institute of Education, Science and Technology of Mato Grosso (IFMT), Lucas Do Rio Verde 78455-000, MT, Brazil",
+"Integrated Laboratory of Biomolecules—LIBS, Department of Pathology and Legal Medicine, Federal University of Ceara, Fortaleza 60430-160, CE, Brazil"
+]
+},
+{
+"last_name": "Pinheiro",
+"fore_name": "Aryane de Azevedo",
+"affiliations": [
+"Centro Universitario Inta (UNINTA), School of Medicine, Itapipoca 62500-000, CE, Brazil",
+"Integrated Laboratory of Biomolecules—LIBS, Department of Pathology and Legal Medicine, Federal University of Ceara, Fortaleza 60430-160, CE, Brazil"
+]
+},
+{
+"last_name": "Neto",
+"fore_name": "Luiz Gonzaga do Nascimento",
+"affiliations": [
+"Federal Institute of Education, Science and Technology of Ceara (IFCE), Acarau 62580-000, CE, Brazil"
+]
+},
+{
+"last_name": "Souza",
+"fore_name": "Edson Antônio Gonçalves De",
+"affiliations": [
+"Operations Management Department, IESEG School of Management, 59000 Lille, France"
+]
+},
+{
+"last_name": "Neto",
+"fore_name": "José Djaci Augusto",
+"affiliations": [
+"Molecular Oncology Center, Hospital Sírio-Libanês, São Paulo 01308-050, SP, Brazil"
+]
+},
+{
+"last_name": "Silva",
+"fore_name": "Zélia",
+"affiliations": [
+"Applied Molecular Biosciences Unit (UCIBIO), Department of Life Sciences, NOVA School of Science and Technology, Universidade NOVA de Lisboa, 2829-516 Caparica, Portugal"
+]
+},
+{
+"last_name": "Videira",
+"fore_name": "Paula A.",
+"affiliations": [
+"Applied Molecular Biosciences Unit (UCIBIO), Department of Life Sciences, NOVA School of Science and Technology, Universidade NOVA de Lisboa, 2829-516 Caparica, Portugal"
+]
+},
+{
+"last_name": "Caldas",
+"fore_name": "Margarida Castro",
+"affiliations": [
+"Applied Molecular Biosciences Unit (UCIBIO), Department of Life Sciences, NOVA School of Science and Technology, Universidade NOVA de Lisboa, 2829-516 Caparica, Portugal",
+"Research Institute for Medicines (iMed.ULisboa), Faculty of Pharmacy, Universidade de Lisboa, Av. Prof. Gama Pinto, 1649-003 Lisbon, Portugal"
+]
+},
+{
+"last_name": "Nagano",
+"fore_name": "Celso Shiniti",
+"affiliations": [
+"Department of Fisheries Engineering, Federal University of Ceara (UFC), Fortaleza 60440-554, CE, Brazil"
+]
+},
+{
+"last_name": "Sampaio",
+"fore_name": "Alexandre Holanda",
+"affiliations": [
+"Department of Fisheries Engineering, Federal University of Ceara (UFC), Fortaleza 60440-554, CE, Brazil"
+]
+},
+{
+"last_name": "Carneiro",
+"fore_name": "Rômulo Farias",
+"affiliations": [
+"Department of Fisheries Engineering, Federal University of Ceara (UFC), Fortaleza 60440-554, CE, Brazil"
+]
+},
+{
+"last_name": "Silva",
+"fore_name": "André Luis Coelho Da",
+"affiliations": [
+"Department of Biochemistry and Molecular Biology, Federal University of Ceara (UFC), Fortaleza 60451-970, CE, Brazil"
+]
+},
+{
+"last_name": "Rocha",
+"fore_name": "B.A.M.",
+"affiliations": [
+"Department of Biochemistry and Molecular Biology, Federal University of Ceara (UFC), Fortaleza 60451-970, CE, Brazil"
+]
+},
+{
+"last_name": "Vasconcelos",
+"fore_name": "Mayron Alves de",
+"affiliations": [
+"Faculty of Education of Itapipoca, State University of Ceara, Itapipoca 62500-000, CE, Brazil",
+"Integrated Laboratory of Biomolecules—LIBS, Department of Pathology and Legal Medicine, Federal University of Ceara, Fortaleza 60430-160, CE, Brazil"
+]
+},
+{
+"last_name": "Teixeira",
+"fore_name": "Edson Holanda",
+"affiliations": [
+"Integrated Laboratory of Biomolecules—LIBS, Department of Pathology and Legal Medicine, Federal University of Ceara, Fortaleza 60430-160, CE, Brazil"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"immuno"
+],
+"got": "2026-12-29",
+"sources": [
+"OpenAlex"
+],
+"fr": "Une étude évalue l'activité antiproliférative de lectines d'algues rouges marines sur des cellules d'adénocarcinome pulmonaire humain.",
+"fr_long": "Les lectines d'algues modulent les voies de mort cellulaire et freinent la progression tumorale. L'équipe a testé in vitro le potentiel antiprolifératif de lectines issues du genre Alsidium sur des cellules cancéreuses A549. Les résultats montrent une réduction significative de la viabilité cellulaire sans toxicité majeure sur les fibroblastes sains. Cette découverte met en avant de potentielles biomolécules antitumorales d'origine marine."
+},
 {
 "identifiers": {
 "pmid": "",
@@ -46072,15 +47408,14 @@
 },
 {
 "identifiers": {
-"pmid": "",
-"doi": "10.3389/fphar.2026.2039180",
-"openalex": "W7250351737"
+"pmid": "43246994",
+"doi": "10.3389/fphar.2026.2039180"
 },
-"title": "A Biphasic pattern of early mixed liver injury and delayed severe myelotoxicity following a 4.5-g temozolomide overdose during chemoradiotherapy for glioblastoma. A case report",
-"abstract": "Temozolomide (TMZ) is an oral alkylating agent given with radiotherapy for newly diagnosed glioblastoma. Myelosuppression is its main dose-limiting toxicity, whereas clinically apparent drug-induced liver injury (DILI) is uncommon and usually appears after several weeks of exposure. We report a 71-year-old man with a left occipital WHO grade 4 glioblastoma (MGMT promoter unmethylated; subtotal resection) who misunderstood the instructions and took 750 mg of TMZ daily instead of the prescribed 150 mg/day for six consecutive days (cumulative dose 4.5 g; approximately 2,103 mg/m 2). The error was detected when he asked the hospital pharmacy for more TMZ because he feared running short. Liver-test abnormalities were first detected on treatment day 5 and peaked on day 8: alanine aminotransferase (ALT) 517 U/L (10.3 × upper limit of normal [ULN]), alkaline phosphatase (ALP) 369 U/L (2.9 × ULN), gamma-glutamyl transferase 757 U/L (12.6 × ULN), and total bilirubin 33.2 μmol/L (1.58 × ULN). The R ratio was 3.62, indicating mixed injury. The patient was asymptomatic, with preserved synthetic function. Viral and auto-immune investigations were negative and computed tomography showed no hepatobiliary abnormality. However, trimethoprim-sulfamethoxazole (TMP-SMX) prophylaxis was given during the same week, so the injury cannot be attributed to TMZ alone: the updated RUCAM score was 7 (probable) for each agent. Liver tests improved rapidly after both drugs were stopped. Blood counts were st",
+"title": "A Biphasic pattern of early mixed liver injury and delayed severe myelotoxicity following a 4.5-g temozolomide overdose during chemoradiotherapy for glioblastoma. A case report.",
+"abstract": "Temozolomide (TMZ) is an oral alkylating agent given with radiotherapy for newly diagnosed glioblastoma. Myelosuppression is its main dose-limiting toxicity, whereas clinically apparent drug-induced liver injury (DILI) is uncommon and usually appears after several weeks of exposure. We report a 71-year-old man with a left occipital WHO grade 4 glioblastoma (MGMT promoter unmethylated; subtotal resection) who misunderstood the instructions and took 750 mg of TMZ daily instead of the prescribed 150 mg/day for six consecutive days (cumulative dose 4.5 g; approximately 2,103 mg/m2). The error was detected when he asked the hospital pharmacy for more TMZ because he feared running short. Liver-test abnormalities were first detected on treatment day 5 and peaked on day 8: alanine aminotransferase (ALT) 517 U/L (10.3 × upper limit of normal [ULN]), alkaline phosphatase (ALP) 369 U/L (2.9 × ULN), gamma-glutamyl transferase 757 U/L (12.6 × ULN), and total bilirubin 33.2 μmol/L (1.58 × ULN). The R ratio was 3.62, indicating mixed injury. The patient was asymptomatic, with preserved synthetic function. Viral and auto-immune investigations were negative and computed tomography showed no hepatobiliary abnormality. However, trimethoprim-sulfamethoxazole (TMP-SMX) prophylaxis was given during the same week, so the injury cannot be attributed to TMZ alone: the updated RUCAM score was 7 (probable) for each agent. Liver tests improved rapidly after both drugs were stopped. Blood counts were sti",
 "journal": {
-"iso_abbreviation": "Frontiers in Pharmacology",
-"title": "Frontiers in Pharmacology"
+"iso_abbreviation": "Front Pharmacol",
+"title": "Frontiers in pharmacology"
 },
 "publication_date": {
 "year": "2026",
@@ -46092,36 +47427,37 @@
 "last_name": "Ailloud",
 "fore_name": "Antoine",
 "affiliations": [
-"Department of Radiation Oncology, CHU de Saint-Étienne, Saint-Etienne, France"
+"Department of Radiation Oncology, CHU de Saint-Étienne, Saint-Etienne, France."
 ]
 },
 {
 "last_name": "Bouleftour",
 "fore_name": "Wafa",
 "affiliations": [
-"Department of Medical Oncology, CHU de Saint-Étienne, Saint-Etienne, France"
+"Department of Medical Oncology, CHU de Saint-Étienne, Saint-Etienne, France."
 ]
 },
 {
 "last_name": "Ramirez",
 "fore_name": "Carole",
 "affiliations": [
-"Department of Medical Oncology, CHU de Saint-Étienne, Saint-Etienne, France",
-"Department of Neurology, Saint-Etienne University Hospital-Etienne, Saint-Etienne, France"
+"Department of Medical Oncology, CHU de Saint-Étienne, Saint-Etienne, France.",
+"Department of Neurology, Saint-Etienne University Hospital-Etienne, Saint-Etienne, France."
 ]
 }
 ],
-"source": "OpenAlex",
+"source": "PubMed",
 "themes": [
 "hemo",
 "onco"
 ],
+"fr": "Description clinique d'un surdosage de 4,5 g de témozolomide entraînant une atteinte hépatique précoce et une myélotoxicité sévère.",
 "got": "2026-12-12",
 "sources": [
+"PubMed",
 "OpenAlex"
 ],
-"fr": "Un cas clinique détaille une toxicité hépatique et médullaire sévère suite à un surdosage en témozolomide.",
-"fr_long": "Le témozolomide est un agent alkylant oral utilisé dans le glioblastome dont la myélosuppression est connue, mais l'hépatotoxicité reste rare. Un patient de 71 ans a pris par erreur une dose cumulée excessive de 4,5 g en six jours en raison d'une mauvaise compréhension des consignes. L'erreur a été découverte lors d'une demande de renouvellement auprès de la pharmacie hospitalière. Le cas met en lumière une atteinte hépatique précoce mixte suivie d'une myélotoxicité retardée."
+"fr_long": "Un patient de 71 ans traité pour un glioblastome a pris par erreur une dose cumulative de 4,5 g de témozolomide. Les auteurs ont analysé l'évolution clinique suite à cette erreur de médication. L'observation met en évidence un schéma biphasique associant une atteinte hépatique précoce et une myélotoxicité sévère retardée. Cette complication rare souligne les risques liés à la mauvaise compréhension des posologies orales."
 },
 {
 "identifiers": {
@@ -47091,15 +48427,14 @@
 },
 {
 "identifiers": {
-"pmid": "",
-"doi": "10.3389/fimmu.2026.1979537",
-"openalex": "W7250380671"
+"pmid": "43248078",
+"doi": "10.3389/fimmu.2026.1979537"
 },
-"title": "Expanding the antigenic universe: how non-canonical translation and the dark genome reshape cancer immunotherapy",
-"abstract": "The capacity of the immune system to detect cancer depends on the presentation of peptide antigens by major histocompatibility complex class I (MHC-I) molecules. Tumor immunogenicity has traditionally been attributed to mutation-derived neoantigens encoded within annotated protein-coding genes. However, advances in immunopeptidomics, ribosome profiling, and proteogenomics have revealed that a substantial fraction of MHC-I–associated peptides arises from non-canonical translation events. These peptides originate from alternative reading frames, untranslated regions, retained introns, aberrant splice junctions, antisense transcripts, long non-coding RNAs and circRNAs, collectively defining a previously underappreciated antigenic landscape referred to as the dark immunopeptidome. Emerging evidence indicates that this expanded repertoire contributes significantly to tumor antigenicity and, in some contexts, may be as immunogenic as classical mutation-derived neoantigens. By extending antigen presentation beyond annotated coding sequences, non-canonical translation challenges prevailing models of immune surveillance and central tolerance. In this review, we examine the molecular origins, quantitative contribution, and therapeutic implications of the dark immunopeptidome, distinguishing established findings from working hypotheses, through an evidence-level framework that separates peptide detection from validated therapeutic targets. We compare the main source classes in terms of ",
+"title": "Expanding the antigenic universe: how non-canonical translation and the dark genome reshape cancer immunotherapy.",
+"abstract": "The capacity of the immune system to detect cancer depends on the presentation of peptide antigens by major histocompatibility complex class I (MHC-I) molecules. Tumor immunogenicity has traditionally been attributed to mutation-derived neoantigens encoded within annotated protein-coding genes. However, advances in immunopeptidomics, ribosome profiling, and proteogenomics have revealed that a substantial fraction of MHC-I-associated peptides arises from non-canonical translation events. These peptides originate from alternative reading frames, untranslated regions, retained introns, aberrant splice junctions, antisense transcripts, long non-coding RNAs and circRNAs, collectively defining a previously underappreciated antigenic landscape referred to as the dark immunopeptidome. Emerging evidence indicates that this expanded repertoire contributes significantly to tumor antigenicity and, in some contexts, may be as immunogenic as classical mutation-derived neoantigens. By extending antigen presentation beyond annotated coding sequences, non-canonical translation challenges prevailing models of immune surveillance and central tolerance. In this review, we examine the molecular origins, quantitative contribution, and therapeutic implications of the dark immunopeptidome, distinguishing established findings from working hypotheses, through an evidence-level framework that separates peptide detection from validated therapeutic targets. We compare the main source classes in terms of ",
 "journal": {
-"iso_abbreviation": "Frontiers in Immunology",
-"title": "Frontiers in Immunology"
+"iso_abbreviation": "Front Immunol",
+"title": "Frontiers in immunology"
 },
 "publication_date": {
 "year": "2026",
@@ -47111,30 +48446,31 @@
 "last_name": "Chemali",
 "fore_name": "René",
 "affiliations": [
-"Kahimmune Therapeutics, Avignon, France",
-"Université Paris-Saclay, Gustave Roussy, INSERM UMR1363, Biothérapies Innovantes, Villejuif, France"
+"Université Paris-Saclay, Gustave Roussy, INSERM UMR1363, Biothérapies Innovantes, Villejuif, France.",
+"Kahimmune Therapeutics, Avignon, France."
 ]
 },
 {
 "last_name": "Apcher",
 "fore_name": "Sébastien",
 "affiliations": [
-"Université Paris Cité, INSERM U1342, Institut de Recherche Saint-Louis (IRSL), Paris, France",
-"Université Paris-Saclay, Gustave Roussy, INSERM UMR1363, Biothérapies Innovantes, Villejuif, France"
+"Université Paris-Saclay, Gustave Roussy, INSERM UMR1363, Biothérapies Innovantes, Villejuif, France.",
+"Université Paris Cité, INSERM U1342, Institut de Recherche Saint-Louis (IRSL), Paris, France."
 ]
 }
 ],
-"source": "OpenAlex",
+"source": "PubMed",
 "themes": [
 "immuno",
 "bio"
 ],
+"fr": "Analyse de la contribution de la traduction non canonique et du génome sombre à l'immunothérapie des cancers.",
 "got": "2026-12-12",
 "sources": [
+"PubMed",
 "OpenAlex"
 ],
-"fr": "Exploration du rôle des antigènes issus de la traduction non canonique dans l'immunothérapie des cancers.",
-"fr_long": "La détection du cancer par le système immunitaire repose sur la présentation d'antigènes peptidiques par les molécules du complexe majeur d'histocompatibilité. Les progrès récents en immunopeptidomics ont révélé qu'une grande partie de ces peptides provient de traductions non canoniques issues du génome sombre. Ces peptides alternatifs redéfinissent la diversité des antigènes tumoraux exploitables. L'élargissement de cet univers antigénique offre de nouvelles perspectives pour concevoir des immunothérapies innovantes contre le cancer."
+"fr_long": "La capacité du système immunitaire à détecter les tumeurs repose traditionnellement sur des antigènes dérivés de gènes codants classiques. Les progrès récents en immunopeptidomique ont toutefois révélé qu'une fraction majeure des peptides associés au CMH-I provient d'événements de traduction non canonique. Les auteurs montrent comment ces peptides issus de régions non traduites ou d'ARN non codants remodèlent l'immunothérapie anticancéreuse. Ces découvertes élargissent considérablement l'univers antigénique exploitable en oncologie."
 },
 {
 "identifiers": {
@@ -47211,15 +48547,14 @@
 },
 {
 "identifiers": {
-"pmid": "",
-"doi": "10.3389/fimmu.2026.2012648",
-"openalex": "W7250400173"
+"pmid": "43247665",
+"doi": "10.3389/fimmu.2026.2012648"
 },
-"title": "NK cell expansion and tumor infiltration induced by IL-15 in complex with its receptor α do not overcome castration resistance of prostate cancer",
-"abstract": "Background Prostate cancer frequently progresses toward castration resistance after androgen deprivation therapy. Natural killer (NK) cells are potent antitumor effectors, and we have previously shown that the proportion of NK cells is higher in prostates of Pten/Hif1a (i)pe−/− mice than of Pten (i)pe−/− mice, which develop castration-sensitive and castration-tolerant tumors, respectively. Here, we investigated the transcriptional phenotype of NK cells in castration-resistant and castration-sensitive prostate tumors and determined the impact of their depletion or stimulation. Methods Pten (i)pe−/− and Pten/Hif1a (i)pe−/− male mice were sham-operated or castrated. Castrated mice were intraperitoneally injected with anti-NK1.1 antibodies and with interleukin 15 (IL-15) in complex with its receptor alpha (IL-15c). The proportion of NK1.1-positive cells was determined by immunohistological analysis. Tumors were histologically characterized by hematoxylin and eosin staining. NK cells were further analyzed by single-cell RNA sequencing (scRNA-seq) of dissociated prostates. Results scRNA-seq analyses identified two NK cell populations in prostates of these mutant mice. In sham-operated Pten (i)pe−/− mice, about half of them had a cytotoxic-like transcriptional phenotype, and the remaining have an immature-like transcriptional phenotype, and castration slightly increased the proportion of the latter. The proportion of NK cells with an immature-like transcriptional phenotype was even ",
+"title": "NK cell expansion and tumor infiltration induced by IL-15 in complex with its receptor α do not overcome castration resistance of prostate cancer.",
+"abstract": "Prostate cancer frequently progresses toward castration resistance after androgen deprivation therapy. Natural killer (NK) cells are potent antitumor effectors, and we have previously shown that the proportion of NK cells is higher in prostates of Pten/Hif1a(i)pe-/- mice than of Pten(i)pe-/- mice, which develop castration-sensitive and castration-tolerant tumors, respectively. Here, we investigated the transcriptional phenotype of NK cells in castration-resistant and castration-sensitive prostate tumors and determined the impact of their depletion or stimulation. Pten(i)pe-/- and Pten/Hif1a(i)pe-/- male mice were sham-operated or castrated. Castrated mice were intraperitoneally injected with anti-NK1.1 antibodies and with interleukin 15 (IL-15) in complex with its receptor alpha (IL-15c). The proportion of NK1.1-positive cells was determined by immunohistological analysis. Tumors were histologically characterized by hematoxylin and eosin staining. NK cells were further analyzed by single-cell RNA sequencing (scRNA-seq) of dissociated prostates. scRNA-seq analyses identified two NK cell populations in prostates of these mutant mice. In sham-operated Pten(i)pe-/- mice, about half of them had a cytotoxic-like transcriptional phenotype, and the remaining have an immature-like transcriptional phenotype, and castration slightly increased the proportion of the latter. The proportion of NK cells with an immature-like transcriptional phenotype was even higher in sham-operated Pten/Hif",
 "journal": {
-"iso_abbreviation": "Frontiers in Immunology",
-"title": "Frontiers in Immunology"
+"iso_abbreviation": "Front Immunol",
+"title": "Frontiers in immunology"
 },
 "publication_date": {
 "year": "2026",
@@ -47229,65 +48564,66 @@
 "authors": [
 {
 "last_name": "Bouhelier",
-"fore_name": "Lea",
+"fore_name": "Léa",
 "affiliations": [
-"Centre National de la Recherche Scientifique (CNRS), UMR7104, Illkirch, France",
-"Department of Functional Genomics and Cancer, Institut de Génétique et de Biologie Moléculaire et Cellulaire, Illkirch, France",
-"Institut National de la Santeé et de la Recherche Médicale (INSERM), U1258, Illkirch, France",
-"Université de Strasbourg, Strasbourg, France"
+"Department of Functional Genomics and Cancer, Institut de Génétique et de Biologie Moléculaire et Cellulaire, Illkirch, France.",
+"Centre National de la Recherche Scientifique (CNRS), UMR7104, Illkirch, France.",
+"Institut National de la Santeé et de la Recherche Médicale (INSERM), U1258, Illkirch, France.",
+"Université de Strasbourg, Strasbourg, France."
 ]
 },
 {
 "last_name": "Maerky",
 "fore_name": "Lucie",
 "affiliations": [
-"Centre National de la Recherche Scientifique (CNRS), UMR7104, Illkirch, France",
-"Department of Functional Genomics and Cancer, Institut de Génétique et de Biologie Moléculaire et Cellulaire, Illkirch, France",
-"Institut National de la Santeé et de la Recherche Médicale (INSERM), U1258, Illkirch, France",
-"Université de Strasbourg, Strasbourg, France"
+"Department of Functional Genomics and Cancer, Institut de Génétique et de Biologie Moléculaire et Cellulaire, Illkirch, France.",
+"Centre National de la Recherche Scientifique (CNRS), UMR7104, Illkirch, France.",
+"Institut National de la Santeé et de la Recherche Médicale (INSERM), U1258, Illkirch, France.",
+"Université de Strasbourg, Strasbourg, France."
 ]
 },
 {
-"last_name": "Raminez",
-"fore_name": "Graciela Ruiz",
+"last_name": "Ruiz Raminez",
+"fore_name": "Graciela",
 "affiliations": [
-"Centre National de la Recherche Scientifique (CNRS), UMR7104, Illkirch, France",
-"Department of Functional Genomics and Cancer, Institut de Génétique et de Biologie Moléculaire et Cellulaire, Illkirch, France",
-"Institut National de la Santeé et de la Recherche Médicale (INSERM), U1258, Illkirch, France",
-"Université de Strasbourg, Strasbourg, France"
+"Department of Functional Genomics and Cancer, Institut de Génétique et de Biologie Moléculaire et Cellulaire, Illkirch, France.",
+"Centre National de la Recherche Scientifique (CNRS), UMR7104, Illkirch, France.",
+"Institut National de la Santeé et de la Recherche Médicale (INSERM), U1258, Illkirch, France.",
+"Université de Strasbourg, Strasbourg, France."
 ]
 },
 {
 "last_name": "Terzic",
 "fore_name": "Julie",
 "affiliations": [
-"AGORA Cancer Research Center, and Swiss Cancer Center Leman, Lausanne, Switzerland",
-"Department of Pathology and Immunology, Faculty of Medicine, University of Geneva, Geneva, Switzerland",
-"Translational Research Center in Oncohaematology, University of Geneva, Geneva, Switzerland"
+"Department of Pathology and Immunology, Faculty of Medicine, University of Geneva, Geneva, Switzerland.",
+"AGORA Cancer Research Center, and Swiss Cancer Center Leman, Lausanne, Switzerland.",
+"Translational Research Center in Oncohaematology, University of Geneva, Geneva, Switzerland."
 ]
 },
 {
-"last_name": "METZGER",
+"last_name": "Metzger",
 "fore_name": "Daniel",
 "affiliations": [
-"Centre National de la Recherche Scientifique (CNRS), UMR7104, Illkirch, France",
-"Department of Functional Genomics and Cancer, Institut de Génétique et de Biologie Moléculaire et Cellulaire, Illkirch, France",
-"Institut National de la Santeé et de la Recherche Médicale (INSERM), U1258, Illkirch, France",
-"Université de Strasbourg, Strasbourg, France"
+"Department of Functional Genomics and Cancer, Institut de Génétique et de Biologie Moléculaire et Cellulaire, Illkirch, France.",
+"Centre National de la Recherche Scientifique (CNRS), UMR7104, Illkirch, France.",
+"Institut National de la Santeé et de la Recherche Médicale (INSERM), U1258, Illkirch, France.",
+"Université de Strasbourg, Strasbourg, France."
 ]
 }
 ],
-"source": "OpenAlex",
+"source": "PubMed",
 "themes": [
 "immuno",
 "onco"
 ],
+"fr": "Évaluation de l'impact de l'interleukine-15 sur les cellules NK et la résistance à la castration dans le cancer de la prostate.",
 "got": "2026-12-12",
 "sources": [
+"PubMed",
 "OpenAlex"
 ],
-"fr": "Évaluation de l'impact de l'interleukine-15 sur la résistance à la castration des cancers de la prostate.",
-"fr_long": "Le cancer de la prostate évolue fréquemment vers une résistance à la castration après un traitement de privation androgénique. Les cellules natural killer agissent comme des effecteurs antitumoraux puissants dans l'organisme. Les chercheurs ont examiné le phénotype transcriptionnel de ces cellules immunitaires et l'effet de leur stimulation par l'interleukine-15. Les résultats montrent que cette stimulation ne permet pas de surmonter la résistance à la castration des tumeurs prostatiques étudiées."
+"fr_long": "Le cancer de la prostate progresse souvent vers une résistance à la castration après une privation androgénique. Les chercheurs ont analysé le phénotype des cellules NK et testé l'administration d'interleukine-15 associée à son récepteur alpha chez des souris. Les résultats montrent que l'expansion et l'infiltration des cellules NK induites par ce traitement ne parviennent pas à surmonter la résistance à la castration. L'immunothérapie ciblée par l'interleukine-15 ne suffit donc pas à inverser la tolérance tumorale dans ce modèle."
 },
 {
 "identifiers": {
@@ -67458,15 +68794,14 @@
 },
 {
 "identifiers": {
-"pmid": "",
-"doi": "10.1016/j.ijpt.2026.101975",
-"openalex": "W7242016480"
+"pmid": "43248895",
+"doi": "10.1016/j.ijpt.2026.101975"
 },
 "title": "Helium Ion Radiotherapy: Are We Ready for Scalable Multicenter Adoption?",
-"abstract": "Purpose Helium ion radiotherapy (HeRT) is re-emerging as a modality with physical and biological characteristics intermediate between proton and carbon-ion therapy. This systematic review with narrative synthesis assesses whether current evidence supports broad, scalable multicenter adoption of HeRT. Methods PubMed, Scopus, and Web of Science were searched, supplemented by reference-list screening, for HeRT-related clinical, preclinical, in-silico, dosimetric, imaging, beam-delivery, and technology studies. The synthesis of 158 records, grouped into five domains, followed PRISMA 2020 principles. Meta-analysis was precluded by heterogeneity in populations, endpoints, delivery techniques, relative biological effectiveness (RBE) models, and designs. Results Historical passive-scattering programs achieved durable control in uveal melanoma and selected skull-base and CNS-adjacent tumors, although outdated imaging and heterogeneous reporting limit interpretation. Scanned-beam HeRT is commissioned and clinically delivered; prospective CNS and skull-base experience shows feasibility and favorable acute safety, but efficacy data are immature. Preclinical evidence supports a moderate, linear-energy-transfer (LET)-dependent effect, with RBE varying by dose, tissue, oxygenation, and endpoint. Dose engines, microdosimetry, imaging, range verification, and compact accelerators provide a credible platform for multicenter trials. Conclusion HeRT is not yet ready for broad, scalable multicent",
+"abstract": "Helium ion radiotherapy (HeRT) is re-emerging as a modality with physical and biological characteristics intermediate between proton and carbon-ion therapy. This systematic review with narrative synthesis assesses whether current evidence supports broad, scalable multicenter adoption of HeRT. PubMed, Scopus, and Web of Science were searched, supplemented by reference-list screening, for HeRT-related clinical, preclinical, in-silico, dosimetric, imaging, beam-delivery, and technology studies. The synthesis of 158 records, grouped into 5 domains, followed PRISMA 2020 principles. Meta-analysis was precluded by heterogeneity in populations, endpoints, delivery techniques, relative biological effectiveness (RBE) models, and designs. Historical passive-scattering programs achieved durable control in uveal melanoma and selected skull-base and CNS-adjacent tumors, although outdated imaging and heterogeneous reporting limit interpretation. Scanned-beam HeRT is commissioned and clinically delivered; prospective CNS and skull-base experience shows feasibility and favorable acute safety, but efficacy data are immature. Preclinical evidence supports a moderate, linear-energy-transfer (LET)-dependent effect, with RBE varying by dose, tissue, oxygenation, and endpoint. Dose engines, microdosimetry, imaging, range verification, and compact accelerators provide a credible platform for multicenter trials. HeRT is not yet ready for broad, scalable multicenter adoption; however, the available ev",
 "journal": {
-"iso_abbreviation": "International Journal of Particle Therapy",
-"title": "International Journal of Particle Therapy"
+"iso_abbreviation": "Int J Part Ther",
+"title": "International journal of particle therapy"
 },
 "publication_date": {
 "year": "2026",
@@ -67476,138 +68811,140 @@
 "authors": [
 {
 "last_name": "Pryanichnikov",
-"fore_name": "Alexander",
+"fore_name": "Alexander A",
 "affiliations": [
-"Division of Biomedical Physics in Radiation Oncology, German Cancer Research Center (DKFZ), Heidelberg, Germany",
-"Institute of Biomedical Engineering, Karlsruhe Institute of Technology (KIT), Karlsruhe, Germany"
+"Institute of Biomedical Engineering, Karlsruhe Institute of Technology (KIT), Karlsruhe, Germany.",
+"Division of Biomedical Physics in Radiation Oncology, German Cancer Research Center (DKFZ), Heidelberg, Germany."
 ]
 },
 {
 "last_name": "Frank",
-"fore_name": "Steven J.",
+"fore_name": "Steven J",
 "affiliations": [
-"The University of Texas MD Anderson Cancer Center, Huston, USA"
+"The University of Texas MD Anderson Cancer Center, Huston, TX, USA."
 ]
 },
 {
 "last_name": "Popovtzer",
 "fore_name": "Aron",
 "affiliations": [
-"Sharett Institute of Oncology, Hadassah Medical Center, Hebrew University of Jerusalem, Jerusalem, Israel"
+"Sharett Institute of Oncology, Hadassah Medical Center, Hebrew University of Jerusalem, Jerusalem, Israel."
 ]
 },
 {
 "last_name": "Koong",
-"fore_name": "Albert C.",
+"fore_name": "Albert C",
 "affiliations": [
-"The University of Texas MD Anderson Cancer Center, Huston, USA"
+"The University of Texas MD Anderson Cancer Center, Huston, TX, USA."
 ]
 },
 {
 "last_name": "Mohan",
 "fore_name": "Radhe",
 "affiliations": [
-"The University of Texas MD Anderson Cancer Center, Huston, USA"
+"The University of Texas MD Anderson Cancer Center, Huston, TX, USA."
 ]
 },
 {
 "last_name": "Wang",
 "fore_name": "Li",
 "affiliations": [
-"The University of Texas MD Anderson Cancer Center, Huston, USA"
+"The University of Texas MD Anderson Cancer Center, Huston, TX, USA."
 ]
 },
 {
 "last_name": "Deutsch",
-"fore_name": "Éric",
+"fore_name": "Eric",
 "affiliations": [
-"Gustave Roussy, Département de Radiothérapie, Villejuif, France",
-"Gustave Roussy, Université Paris-Saclay, Inserm U1030 Radiothérapie Moléculaire et Innovation Thérapeutique, Villejuif, France"
+"Gustave Roussy, Université Paris-Saclay, Inserm U1030 Radiothérapie Moléculaire et Innovation Thérapeutique, Villejuif, France.",
+"Gustave Roussy, Département de Radiothérapie, Villejuif, France."
 ]
 },
 {
 "last_name": "Porceddu",
-"fore_name": "Sandro Virgilio",
+"fore_name": "Sandro",
 "affiliations": [
-"Department of Radiation Oncology, Peter MacCallum Cancer Centre, Melbourne, Australia",
-"Sir Peter MacCallum Cancer Centre Department of Oncology, University of Melbourne, Melbourne, Australia"
+"Department of Radiation Oncology, Peter MacCallum Cancer Centre, Melbourne, Australia.",
+"Sir Peter MacCallum Cancer Centre Department of Oncology, University of Melbourne, Melbourne, Australia."
 ]
 },
 {
 "last_name": "Lewensohn",
 "fore_name": "Rolf",
 "affiliations": [
-"Department of Oncology-Pathology, Karolinska Institutet, Stockholm, Sweden",
-"Theme Cancer, Medical Unit Head and Neck, Lung, and Skin Tumors, Thoracic Oncology Center, Karolinska University Hospital, Stockholm, Sweden"
+"Department of Oncology-Pathology, Karolinska Institutet, Stockholm, Sweden.",
+"Theme Cancer, Medical Unit Head and Neck, Lung, and Skin Tumors, Thoracic Oncology Center, Karolinska University Hospital, Stockholm, Sweden."
 ]
 },
 {
-"last_name": "Daşu",
+"last_name": "Dasu",
 "fore_name": "Alexandru",
 "affiliations": [
-"Medical Radiation Sciences, Department of Immunology, Genetics and Pathology, Uppsala University, Uppsala, Sweden",
-"The Skandion Clinic, Uppsala, Sweden"
+"Medical Radiation Sciences, Department of Immunology, Genetics and Pathology, Uppsala University, Uppsala, Sweden.",
+"The Skandion Clinic, Uppsala, Sweden."
 ]
 },
 {
 "last_name": "Shwartz",
-"fore_name": "D. B.",
+"fore_name": "Dmitry",
 "affiliations": [
-"P-Cure Ltd./Inc., Shilat, Israel"
+"P-Cure Ltd./Inc., Shilat, Israel."
 ]
 },
 {
 "last_name": "Blumenfeld",
-"fore_name": "Philip A.",
+"fore_name": "Philip",
 "affiliations": [
-"Sharett Institute of Oncology, Hadassah Medical Center, Hebrew University of Jerusalem, Jerusalem, Israel"
+"Sharett Institute of Oncology, Hadassah Medical Center, Hebrew University of Jerusalem, Jerusalem, Israel."
 ]
 },
 {
 "last_name": "Spadea",
 "fore_name": "Maria Francesca",
 "affiliations": [
-"Institute of Biomedical Engineering, Karlsruhe Institute of Technology (KIT), Karlsruhe, Germany"
+"Institute of Biomedical Engineering, Karlsruhe Institute of Technology (KIT), Karlsruhe, Germany."
 ]
 },
 {
 "last_name": "Tessonnier",
 "fore_name": "Thomas",
 "affiliations": [
-"German Cancer Research Center (DKFZ), Clinical Cooperation Unit Radiation Oncology, Heidelberg, Germany",
-"Heidelberg University, Heidelberg University Hospital, Department of Radiation Oncology, Heidelberg Ion-Beam Therapy Center (HIT), Heidelberg, Germany"
+"Heidelberg University, Heidelberg University Hospital, Department of Radiation Oncology, Heidelberg Ion-Beam Therapy Center (HIT), Heidelberg, Germany.",
+"German Cancer Research Center (DKFZ), Clinical Cooperation Unit Radiation Oncology, Heidelberg, Germany."
 ]
 },
 {
 "last_name": "Harrabi",
 "fore_name": "Semi",
 "affiliations": [
-"Heidelberg Institute for Radiation Oncology (HIRO) and National Center for Radiation Research in Oncology (NCRO), Heidelberg, Germany",
-"Heidelberg University, Heidelberg University Hospital, Department of Radiation Oncology, Heidelberg Ion-Beam Therapy Center (HIT), Heidelberg, Germany",
-"Heidelberg University, Heidelberg University Hospital, Department of Radiation Oncology, Heidelberg, Germany",
-"National Center for Tumor Diseases (NCT), NCT Heidelberg, a partnership between DKFZ and Heidelberg University Hospital, Heidelberg, Germany"
+"Heidelberg University, Heidelberg University Hospital, Department of Radiation Oncology, Heidelberg Ion-Beam Therapy Center (HIT), Heidelberg, Germany.",
+"Department of Radiation Oncology, Heidelberg University, Heidelberg University Hospital, Heidelberg, Germany.",
+"Heidelberg Institute for Radiation Oncology (HIRO) and National Center for Radiation Research in Oncology (NCRO), Heidelberg, Germany.",
+"National Center for Tumor Diseases (NCT), NCT Heidelberg, a partnership between DKFZ and Heidelberg University Hospital, Heidelberg, Germany."
 ]
 },
 {
 "last_name": "Mairani",
 "fore_name": "Andrea",
 "affiliations": [
-"Heidelberg University, Heidelberg University Hospital, Department of Radiation Oncology, Heidelberg Ion-Beam Therapy Center (HIT), Heidelberg, Germany",
-"Heidelberg University, Medical Faculty, Heidelberg, Germany",
-"National Centre of Oncological Hadrontherapy (CNAO), Medical Physics Department, Pavia, Italy"
+"Heidelberg University, Heidelberg University Hospital, Department of Radiation Oncology, Heidelberg Ion-Beam Therapy Center (HIT), Heidelberg, Germany.",
+"Heidelberg University, Medical Faculty, Heidelberg, Germany.",
+"National Centre of Oncological Hadrontherapy (CNAO), Medical Physics Department, Pavia, Italy."
 ]
 }
 ],
-"source": "OpenAlex",
+"source": "PubMed",
 "themes": [
-"immuno"
+"immuno",
+"bio"
 ],
+"fr": "Revue systématique évaluant si la radiothérapie par ions hélium est prête pour une adoption multicentrique à grande échelle.",
 "got": "2026-12-05",
 "sources": [
+"PubMed",
 "OpenAlex"
 ],
-"fr": "Évaluation par revue systématique de la maturité clinique et technique pour l'adoption multicentrique de la radiothérapie par ions hélium.",
-"fr_long": "La radiothérapie par ions hélium possède des caractéristiques physiques et biologiques intermédiaires entre les protons et les ions carbone. Les auteurs ont mené une revue systématique pour déterminer si les données actuelles permettent une adoption clinique large et évolutive de cette technique. Ils ont analysé 158 publications regroupant des aspects cliniques, précliniques, dosimétriques et technologiques. L'hétérogénéité des populations et des critères d'évaluation a toutefois nécessité une synthèse narrative plutôt qu'une méta-analyse."
+"fr_long": "La radiothérapie par ions hélium suscite un regain d'intérêt en raison de propriétés intermédiaires entre les protons et les ions carbone. Les auteurs ont mené une revue systématique respectant les principes PRISMA 2020 pour analyser la maturité clinique et technique de la méthode. La synthèse de 158 dossiers répartis en cinq domaines a cartographié l'état actuel des connaissances. L'analyse conclut sur la nécessité de surmonter l'hétérogénéité des données pour standardiser son utilisation."
 },
 {
 "identifiers": {

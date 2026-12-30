@@ -1,20 +1,3535 @@
 {
-"generated": "2026-12-29",
-"erreurs": [
-"OpenAlex onco : HTTP Error 429: Too Many Requests"
-],
+"generated": "2026-12-30",
+"erreurs": [],
 "articles": [
 {
 "identifiers": {
-"pmid": "",
-"doi": "10.1055/a-3037-6921",
-"openalex": "W7254880514"
+"pmid": "43254302",
+"doi": "10.1016/j.accpm.2026.102051"
 },
-"title": "Are Soluble Platelet Biomarkers Valid Surrogates for Platelet Function Tests? A Systematic Review and Individual Patient Data Meta-analysis",
-"abstract": "Background. Soluble platelet-derived biomarkers are widely used as surrogates for platelet reactivity, but whether they reflect the reactivity captured by platelet function tests (PFT) has not been systematically assessed. Objectives. To determine the strength of the association between soluble platelet-derived biomarkers and platelet reactivity measured by PFT in cardiovascular patients. Methods. We conducted a systematic review and individual patient data meta-analysis. Embase, Web of Science and PubMed were searched for studies reporting both a soluble platelet biomarker and a PFT in patients with cardiovascular disease. Corresponding authors were invited to contribute individual patient data. Associations were quantified by Spearman correlation. Results. Nine studies provided data, yielding six cohorts and 1,415 patients. Three biomarkers were analyzable: soluble P-selectin (sCD62P), soluble CD40 ligand (sCD40L) and platelet factor 4 (PF4). Across 13 estimable biomarker–PFT pairs, correlations were consistently weak (rho −0.07 to 0.20). Only sCD62P with arachidonic acid-induced Multiplate aggregation remained significant after correction (rho 0.19, 95% CI 0.13–0.26, n=886), corresponding to less than 5% of shared variance. Pooled correlation within the thromboxane-pathway PFT was 0.09 (95% CI 0.05–0.14), and null for the ADP pathway (−0.02, 95% CI −0.12 to 0.09). Neither sCD40L nor PF4 correlated with any PFT. No effect modification by sex, age, antiplatelet therapy, C-re",
+"title": "Plasma endocan at intensive care unit admission for acute respiratory distress syndrome reflects illness severity but does not improve outcome prediction: a retrospective multicentre cohort study.",
+"abstract": "Plasma endocan has been proposed as a prognostic biomarker in the acute respiratory distress syndrome (ARDS). The published evidence rests on small cohorts using cohort-specific cut-offs, without addressing whether the measurement adds anything to bedside severity assessment. We analysed a large cohort of 415 adults admitted for ARDS to the intensive care units of four university hospitals in France and Belgium between 2014 and 2022, in whom plasma endocan was measured within 24 hours of admission. Endocan was analysed as a continuous variable on a log2 scale, with adjustment for age, sex and the Simplified Acute Physiology Score II. Median plasma endocan was 5.23 ng/mL. It correlated weakly with global illness severity, but not with the extent of lung involvement on chest computed tomography or with C-reactive protein. The crude association between endocan and intensive care mortality (odds ratio per doubling 1.35, 95% confidence interval 1.08-1.68) was attenuated after adjustment (1.23, 0.98-1.55, p =  0.078). Adding endocan to a clinical model did not significantly improve discrimination (change in area under the curve +0.013, -0.016 to +0.043). After adjustment, endocan was not significantly associated with intensive care-acquired bacterial or fungal infection or with anti-infective exposure. Plasma endocan at intensive care unit admission for ARDS reflects illness severity but adds little prognostic information to routine clinical assessment.",
 "journal": {
-"iso_abbreviation": "Thrombosis and Haemostasis",
-"title": "Thrombosis and Haemostasis"
+"iso_abbreviation": "Anaesth Crit Care Pain Med",
+"title": "Anaesthesia, critical care & pain medicine"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "29"
+},
+"authors": [
+{
+"last_name": "Dautigny",
+"fore_name": "Anne-Laure",
+"affiliations": [
+"CHU Lille, Pôle de Médecine Intensive - Réanimation, F-59000 Lille, France."
+]
+},
+{
+"last_name": "Poissy",
+"fore_name": "Julien",
+"affiliations": [
+"CHU Lille, Pôle de Médecine Intensive - Réanimation, F-59000 Lille, France; Université de Lille, Inserm U1285, CNRS, UMR 8576 - UGSF - Unité de Glycobiologie Structurale et Fonctionnelle, F-59000 Lille, France."
+]
+},
+{
+"last_name": "Pascreau",
+"fore_name": "Tiffany",
+"affiliations": [
+"Biology Department, Foch Hospital, Suresnes, France; Université Paris-Saclay, INSERM, Hémostase Inflammation Thrombose HITH U1176, 94276 Le Kremlin-Bicêtre, France."
+]
+},
+{
+"last_name": "Lheureux",
+"fore_name": "Olivier",
+"affiliations": [
+"Service de Soins Intensifs, Centre Hospitalier Universitaire Marie Curie, Université Libre de Bruxelles, 6042 Charleroi, Belgium."
+]
+},
+{
+"last_name": "Chenevier-Gobeaux",
+"fore_name": "Camille",
+"affiliations": [
+"Department of Biochemistry, Cochin Hospital, APHP-Centre Université de Paris, 75679 Paris CEDEX 14, France."
+]
+},
+{
+"last_name": "Dubucquoi",
+"fore_name": "Sylvain",
+"affiliations": [
+"Institut d'Immunologie, Pôle de Biologie Pathologie Génétique Médicale, CHU Lille, F-59000 Lille, France; U1286 - Institute for Translational Research in Inflammation (Infinite), Université de Lille, Inserm, CHU Lille, F-59000 Lille, France."
+]
+},
+{
+"last_name": "Dubar",
+"fore_name": "Victoria",
+"affiliations": [
+"CHU Lille, Pôle de Médecine Intensive - Réanimation, F-59000 Lille, France."
+]
+},
+{
+"last_name": "Zuber",
+"fore_name": "Benjamin",
+"affiliations": [
+"Intensive Care Unit, Hôpital Foch, F-92150 Suresnes, France."
+]
+},
+{
+"last_name": "Vasse",
+"fore_name": "Marc",
+"affiliations": [
+"Biology Department, Foch Hospital, Suresnes, France; Université Paris-Saclay, INSERM, Hémostase Inflammation Thrombose HITH U1176, 94276 Le Kremlin-Bicêtre, France."
+]
+},
+{
+"last_name": "Normandin",
+"fore_name": "Sylvain",
+"affiliations": [
+"CHU Lille, Pôle de Médecine Intensive - Réanimation, F-59000 Lille, France."
+]
+},
+{
+"last_name": "Prouteau",
+"fore_name": "Camille",
+"affiliations": [
+"CHU Lille, Pôle de Médecine Intensive - Réanimation, F-59000 Lille, France."
+]
+},
+{
+"last_name": "Dognon",
+"fore_name": "Nicolas",
+"affiliations": [
+"CHU Lille, Pôle de Médecine Intensive - Réanimation, F-59000 Lille, France."
+]
+},
+{
+"last_name": "Levy",
+"fore_name": "Clémentine",
+"affiliations": [
+"CHU Lille, Pôle de Médecine Intensive - Réanimation, F-59000 Lille, France."
+]
+},
+{
+"last_name": "Duburcq",
+"fore_name": "Thibault",
+"affiliations": [
+"CHU Lille, Pôle de Médecine Intensive - Réanimation, F-59000 Lille, France."
+]
+},
+{
+"last_name": "Gaudet",
+"fore_name": "Alexandre",
+"affiliations": [
+"CHU Lille, Pôle de Médecine Intensive - Réanimation, F-59000 Lille, France; Univ. Lille, CNRS, Inserm, CHU Lille, Institut Pasteur de Lille, U1019 - UMR9017 - CIIL - Centre d'Infection et d'Immunité de Lille, F-59000 Lille, France. Electronic address: alexandre.gaudet@chu-lille.fr."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "Une étude évaluant la valeur pronostique de l'endocan plasmatique chez des patients adultes hospitalisés en réanimation pour un syndrome de détresse respiratoire aiguë.",
+"fr_long": "L'endocan plasmatique a été proposé comme marqueur pronostique dans le syndrome de détresse respiratoire aiguë, bien que les données reposent souvent sur de petites cohortes. Les chercheurs ont analysé une grande cohorte multicentrique de 415 adultes admis en réanimation entre 2014 et 2022 afin de mesurer l'endocan dans les 24 heures suivant l'admission. Les résultats montrent que le taux d'endocan reflète la gravité de la maladie sans toutefois améliorer la prédiction des issues cliniques. Ces conclusions apportent un éclairage nuancé sur l'utilité réelle de ce biomarqueur en pratique médicale."
+},
+{
+"identifiers": {
+"pmid": "43253549",
+"doi": "10.1080/14796694.2026.2783541"
+},
+"title": "Hetrombopag (rafutrombopag) in patients with chemotherapy-induced thrombocytopenia: study design of the global phase III, randomized, double-blind ExCIT trial.",
+"abstract": "Chemotherapy-induced thrombocytopenia (CIT) is a common complication of cancer therapy that frequently necessitates chemotherapy modifications, including dose reduction, delay, or discontinuation. Contemporary management relies primarily on platelet transfusions or parenteral thrombopoietin receptor agonists (TPO-RAs), which may be constrained by limited global supply or clinical inconvenience. Hetrombopag (also known as rafutrombopag, which is its International Nonproprietary Name), an oral TPO-RA, stimulates platelet production to facilitate optimal chemotherapy delivery, with efficacy demonstrated in a prior randomized controlled trial. Here, we describe the rationale and design of ExCIT, a global, phase III, randomized, double-blind, placebo-controlled study evaluating the pharmacokinetics, efficacy, and safety of hetrombopag. The trial comprises a single-arm pharmacokinetic lead-in phase enrolling Western patients with CIT, followed by a randomized phase enrolling patients with solid tumors who experienced a chemotherapy treatment delay of ≥7 days due to CIT while receiving platinum- and/or gemcitabine-based regimens. The primary efficacy objective is to evaluate the proportion of treatment responders, defined as patients achieving a platelet count ≥100 × 109/L within 14 days of investigational product initiation and completing two consecutive chemotherapy cycles without thrombocytopenia-related modifications or rescue therapies.Clinical trial registration: ClinicalTrial",
+"journal": {
+"iso_abbreviation": "Future Oncol",
+"title": "Future oncology (London, England)"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "29"
+},
+"authors": [
+{
+"last_name": "Mones",
+"fore_name": "Jodi V",
+"affiliations": [
+"Hematology Service, Memorial Sloan-Kettering Cancer Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Scotté",
+"fore_name": "Florian",
+"affiliations": [
+"Supportive and Palliative Care Division, Foch Hospital, Suresnes, France."
+]
+},
+{
+"last_name": "Choi",
+"fore_name": "Philip Y-I",
+"affiliations": [
+"Haematology Department, Canberra Hospital, Canberra, Australia."
+]
+},
+{
+"last_name": "Wang",
+"fore_name": "Liwei",
+"affiliations": [
+"State Key Laboratory of Systems Medicine for Cancer, Department Medical Oncology, Renji Hospital, Shanghai Cancer Institute, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+]
+},
+{
+"last_name": "Xiong",
+"fore_name": "Junye",
+"affiliations": [
+"Department of Clinical Development, Jiangsu Hengrui Pharmaceuticals Co. Ltd, Shanghai, China."
+]
+},
+{
+"last_name": "Yu",
+"fore_name": "Brian",
+"affiliations": [
+"Department of Clinical Development, Jiangsu Hengrui Pharmaceuticals Co. Ltd, Princeton, NJ, USA."
+]
+},
+{
+"last_name": "Li",
+"fore_name": "Lu",
+"affiliations": [
+"Department of Statistics, Jiangsu Hengrui Pharmaceuticals Co. Ltd, Shanghai, China."
+]
+},
+{
+"last_name": "Chao",
+"fore_name": "Bo H",
+"affiliations": [
+"Department of Clinical Development, Jiangsu Hengrui Pharmaceuticals Co. Ltd, Princeton, NJ, USA."
+]
+},
+{
+"last_name": "Al-Samkari",
+"fore_name": "Hanny",
+"affiliations": [
+"Division of Classical Hematology, Mass General Brigham Cancer Institute, Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo",
+"onco"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "La présentation de la conception de l'essai clinique de phase III ExCIT évaluant l'hétrombopag dans la thrombocytopénie induite par la chimiothérapie.",
+"fr_long": "La thrombocytopénie induite par la chimiothérapie est une complication fréquente qui oblige souvent à modifier les doses ou à interrompre les traitements anticancéreux. Le recours habituel aux transfusions plaquettaires ou aux agonistes des récepteurs de la thrombopoïétine présente des limites logistiques et cliniques. L'hétrombopag est un agoniste oral qui stimule la production de plaquettes pour faciliter l'administration optimale de la chimiothérapie. L'article détaille le rationnel et la méthodologie de l'essai clinique mondial ExCIT."
+},
+{
+"identifiers": {
+"pmid": "43251117",
+"doi": "10.1016/j.jcin.2026.10.040"
+},
+"title": "Valve Thrombosis After Transcatheter Tricuspid Valve Replacement: The TRIPLACE Registry.",
+"abstract": "Thrombosis of transcatheter heart valves (THV) after transcatheter tricuspid valve replacement (TTVR) is a potentially serious complication with limited systematic evidence. This study aimed to determine the incidence, timing, clinical presentation, management, and predictors of THV thrombosis after TTVR. We analyzed the TRIPLACE (Global Multicenter Registry on Transcatheter TRIcuspid Valve RePLACEment; NCT06033274) Registry, a retrospective multicenter study of consecutive patients undergoing TTVR for severe tricuspid regurgitation (2016-2025). THV thrombosis was defined according to TVARC (Tricuspid Valve Academic Research Consortium) criteria. Among 461 eligible patients with TTVR, 52 (11.3%; 95% CI: 8.5%-14.5%) developed THV thrombosis at a median of 49 days (Q1-Q3: 35-344) after TTVR. Most cases, 38 of 52 (73.1%), were subclinical (minor) thrombosis detected on routine imaging. At diagnosis, 14 of 52 (26.9%) patients had mean tricuspid valve gradients ≥5 mm Hg. Antithrombotic treatment was intensified in 31 of 52 (59.6%) patients and was associated with significant gradient reduction (4.2 mm Hg [Q1-Q3: 2.9-6.1] vs 2.9 mm Hg [Q1-Q3: 2.2-3.8]; P < 0.001). Heart failure hospitalization within the previous 12 months was independently associated with THV thrombosis (adjusted OR: 3.23; 95% CI: 1.72-6.08; P < 0.001), a finding that remained consistent in competing-risk analysis accounting for death and differences in follow-up duration (adjusted subdistribution HR: 3.02; 95% CI",
+"journal": {
+"iso_abbreviation": "JACC Cardiovasc Interv",
+"title": "JACC. Cardiovascular interventions"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Echarte-Morales",
+"fore_name": "Julio",
+"affiliations": [
+"Department of Cardiology, University Hospital Álvaro Cunqueiro, Vigo, Spain; Cardiovascular Research Group, Department of Cardiology, University Hospital Álvaro Cunqueiro, Fundación Biomédica Galicia Sur, Servizo Galego de Saúde, University of Vigo, Vigo, Spain."
+]
+},
+{
+"last_name": "Scotti",
+"fore_name": "Andrea",
+"affiliations": [
+"Interventional Cardiology, Montefiore-Einstein Center for Heart and Vascular Care, Montefiore Medical Center, Albert Einstein College of Medicine, Bronx, New York, USA; Interventional Cardiology, White Plains Hospital, White Plains, New York, USA; Department of Cardiology, University Hospital of Salamanca, IBSAL, Salamanca, Spain."
+]
+},
+{
+"last_name": "Puri",
+"fore_name": "Rishi",
+"affiliations": [
+"Department of Cardiovascular Medicine, Cleveland Clinic Foundation, Cleveland, Ohio, USA."
+]
+},
+{
+"last_name": "Sturla",
+"fore_name": "Matteo",
+"affiliations": [
+"Interventional Cardiology, Montefiore-Einstein Center for Heart and Vascular Care, Montefiore Medical Center, Albert Einstein College of Medicine, Bronx, New York, USA."
+]
+},
+{
+"last_name": "Zahr",
+"fore_name": "Firas",
+"affiliations": [
+"Oregon Health and Science University, Portland, Oregon, USA."
+]
+},
+{
+"last_name": "Boone",
+"fore_name": "Robert",
+"affiliations": [
+"Centre for Heart Valve Innovation, St. Paul's Hospital, Vancouver, British Columbia, Canada."
+]
+},
+{
+"last_name": "Kodali",
+"fore_name": "Susheel",
+"affiliations": [
+"Division of Cardiology, Columbia University Medical Center, New York-Presbyterian Hospital, New York, New York, USA."
+]
+},
+{
+"last_name": "Tchétché",
+"fore_name": "Didier",
+"affiliations": [
+"Groupe Cardio-Vasculaire Interventionnel, Clinique Pasteur, Toulouse, France."
+]
+},
+{
+"last_name": "De Backer",
+"fore_name": "Ole",
+"affiliations": [
+"The Heart Center, Rigshospitalet, Copenhagen University Hospital, Copenhagen, Denmark."
+]
+},
+{
+"last_name": "Coisne",
+"fore_name": "Augustin",
+"affiliations": [
+"U1011-EGID, University of Lille, Inserm, CHU Lille, Institut Pasteur de Lille, Lille, France; Cardiovascular Research Foundation, New York, New York, USA."
+]
+},
+{
+"last_name": "Ludwig",
+"fore_name": "Sebastian",
+"affiliations": [
+"Department of Cardiology, University Heart and Vascular Center, Hamburg, Germany."
+]
+},
+{
+"last_name": "Stolz",
+"fore_name": "Lukas",
+"affiliations": [
+"Medical Clinic and Polyclinic I, Ludwig-Maximilians University Hospital of Munich, Munich, Bavaria, Germany; German Center for Cardiovascular Research (DZHK), Partner Site Munich Heart Alliance, Munich, Bavaria, Germany."
+]
+},
+{
+"last_name": "Adam",
+"fore_name": "Matti",
+"affiliations": [
+"Faculty of Medicine, Department of Cardiology, Heart Center, University of Cologne, Cologne, Germany."
+]
+},
+{
+"last_name": "De Marco",
+"fore_name": "Federico",
+"affiliations": [
+"Centro Cardiologico Monzino IRCCS, Milan, Italy."
+]
+},
+{
+"last_name": "Mangieri",
+"fore_name": "Antonio",
+"affiliations": [
+"IRCCS Humanitas Research Hospital, Milan, Italy."
+]
+},
+{
+"last_name": "Garcia",
+"fore_name": "Santiago A",
+"affiliations": [
+"The Christ Hospital, Cincinnati, Ohio, USA."
+]
+},
+{
+"last_name": "Ben Ali",
+"fore_name": "Walid",
+"affiliations": [
+"Montreal Heart Institute Research Centre, Université de Montréal, Montréal, Canada."
+]
+},
+{
+"last_name": "Mahabadi",
+"fore_name": "Amir A",
+"affiliations": [
+"Department of Cardiology and Vascular Medicine, West German Heart and Vascular Center, University Hospital Essen, University of Duisburg-Essen, Essen, Germany."
+]
+},
+{
+"last_name": "Ho",
+"fore_name": "Edwin C",
+"affiliations": [
+"Interventional Cardiology, Montefiore-Einstein Center for Heart and Vascular Care, Montefiore Medical Center, Albert Einstein College of Medicine, Bronx, New York, USA; Interventional Cardiology, White Plains Hospital, White Plains, New York, USA."
+]
+},
+{
+"last_name": "Cheung",
+"fore_name": "Anson",
+"affiliations": [
+"Centre for Heart Valve Innovation, St. Paul's Hospital, Vancouver, British Columbia, Canada."
+]
+},
+{
+"last_name": "Biroli",
+"fore_name": "Matteo",
+"affiliations": [
+"Centro Cardiologico Monzino IRCCS, Milan, Italy."
+]
+},
+{
+"last_name": "Patrascu",
+"fore_name": "Alexandru",
+"affiliations": [
+"Division of Cardiology, Toronto Heart Center, St Michael's Hospital, Toronto, Ontario, Canada."
+]
+},
+{
+"last_name": "Alnasser",
+"fore_name": "Sami",
+"affiliations": [
+"Division of Cardiology, Toronto Heart Center, St Michael's Hospital, Toronto, Ontario, Canada."
+]
+},
+{
+"last_name": "Chadderdon",
+"fore_name": "Scott",
+"affiliations": [
+"Oregon Health and Science University, Portland, Oregon, USA."
+]
+},
+{
+"last_name": "Kobari",
+"fore_name": "Yusuke",
+"affiliations": [
+"The Heart Center, Rigshospitalet, Copenhagen University Hospital, Copenhagen, Denmark."
+]
+},
+{
+"last_name": "Guddeti",
+"fore_name": "Raviteja",
+"affiliations": [
+"The Christ Hospital, Cincinnati, Ohio, USA."
+]
+},
+{
+"last_name": "Sievert",
+"fore_name": "Horst",
+"affiliations": [
+"Division of Cardiology, Cardiovascular Center Frankfurt, Frankfurt am Main, Germany."
+]
+},
+{
+"last_name": "Piayda",
+"fore_name": "Kerstin",
+"affiliations": [
+"Division of Cardiology, Cardiovascular Center Frankfurt, Frankfurt am Main, Germany."
+]
+},
+{
+"last_name": "Byrne",
+"fore_name": "Timothy",
+"affiliations": [
+"Department of Cardiothoracic Surgery and Interventional Cardiology, Arizona Heart Hospital, Phoenix, Arizona, USA."
+]
+},
+{
+"last_name": "Maisano",
+"fore_name": "Francesco",
+"affiliations": [
+"Division of Cardiology, Department of Cardiac Surgery, San Raffaele University Hospital, Milan, Italy."
+]
+},
+{
+"last_name": "Frerker",
+"fore_name": "Christian",
+"affiliations": [
+"University Heart Center, Schleswig-Holstein University, Lübeck, Germany; German Center for Cardiovascular Research (DZHK), Partner Site North, Luebeck, Germany."
+]
+},
+{
+"last_name": "Rassaf",
+"fore_name": "Tienush",
+"affiliations": [
+"Department of Cardiology and Vascular Medicine, West German Heart and Vascular Center, University Hospital Essen, University of Duisburg-Essen, Essen, Germany."
+]
+},
+{
+"last_name": "Curio",
+"fore_name": "Jonathan",
+"affiliations": [
+"Faculty of Medicine, Department of Cardiology, Heart Center, University of Cologne, Cologne, Germany; Center for Cardiovascular Medicine ABCD, Aachen-Bonn-Cologne-Düsseldorf, North Rhine-Westphalia Germany."
+]
+},
+{
+"last_name": "Dumonteil",
+"fore_name": "Nicolas",
+"affiliations": [
+"Groupe Cardio-Vasculaire Interventionnel, Clinique Pasteur, Toulouse, France."
+]
+},
+{
+"last_name": "Oliva",
+"fore_name": "Omar A",
+"affiliations": [
+"Groupe Cardio-Vasculaire Interventionnel, Clinique Pasteur, Toulouse, France."
+]
+},
+{
+"last_name": "Rudolph",
+"fore_name": "Tanja K",
+"affiliations": [
+"General and Interventional Cardiology/Angiology, Heart and Diabetes Centre, Ruhr-University, North Rhine-Westphalia, Bad Oeynhausen, Germany."
+]
+},
+{
+"last_name": "Kirchner",
+"fore_name": "Johannes",
+"affiliations": [
+"General and Interventional Cardiology/Angiology, Heart and Diabetes Centre, Ruhr-University, North Rhine-Westphalia, Bad Oeynhausen, Germany."
+]
+},
+{
+"last_name": "Rudolph",
+"fore_name": "Felix",
+"affiliations": [
+"General and Interventional Cardiology/Angiology, Heart and Diabetes Centre, Ruhr-University, North Rhine-Westphalia, Bad Oeynhausen, Germany."
+]
+},
+{
+"last_name": "Krishnaswamy",
+"fore_name": "Amar",
+"affiliations": [
+"Department of Cardiovascular Medicine, Cleveland Clinic Foundation, Cleveland, Ohio, USA."
+]
+},
+{
+"last_name": "Kapadia",
+"fore_name": "Samir R",
+"affiliations": [
+"Department of Cardiovascular Medicine, Cleveland Clinic Foundation, Cleveland, Ohio, USA."
+]
+},
+{
+"last_name": "Portillo",
+"fore_name": "Juan Del",
+"affiliations": [
+"Quebec Heart and Lung Institute, Laval University, Quebec City, Quebec, Canada."
+]
+},
+{
+"last_name": "Rodés-Cabau",
+"fore_name": "Josep",
+"affiliations": [
+"Quebec Heart and Lung Institute, Laval University, Quebec City, Quebec, Canada."
+]
+},
+{
+"last_name": "Schofer",
+"fore_name": "Niklas",
+"affiliations": [
+"Department of Cardiology, University Heart and Vascular Center, Hamburg, Germany."
+]
+},
+{
+"last_name": "Cruz-González",
+"fore_name": "Ignacio",
+"affiliations": [
+"Department of Cardiology, University Hospital of Salamanca, IBSAL, Salamanca, Spain."
+]
+},
+{
+"last_name": "Granada",
+"fore_name": "Juan F",
+"affiliations": [
+"Cardiovascular Research Foundation, New York, New York, USA."
+]
+},
+{
+"last_name": "Hausleiter",
+"fore_name": "Jörg",
+"affiliations": [
+"Medical Clinic and Polyclinic I, Ludwig-Maximilians University Hospital of Munich, Munich, Bavaria, Germany; German Center for Cardiovascular Research (DZHK), Partner Site Munich Heart Alliance, Munich, Bavaria, Germany."
+]
+},
+{
+"last_name": "Hahn",
+"fore_name": "Rebecca T",
+"affiliations": [
+"Division of Cardiology, Columbia University Medical Center, New York-Presbyterian Hospital, New York, New York, USA."
+]
+},
+{
+"last_name": "Modine",
+"fore_name": "Thomas",
+"affiliations": [
+"Department of Cardiology and Cardio-Vascular Surgery, Hôpital Cardiologique du Haut-Lévêque, Bordeaux University Hospital, Pessac, France."
+]
+},
+{
+"last_name": "Fam",
+"fore_name": "Neil",
+"affiliations": [
+"Division of Cardiology, Toronto Heart Center, St Michael's Hospital, Toronto, Ontario, Canada."
+]
+},
+{
+"last_name": "Latib",
+"fore_name": "Azeem",
+"affiliations": [
+"Interventional Cardiology, Montefiore-Einstein Center for Heart and Vascular Care, Montefiore Medical Center, Albert Einstein College of Medicine, Bronx, New York, USA; Interventional Cardiology, White Plains Hospital, White Plains, New York, USA."
+]
+},
+{
+"last_name": "Estevez-Loureiro",
+"fore_name": "Rodrigo",
+"affiliations": [
+"Department of Cardiology, University Hospital Álvaro Cunqueiro, Vigo, Spain; Cardiovascular Research Group, Department of Cardiology, University Hospital Álvaro Cunqueiro, Fundación Biomédica Galicia Sur, Servizo Galego de Saúde, University of Vigo, Vigo, Spain. Electronic address: roiestevez@hotmail.com."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "Une analyse du registre TRIPLACE étudiant la thrombose valvulaire après un remplacement transcathéter de la valve tricuspide.",
+"fr_long": "La thrombose des valves cardiaques transcathéter après un remplacement tricuspide est une complication grave documentée par peu de données systématiques. Les auteurs ont analysé le registre rétrospectif multicentrique TRIPLACE portant sur des patients traités pour insuffisance tricuspide sévère entre 2016 et 2025. Sur 461 patients éligibles, 52 ont développé une thrombose valvulaire selon les critères du consortium spécialisé. L'analyse permet de préciser l'incidence, le calendrier, la présentation clinique et les facteurs prédictifs de cette complication."
+},
+{
+"identifiers": {
+"pmid": "42644557",
+"doi": "10.33963/v.phj.114470",
+"openalex": "W7204255336"
+},
+"title": "Structured educational program for healthcare professionals improves outcomes of atrial fibrillation management: A Polish subgroup analysis of the European Society of Cardiology STEEER-AF cluster-randomized trial",
+"abstract": "BACKGROUND: The STEEER-AF trial evaluated the effect of a structured educational program onadherence to the European Society of Cardiology guidelines for atrial fibrillation. AIMS: We aimed to report the prespecified subgroup analysis of centers in Poland to evaluate regionalguideline adherence and the impact of the educational intervention. METHODS: Twelve Polish centers recruiting 300 patients with atrial fibrillation were randomized 1:1 toan educational intervention for healthcare professionals or standard practice. Co-primary outcomeswere patient-level adherence to class I and III European Society of Cardiology recommendations forstroke prevention and rhythm control at 6-9 months. RESULTS: Complete case analysis included 262 patients. Baseline oral anticoagulant prescriptionwas 96.3%. At follow-up, adherence to stroke prevention guidelines was 76.6% in the interventiongroup and 70.9% in the control group (adjusted risk ratio, 1.12; 95% confidence interval, 0.99-1.27). For rhythm control, guideline adherence reached 53.1% in the intervention group compared with26.9% in the control group (adjusted risk ratio 1.75; 95% confidence interval, 1.16-2.64). Educationalengagement was robust, with learners spending a median of 11.5 hours on the platform. CONCLUSIONS: Following structured professional education, absolute adherence to rhythm controlrecommendations was substantially higher in the Polish cohort. A near-optimal baseline oral anticoagulantprescription rate limited the cap",
+"journal": {
+"iso_abbreviation": "Kardiologia Polska",
+"title": "Kardiologia Polska"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "29"
+},
+"authors": [
+{
+"last_name": "Gmiński",
+"fore_name": "Wiktor K",
+"affiliations": [
+"Clinical Department of Cardiology, The Ludwik Rydygier Provincial Polyclinical Hospital, Toruń, Poland. dr.wiktor.gminski.cardio@gmail.com"
+]
+},
+{
+"last_name": "Balsam",
+"fore_name": "Paweł",
+"affiliations": [
+"1st Department of Cardiology, Medical University of Warsaw, Warszawa, Poland"
+]
+},
+{
+"last_name": "Blicharz",
+"fore_name": "J.",
+"affiliations": [
+"Department of Cardiology, St. Luke Provincial Hospital, Tarnów, Poland"
+]
+},
+{
+"last_name": "Buchta",
+"fore_name": "Piotr",
+"affiliations": [
+"3rd Department of Cardiology, School of Medical Sciences in Zabrze, Silesian Center for Heart Diseases, Medical University of Silesia, Katowice, Poland"
+]
+},
+{
+"last_name": "Czerski",
+"fore_name": "Tomasz",
+"affiliations": [
+"Internal Medicine and Cardiology, Hospital Wegrow, Węgrów, Poland"
+]
+},
+{
+"last_name": "Gajda",
+"fore_name": "Robert",
+"affiliations": [
+"Gajda-Med District Hospital, Pułtusk, Poland",
+"Modern Medical Technologies Center, Toruń, Poland"
+]
+},
+{
+"last_name": "Gorlo",
+"fore_name": "Adam",
+"affiliations": [
+"CardioVita Medical Centre, Suwałki, Poland"
+]
+},
+{
+"last_name": "Lica-Górzyńska",
+"fore_name": "Monika",
+"affiliations": [
+"Department of Cardiology, District Hospital, Chojnice, Poland"
+]
+},
+{
+"last_name": "Kostkiewicz",
+"fore_name": "Marcin",
+"affiliations": [
+"Cardiology Department, Medical Care Center, Jarosław, Poland"
+]
+},
+{
+"last_name": "Kucejko",
+"fore_name": "Wojciech",
+"affiliations": [
+"Department of Lung Diseases and Tuberculosis, Medical University of Bialystok, Białystok, Poland"
+]
+},
+{
+"last_name": "Pączek",
+"fore_name": "Piotr",
+"affiliations": [
+"Department of Cardiology, Public Clinical Hospital, Sosnowiec, Poland"
+]
+},
+{
+"last_name": "Skonieczny",
+"fore_name": "Grzegorz Krzysztof",
+"affiliations": [
+"Clinical Department of Cardiology, The Ludwik Rydygier Provincial Polyclinical Hospital, Toruń, Poland"
+]
+},
+{
+"last_name": "Skrzyński",
+"fore_name": "Andrzej",
+"affiliations": [
+"Independent Public Healthcare Centre Lukow, Łuków, Poland"
+]
+},
+{
+"last_name": "Sobieszek",
+"fore_name": "Grzegorz",
+"affiliations": [
+"Department of Cardiology, 1st Military Clinical Hospital, John Paul II Catholic University of Lublin, Lublin, Poland"
+]
+},
+{
+"last_name": "Tubek",
+"fore_name": "Stanisław",
+"affiliations": [
+"Clinical Department of Cardiology, Jan Mikulicz-Radecki University Hospital, Wrocław, Poland",
+"Institute of Heart Diseases, Faculty of Medicine, Wroclaw Medical University, Wrocław, Poland"
+]
+},
+{
+"last_name": "Wilk-Manowiec",
+"fore_name": "Hanna",
+"affiliations": [
+"Independent Public Health Care Facility, Siedlce, Poland"
+]
+},
+{
+"last_name": "Bunting",
+"fore_name": "Karina V",
+"affiliations": [
+"Cardiology Department, University Hospitals Birmingham National Health Service Foundation Trust, Birmingham, United Kingdom",
+"Department of Cardiovascular Science, University of Birmingham, Birmingham, United Kingdom",
+"NIHR Birmingham Biomedical Research Centre, University Hospitals Birmingham NHS Foundation Trust, Birmingham, United Kingdom"
+]
+},
+{
+"last_name": "Mehta",
+"fore_name": "Samir P.",
+"affiliations": [
+"Birmingham Clinical Trials Unit, Institute of Applied Health Research, Birmingham, United Kingdom"
+]
+},
+{
+"last_name": "Gelder",
+"fore_name": "Isabelle C. Van",
+"affiliations": [
+"Department of Cardiology, University of Groningen, University Medical Centre Groningen, Groningen, The Netherlands"
+]
+},
+{
+"last_name": "Boriani",
+"fore_name": "Giuseppe",
+"affiliations": [
+"Division of Cardiology, Department of Biomedical, Metabolic and Neural Sciences, Policlinico di Modena, University of Modena and Reggio Emilia, Modena, Italy"
+]
+},
+{
+"last_name": "Bovéda",
+"fore_name": "Serge",
+"affiliations": [
+"Heart Rhythm Management Department, Cardiology, Clinique Pasteur, Toulouse, France",
+"Vrije Universiteit Brussels, Brussels, Belgium"
+]
+},
+{
+"last_name": "Guasch",
+"fore_name": "Eduard",
+"affiliations": [
+"Cardiovascular Institute, Hospital Clínic, Universitat de Barcelona, Barcelona, Spain",
+"Centro de Investigación Médica en Red - Enfermedades Cardiovasculares, Madrid, Spain",
+"Institut d'Investigacions Biomèdiques August Pi i Sunyer, Barcelona, Spain"
+]
+},
+{
+"last_name": "Mont",
+"fore_name": "Lluís",
+"affiliations": [
+"Arrhythmias Section, Cardiovascular Clinical Institute, Hospital Clínic, Universitat de Barcelona, Barcelona, Spain",
+"Centro de Investigación Médica en Red - Enfermedades Cardiovasculares, Madrid, Spain",
+"Institut d'Investigacions Biomèdiques August Pi i Sunyer, Barcelona, Spain"
+]
+},
+{
+"last_name": "Rajappan",
+"fore_name": "Kim",
+"affiliations": [
+"Cardiology Department, Oxford University Hospitals National Health Service Foundation Trust, Oxford, United Kingdom"
+]
+},
+{
+"last_name": "Sommer",
+"fore_name": "Phillipp",
+"affiliations": [
+"Department of Electrophysiology, Heart- and Diabetescenter NRW, Ruhr University Bochum, Bad Oeynhausen, Germany"
+]
+},
+{
+"last_name": "Kotecha",
+"fore_name": "Dipak",
+"affiliations": [
+"Cardiology Department, University Hospitals Birmingham National Health Service Foundation Trust, Birmingham, United Kingdom",
+"Department of Cardiovascular Science, University of Birmingham, Birmingham, United Kingdom",
+"NIHR Birmingham Biomedical Research Centre, University Hospitals Birmingham NHS Foundation Trust, Birmingham, United Kingdom"
+]
+},
+{
+"last_name": "Sterlinski",
+"fore_name": "Maciej M.",
+"affiliations": [
+"1st Department of Arrhythmia, National Institute of Cardiology, Warszawa, Poland"
+]
+},
+{
+"last_name": "Investigators",
+"fore_name": "On behalf of the STEEER-AF",
+"affiliations": []
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-30",
+"sources": [
+"OpenAlex"
+],
+"fr": "Une analyse de sous-groupe polonais de l'essai STEEER-AF évaluant l'impact d'un programme éducatif sur la prise en charge de la fibrillation auriculaire.",
+"fr_long": "L'essai STEEER-AF a examiné l'effet d'un programme éducatif sur le respect des recommandations de la Société européenne de cardiologie concernant la fibrillation auriculaire. L'objectif était de rapporter l'analyse d'un sous-groupe spécifique impliquant des centres de soins en Pologne. Douze centres ont recruté 300 patients randomisés pour recevoir soit une intervention éducative, soit une pratique standard. L'évaluation principale porte sur l'adhésion aux recommandations pour la prévention des accidents vasculaires cérébraux et le contrôle du rythme."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1016/j.polymertesting.2026.109494",
+"openalex": "W7254865224"
+},
+"title": "Mechanical anisotropy of SLA and FDM-printed polymer specimens",
+"abstract": "Additive manufacturing has transformed engineering production by enabling complex geometries and rapid prototyping. Despite these advances, a persistent limitation is the inherently anisotropic nature of printed components: a finished part's mechanical properties vary with the direction of applied loads. This study describes the fabrication process and provides morphological and mechanical characterizations of standardized dog-bone-shaped objects. This study uses fused deposition modeling (FDM) and stereolithography (SLA) as fabrication technologies. This study compares a photopolymer resin part fabricated by SLA with a thermoplastic PETG copolymer part fabricated by FDM. We characterize the morphology and tensile strength of directionally fabricated samples and compare the results between the two fabrication technologies. Key findings indicate that FDM-PETG exhibits strong anisotropy: the maximum tensile stress at 90° is about 50% lower than at 0°, the elastic modulus varies with orientation (fitted E 11 =1.84 GPa, E 22 =1.43 GPa, G 12 =0.51 GPa, ν 12 =0.42), and Poisson's ratio is non-monotonic with a peak near 30°. The SLA resin shows near-isotropic behavior within the scatter of the data (variation of 3%), consistent with covalent interlayer bonding. These conclusions apply to the two material–printer combinations studied. This anisotropy arises because the layer-by-layer, raster-based deposition process produces a material that behaves like an orthotropic laminate rather",
+"journal": {
+"iso_abbreviation": "Polymer Testing",
+"title": "Polymer Testing"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Popineau",
+"fore_name": "Victor",
+"affiliations": [
+"CNRS, IRDL, Univ. Brest, CS93837, 6 avenue Le Gorgeu, 29238 Brest Cedex 3, France"
+]
+},
+{
+"last_name": "Fronteau",
+"fore_name": "L.",
+"affiliations": [
+"CNRS, IRDL, Univ. Brest, CS93837, 6 avenue Le Gorgeu, 29238 Brest Cedex 3, France"
+]
+},
+{
+"last_name": "Stamoulis",
+"fore_name": "G.",
+"affiliations": [
+"CNRS, IRDL, Univ. Brest, CS93837, 6 avenue Le Gorgeu, 29238 Brest Cedex 3, France"
+]
+},
+{
+"last_name": "Ville",
+"fore_name": "J.",
+"affiliations": [
+"CNRS, IRDL, Univ. Brest, CS93837, 6 avenue Le Gorgeu, 29238 Brest Cedex 3, France"
+]
+},
+{
+"last_name": "Brosseau",
+"fore_name": "Christian",
+"affiliations": [
+"CNRS, Lab-STICC, Univ. Brest, CS93837, 6 avenue Le Gorgeu, 29238 Brest Cedex 3, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"hemo"
+],
+"got": "2026-12-30",
+"sources": [
+"OpenAlex"
+],
+"fr": "Une comparaison des propriétés mécaniques et morphologiques de spécimens polymères fabriqués par stéréolithographie et dépôt de fil fondu.",
+"fr_long": "La fabrication additive permet de produire des géométries complexes, mais souffre d'une anisotropie mécanique inhérente où les propriétés varient selon la direction des charges. Cette recherche décrit le processus de fabrication et la caractérisation d'objets standardisés en forme d'os de chien. Les auteurs comparent une résine photopolymère obtenue par stéréolithographie à un copolymère thermoplastique fabriqué par dépôt de fil fondu. L'étude analyse en détail les aspects morphologiques et mécaniques de ces technologies d'impression."
+},
+{
+"identifiers": {
+"pmid": "43251564",
+"doi": "10.1093/jnci/djag510"
+},
+"title": "Plasma proteome and pancreatic ductal adenocarcinoma risk: a mendelian randomization and observational analysis.",
+"abstract": "Blood proteomic biomarkers may provide etiologic insights into pancreatic ductal adenocarcinoma (PDAC). We investigated associations between genetically predicted plasma proteins and PDAC risk using Mendelian randomization (MR) and examined identified proteins with incident PDAC using proteomics data from two prospective cohorts. We used cis-acting protein quantitative trait loci (pQTLs, P<5 × 10-8) as instrumental variables for 1985 plasma proteins from UK Biobank (UKB, n=34,557) and 1725 proteins (1789 aptamers) from deCODE (n=35,559) and applied to PDAC summary statistics from PanScan1-3/PanC4 and FinnGen genome-wide association meta-analyses (10,463 cases/387,576 controls of European ancestry). Top MR-identified proteins were further confirmed using Cox proportional hazard models within UKB (n=50,068, 122 PDAC cases) and Atherosclerosis Risk in Communities Study (ARIC) (n=9476, 88 PDAC cases). MR identified 36 genetucally predicted proteins associated with PDAC after Bonferroni correction (P  UKB<2.5 × 10-5; P  deCODE<2.8 × 10-5), of which 15 were cross-validated. Ten proteins were previously identified (BGAT, CTRB1, REG1A, FUT3, AMY2A, AMY2B, GRP, IDUA, LGR4, and KRT18), while 26 (e.g., LEFTY2, MST1, and ITIH3) were newly identified (OR = 0.26-2.18). Plasma BGAT and ITIH3 levels were nominally associated with incident PDAC in UKB-ARIC meta-analysis (HR = 1.20 and 1.17, P<0.05), but these associations did not remain significant after false discovery rate correction. Multi",
+"journal": {
+"iso_abbreviation": "J Natl Cancer Inst",
+"title": "Journal of the National Cancer Institute"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Zhang",
+"fore_name": "Ting",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Godbole",
+"fore_name": "Devika",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA.",
+"Cancer Genomics Research Laboratory, Frederick National Laboratory for Cancer Research, Leidos Biomedical Research Inc, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Wang",
+"fore_name": "Ziqiao",
+"affiliations": [
+"Department of Genome Sciences, University of Virginia, Charlottesville, VA, USA.",
+"UVA Comprehensive Cancer Center, Charlottesville, Virginia, USA."
+]
+},
+{
+"last_name": "Wang",
+"fore_name": "Xiaoyu",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA.",
+"Cancer Genomics Research Laboratory, Frederick National Laboratory for Cancer Research, Leidos Biomedical Research Inc, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Dutta",
+"fore_name": "Diptavo",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Liu",
+"fore_name": "Jia",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA.",
+"Cancer Genomics Research Laboratory, Frederick National Laboratory for Cancer Research, Leidos Biomedical Research Inc, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Mohindroo",
+"fore_name": "Chirayu",
+"affiliations": [
+"National Cancer Institute, Bethesda, MD, USA."
+]
+},
+{
+"last_name": "Katta",
+"fore_name": "Shilpa",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA.",
+"Cancer Genomics Research Laboratory, Frederick National Laboratory for Cancer Research, Leidos Biomedical Research Inc, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Li",
+"fore_name": "Shengchao A",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA.",
+"Cancer Genomics Research Laboratory, Frederick National Laboratory for Cancer Research, Leidos Biomedical Research Inc, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Wang",
+"fore_name": "Jiahui",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA.",
+"Cancer Genomics Research Laboratory, Frederick National Laboratory for Cancer Research, Leidos Biomedical Research Inc, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Antwi",
+"fore_name": "Samuel O",
+"affiliations": [
+"Division of Epidemiology, Department of Quantitative Health Sciences, Mayo Clinic, Jacksonville, FL, USA."
+]
+},
+{
+"last_name": "Arslan",
+"fore_name": "Alan A",
+"affiliations": [
+"Departments of Obstetrics and Gynecology and Population Health, NYU Grossman School of Medicine, NYU Perlmutter Comprehensive Cancer Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Beane Freeman",
+"fore_name": "Laura E",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Bracci",
+"fore_name": "Paige M",
+"affiliations": [
+"Department of Epidemiology and Biostatistics, University of California, San Francisco, San Francisco, CA, USA."
+]
+},
+{
+"last_name": "Canzian",
+"fore_name": "Federico",
+"affiliations": [
+"Genomic Epidemiology Group, German Cancer Research Center (DKFZ), Heidelberg, Germany."
+]
+},
+{
+"last_name": "Du",
+"fore_name": "Mengmeng",
+"affiliations": [
+"Department of Epidemiology and Biostatistics, Memorial Sloan Kettering Cancer Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Gallinger",
+"fore_name": "Steven",
+"affiliations": [
+"Lunenfeld-Tanenbaum Research Institute, Sinai Health System and University of Toronto, Toronto, Ontario, Canada."
+]
+},
+{
+"last_name": "Goodman",
+"fore_name": "Phyllis J",
+"affiliations": [
+"SWOG Statistical Center, Fred Hutchinson Cancer Center, Seattle, WA, USA."
+]
+},
+{
+"last_name": "Kooperberg",
+"fore_name": "Charles",
+"affiliations": [
+"Division of Public Health Sciences, Fred Hutchinson Cancer Center, Seattle, WA, USA."
+]
+},
+{
+"last_name": "Le Marchand",
+"fore_name": "Loic",
+"affiliations": [
+"Cancer Epidemiology Program, University of Hawaii Cancer Center, Honolulu, HI, USA."
+]
+},
+{
+"last_name": "Neale",
+"fore_name": "Rachel E",
+"affiliations": [
+"Population Health Program, QIMR Berghofer, Brisbane, Queensland, Australia.",
+"School of Public Health, University of Queensland, Brisbane, Queensland, Australia."
+]
+},
+{
+"last_name": "Patel",
+"fore_name": "Alpa V",
+"affiliations": [
+"Department of Population Science, American Cancer Society, Atlanta, GA, USA."
+]
+},
+{
+"last_name": "Perdomo",
+"fore_name": "Sandra",
+"affiliations": [
+"Genomic Epidemiology Branch, International Agency for Research on Cancer, Lyon, France."
+]
+},
+{
+"last_name": "Shu",
+"fore_name": "Xiao-Ou",
+"affiliations": [
+"Division of Epidemiology, Department of Medicine, Vanderbilt Epidemiology Center, Vanderbilt-Ingram Cancer Center, Vanderbilt University School of Medicine, Nashville, TN, USA."
+]
+},
+{
+"last_name": "Visvanathan",
+"fore_name": "Kala",
+"affiliations": [
+"Department of Epidemiology, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, USA.",
+"Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins, Baltimore, MD, USA."
+]
+},
+{
+"last_name": "Van Den Eeden",
+"fore_name": "Stephen K",
+"affiliations": [
+"Division of Research, Kaiser Permanente Northern California, Pleasanton, CA, USA."
+]
+},
+{
+"last_name": "Zheng",
+"fore_name": "Wei",
+"affiliations": [
+"Division of Epidemiology, Department of Medicine, Vanderbilt Epidemiology Center, Vanderbilt-Ingram Cancer Center, Vanderbilt University School of Medicine, Nashville, TN, USA."
+]
+},
+{
+"last_name": "Albanes",
+"fore_name": "Demetrius",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Andreotti",
+"fore_name": "Gabriella",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Bamlet",
+"fore_name": "William R",
+"affiliations": [
+"Department of Quantitative Health Sciences, Mayo Clinic, Rochester, MN, USA."
+]
+},
+{
+"last_name": "Brennan",
+"fore_name": "Paul",
+"affiliations": [
+"Genomic Epidemiology Branch, International Agency for Research on Cancer, Lyon, France."
+]
+},
+{
+"last_name": "Burk",
+"fore_name": "Vernon A",
+"affiliations": [
+"Department of Epidemiology, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, USA."
+]
+},
+{
+"last_name": "Chanock",
+"fore_name": "Stephen J",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Chatterjee",
+"fore_name": "Nilanjan",
+"affiliations": [
+"Department of Biostatistics, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, USA."
+]
+},
+{
+"last_name": "Chen",
+"fore_name": "Yu",
+"affiliations": [
+"Department of Population Health, NYU Grossman School of Medicine, NYU Perlmutter Comprehensive Cancer Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Darst",
+"fore_name": "Burcu",
+"affiliations": [
+"Division of Public Health Sciences, Fred Hutchinson Cancer Center, Seattle, WA, USA."
+]
+},
+{
+"last_name": "Ferrari",
+"fore_name": "Pietro",
+"affiliations": [
+"Nutrition and Metabolism Branch, International Agency for Research on Cancer, World Health Organization, Lyon, France."
+]
+},
+{
+"last_name": "Goggins",
+"fore_name": "Michael",
+"affiliations": [
+"Department of Pathology, Sol Goldman Pancreatic Cancer Research Center, Johns Hopkins School of Medicine, Baltimore, MD, USA."
+]
+},
+{
+"last_name": "Guevara",
+"fore_name": "Marcela",
+"affiliations": [
+"CIBER Epidemiology and Public Health, Spain.",
+"Instituto de Salud Pública y Laboral de Navarra, 31003 Pamplona, Spain.",
+"Navarra Institute for Health Research (IdiSNA), 31008 Pamplona, Spain."
+]
+},
+{
+"last_name": "Haiman",
+"fore_name": "Christopher",
+"affiliations": [
+"Department of Preventive Medicine, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA."
+]
+},
+{
+"last_name": "Hassan",
+"fore_name": "Manal",
+"affiliations": [
+"Department of Gastrointestinal Medical Oncology, University of Texas MD Anderson Cancer Center, Houston, TX, USA."
+]
+},
+{
+"last_name": "Hung",
+"fore_name": "Rayjean J",
+"affiliations": [
+"Lunenfeld-Tanenbaum Research Institute, Sinai Health System and University of Toronto, Toronto, Ontario, Canada."
+]
+},
+{
+"last_name": "Jones",
+"fore_name": "Miranda R",
+"affiliations": [
+"Department of Epidemiology, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, USA."
+]
+},
+{
+"last_name": "Kraft",
+"fore_name": "Peter",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Kurtz",
+"fore_name": "Robert C",
+"affiliations": [
+"Gastroenterology, Hepatology, and Nutrition Service, Memorial Sloan Kettering Cancer Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Lee",
+"fore_name": "I-Min",
+"affiliations": [
+"Department of Epidemiology, Harvard T.H. Chan School of Public Health, Boston, MA, USA.",
+"Division of Preventive Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+]
+},
+{
+"last_name": "Malats",
+"fore_name": "Núria",
+"affiliations": [
+"Genetic and Molecular Epidemiology Group, Spanish National Cancer Research Center (CNIO), Madrid, Spain.",
+"Centro de Investigación Biomédica en Red de Cáncer (CIBERONC), Madrid, Spain."
+]
+},
+{
+"last_name": "Masala",
+"fore_name": "Giovanna",
+"affiliations": [
+"Clinical Epidemiology Unit, Institute for cancer research, prevention and clinical network (ISPRO) Florence, Italy."
+]
+},
+{
+"last_name": "Milne",
+"fore_name": "Roger L",
+"affiliations": [
+"Cancer Epidemiology Division, Cancer Council Victoria, East Melbourne, Victoria, Australia.",
+"Centre for Epidemiology and Biostatistics, Melbourne School of Population and Global Health, The University of Melbourne, Victoria, Australia.",
+"Precision Medicine, School of Clinical Sciences at Monash Health, Monash University, Clayton, Victoria, Australia."
+]
+},
+{
+"last_name": "Moore",
+"fore_name": "Steven C",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Ng",
+"fore_name": "Kimmie",
+"affiliations": [
+"Department of Medical Oncology, Dana-Farber Cancer Institute, Boston, MA, USA."
+]
+},
+{
+"last_name": "Oberg",
+"fore_name": "Ann L",
+"affiliations": [
+"Department of Quantitative Health Sciences, Mayo Clinic, Rochester, MN, USA."
+]
+},
+{
+"last_name": "Orlow",
+"fore_name": "Irene",
+"affiliations": [
+"Department of Epidemiology and Biostatistics, Memorial Sloan Kettering Cancer Center, New York, NY, USA."
+]
+},
+{
+"last_name": "Peters",
+"fore_name": "Ulrike",
+"affiliations": [
+"Division of Public Health Sciences, Fred Hutchinson Cancer Center, Seattle, WA, USA."
+]
+},
+{
+"last_name": "Porta",
+"fore_name": "Miquel",
+"affiliations": [
+"Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública (CIBERESP), Barcelona, Spain.",
+"Hospital del Mar Institute of Medical Research (IMIM), Universitat Pompeu Fabra, Barcelona, Spain."
+]
+},
+{
+"last_name": "Rabe",
+"fore_name": "Kari G",
+"affiliations": [
+"Department of Quantitative Health Sciences, Mayo Clinic, Rochester, MN, USA."
+]
+},
+{
+"last_name": "Rothman",
+"fore_name": "Nathaniel",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Sánchez",
+"fore_name": "Maria-José",
+"affiliations": [
+"Granada Cancer Registry, Escuela Andaluza de Salud Pública (EASP), Granada, Spain.",
+"Epidemiology and Prevention on Cancer Research Group, Instituto de Investigación Biosanitaria ibs. GRANADA, Granada, Spain.",
+"CIBERESP Group on Cancer Epidemiology and Preventionm, CIBERESP, Madrid, Spain."
+]
+},
+{
+"last_name": "Sesso",
+"fore_name": "Howard D",
+"affiliations": [
+"Department of Epidemiology, Harvard T.H. Chan School of Public Health, Boston, MA, USA.",
+"Division of Preventive Medicine, Brigham and Women's Hospital, Boston, MA, USA."
+]
+},
+{
+"last_name": "Silverman",
+"fore_name": "Debra T",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Um",
+"fore_name": "Caroline Y",
+"affiliations": [
+"Department of Population Science, American Cancer Society, Atlanta, GA, USA."
+]
+},
+{
+"last_name": "Wactawski-Wende",
+"fore_name": "Jean",
+"affiliations": [
+"Department of Epidemiology and Environmental Health, University at Buffalo, Buffalo, New York, USA."
+]
+},
+{
+"last_name": "Yarmolinsky",
+"fore_name": "James",
+"affiliations": [
+"Department of Epidemiology and Biostatistics, School of Public Health, Imperial College London, London, UK."
+]
+},
+{
+"last_name": "Yu",
+"fore_name": "Herbert",
+"affiliations": [
+"Cancer Epidemiology Program, University of Hawaii Cancer Center, Honolulu, HI, USA."
+]
+},
+{
+"last_name": "Yuan",
+"fore_name": "Chen",
+"affiliations": [
+"Department of Computational Biomedicine, Cedars-Sinai Medical Center, Los Angeles, CA, USA.",
+"Samuel Oschin Comprehensive Cancer Institute, Cedars-Sinai Medical Center, Los Angeles, CA, USA."
+]
+},
+{
+"last_name": "Zhong",
+"fore_name": "Jun",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Wolpin",
+"fore_name": "Brian M",
+"affiliations": [
+"Department of Medical Oncology, Dana-Farber Cancer Institute, Boston, MA, USA."
+]
+},
+{
+"last_name": "Risch",
+"fore_name": "Harvey A",
+"affiliations": [
+"Department of Chronic Disease Epidemiology, Yale School of Public Health, New Haven, CT, USA."
+]
+},
+{
+"last_name": "Amundadottir",
+"fore_name": "Laufey T",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Klein",
+"fore_name": "Alison P",
+"affiliations": [
+"Department of Epidemiology, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, USA.",
+"Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins, Baltimore, MD, USA.",
+"Department of Pathology, Sol Goldman Pancreatic Cancer Research Center, Johns Hopkins School of Medicine, Baltimore, MD, USA."
+]
+},
+{
+"last_name": "Yu",
+"fore_name": "Kai",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Platz",
+"fore_name": "Elizabeth A",
+"affiliations": [
+"Department of Epidemiology, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, USA.",
+"Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins, Baltimore, MD, USA.",
+"Department of Oncology, Johns Hopkins University School of Medicine, Baltimore, MD, USA."
+]
+},
+{
+"last_name": "Zhang",
+"fore_name": "Haoyu",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+},
+{
+"last_name": "Stolzenberg-Solomon",
+"fore_name": "Rachael Z",
+"affiliations": [
+"Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"athero"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed",
+"OpenAlex"
+],
+"fr": "Une analyse par mendélisme de la cohorte et observationnelle étudiant le lien entre le protéome plasmatique et le risque d'adénocarcinome ductal pancréatique.",
+"fr_long": "Les biomarqueurs protéomiques sanguins peuvent fournir des indices étiologiques importants sur l'adénocarcinome ductal pancréatique. Les chercheurs ont examiné les associations entre des protéines plasmatiques génétiquement prédites et le risque tumoral en combinant le mendélisme de la cohorte et des données de cohortes prospectives. Des loci quantitatifs d'expression protéique en cis ont servi de variables instrumentales pour près de 2000 protéines issues de banques biologiques majeures. Ces données ont ensuite été croisées avec des méta-analyses pangénomiques pour évaluer les cas de la maladie."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.58625/jfng-3480",
+"openalex": "W7254892450"
+},
+"title": "Evaluation of Mediterranean Diet Adherence Among Medical Students",
+"abstract": "Objective: The Mediterranean diet reduces chronic disease risks. This study evaluates adherence to this diet among first- and fourth-year students at Aydin Adnan Menderes University Faculty of Medicine, examining the influence of medical education and regional backgrounds. Material and Method: A cross-sectional study was conducted during the 2023-2024 academic year involving first and fourth grades of medical students. Data were collected through face-to-face interview method using a 20-question survey and the Mediterranean Diet Quality Scale (KIDMED). Additionally, several questions were included to assess healthy lifestyle habits. Results: 295 of 533 students participated in the study. In total of 295 students, 44.7% were in the first grade (n=132), and 55.3% were in the fourth grade (n=163). 56.5% of the students were female (n=166) and 43.5% were male (n=128). Examining KIDMED adherence groups, it was found that 47% of the students had low adherence, 48.1% had medium adherence, and 4.9% had high adherence. A significant difference was found between KIDMED adherence groups in terms of gender (p<0.05) and region of residence (p<0.05). However, no significant correlations were found in terms of grade level, smoking, alcohol use, housing type, income level, and sports activity (p>0.05). Conclusion: A four-year medical education did not significantly improve adherence to the Mediterranean diet. Students from the Aegean and Mediterranean geographic regions demonstrated higher a",
+"journal": {
+"iso_abbreviation": "Toros University Journal of Food Nutrition and Gastronomy",
+"title": "Toros University Journal of Food Nutrition and Gastronomy"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "TAGHIYEVA",
+"fore_name": "Fatima",
+"affiliations": [
+"Aydin Adnan Menderes University, Faculty of Medicine, Aydin, Turkiye"
+]
+},
+{
+"last_name": "AKTAN",
+"fore_name": "Ecem",
+"affiliations": [
+"Aydin Adnan Menderes University, Faculty of Medicine, Aydin, Turkiye"
+]
+},
+{
+"last_name": "Ömürlü",
+"fore_name": "İmran Kurt",
+"affiliations": [
+"Aydin Adnan Menderes University, Department of Biostatistics, Faculty of Medicine, Aydin, Turkiye"
+]
+},
+{
+"last_name": "AKBABA",
+"fore_name": "Melodi",
+"affiliations": [
+"Nantes University, Faculty of Science and Technology, Nantes, France"
+]
+},
+{
+"last_name": "Demirci",
+"fore_name": "Buket",
+"affiliations": [
+"Aydin Adnan Menderes University, Department of Medical Pharmacology, Faculty of Medicine, Aydin, Turkiye"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"athero"
+],
+"got": "2026-12-30",
+"sources": [
+"OpenAlex"
+],
+"fr": "Évaluation de l'observance du régime méditerranéen chez les étudiants en médecine à Aydin.",
+"fr_long": "Le régime méditerranéen réduit les risques de maladies chroniques. L'évaluation de l'adhésion à ce régime a été menée auprès de 295 étudiants en première et quatrième années de médecine à l'université Aydin Adnan Menderes. Les données ont été recueillies à l'aide d'un entretien et de l'échelle KIDMED pour mesurer la qualité de l'alimentation. L'objectif était de comprendre l'influence de la formation médicale et des origines régionales sur ces habitudes de vie."
+},
+{
+"identifiers": {
+"pmid": "43254676",
+"doi": "10.1016/j.dld.2026.12.010"
+},
+"title": "Risk stratification in metastatic colorectal cancer: identifying the patients at high risk of early progression and mortality.",
+"abstract": "Metastatic colorectal cancer (mCRC) is among the most prevalent metastatic tumors, and its natural history is highly heterogenous between patients. Some patients experience early progression under first line chemotherapy, while others achieve durable responses that allow treatment de-escalation and correlate with prolonged survival. The factors associated with a high risk of early progression include both clinical risk factors (poor performance status, high tumor burden, peritoneal, bone and brain metastases, right-sided tumors) and molecular predictors (alterations in RAS/BRAF, SMAD4, TP53 and FBXW7, among others). Numerous transcriptomic biomarkers associated with poor prognosis in mCRC have been reported, however few of them have been extensively replicated in independent datasets, except for Consensus Molecular Subtypes (CMS). Immunological scores and proteomics are other promising approaches for risk stratification. To date, except for specific mutations that offer access to targeted therapies (such as BRAF V600E, KRAS G12C and HER2 amplification) or immunotherapy (microsatellite instable tumors, POLE mutation) there is no prospective evidence from randomized trial supporting the use of biological predictors (such as the mutational pattern, or transcriptomic scores) to individualize the intensity of systemic treatment in mCRC. This remains an area of active research.",
+"journal": {
+"iso_abbreviation": "Dig Liver Dis",
+"title": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "29"
+},
+"authors": [
+{
+"last_name": "Rémond",
+"fore_name": "Maxime",
+"affiliations": [
+"Department of Gastroenterology, Hôpital Saint Louis, Assistance Publique-Hôpitaux de Paris, Paris, France; Université Paris Cité, Inserm U1342, Institut de Recherche Saint-Louis, Paris, France. Electronic address: Maxime.remond@aphp.fr."
+]
+},
+{
+"last_name": "Gallois",
+"fore_name": "Claire",
+"affiliations": [
+"Centre de Recherche des Cordeliers, Inserm U1138, Sorbonne Université, Université Paris Cité. Personalized Medicine, Pharmacogenomics and Therapeutic Optimization. Equipe Labellisée Ligue Contre le Cancer, Paris, France; Institut du Cancer Paris CARPEM, AP-HP, Department of Gastroenterology and Digestive Oncology, Hôpital Européen Georges Pompidou, Paris, France."
+]
+},
+{
+"last_name": "Le Bourhis",
+"fore_name": "Lionel",
+"affiliations": [
+"Université Paris Cité, Inserm U1342, Institut de Recherche Saint-Louis, Paris, France."
+]
+},
+{
+"last_name": "Becht",
+"fore_name": "Etienne",
+"affiliations": [
+"Université Paris Cité, Centre de Recherche sur l'Inflammation (CRI), INSERM, U1149, CNRS ERL 8252, Clichy, France."
+]
+},
+{
+"last_name": "Laurent-Puig",
+"fore_name": "Pierre",
+"affiliations": [
+"Centre de Recherche des Cordeliers, Inserm U1138, Sorbonne Université, Université Paris Cité. Personalized Medicine, Pharmacogenomics and Therapeutic Optimization. Equipe Labellisée Ligue Contre le Cancer, Paris, France; Institut du Cancer Paris CARPEM, AP-HP, Department of Genetics and Molecular Medicine, Hôpital Européen Georges Pompidou, Paris, France."
+]
+},
+{
+"last_name": "Aparicio",
+"fore_name": "Thomas",
+"affiliations": [
+"Department of Gastroenterology, Hôpital Saint Louis, Assistance Publique-Hôpitaux de Paris, Paris, France; Université Paris Cité, Inserm U1342, Institut de Recherche Saint-Louis, Paris, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "Stratification du risque de progression précoce et de mortalité dans le cancer colorectal métastatique.",
+"fr_long": "Le cancer colorectal métastatique présente une évolution très hétérogène selon les patients. Certains subissent une progression rapide sous chimiothérapie de première ligne, tandis que d'autres obtiennent des réponses durables. Les facteurs associés à un risque élevé incluent des éléments cliniques et des altérations moléculaires spécifiques. Ces marqueurs aident à identifier les patients les plus vulnérables."
+},
+{
+"identifiers": {
+"pmid": "43253621",
+"doi": "10.1016/j.oraloncology.2026.108300"
+},
+"title": "Bench-to-bedside insights into the sensitivity of HPV-associated oropharyngeal cancers: facts and myths.",
+"abstract": "Human papillomavirus (HPV)-associated oropharyngeal squamous cell carcinomas (OPSCCs) have a favourable prognosis following radiotherapy-based treatment, often attributed to enhanced therapeutic sensitivity. Yet HPV status is an established prognostic marker, but not a universal predictor of treatment benefit, and the evidence supporting proposed biological mechanisms underlying improved therapeutic response varies considerably. We critically review clinical and experimental data on treatment response in HPV-associated OPSCC, distinguishing clinical outcomes from tumour-intrinsic sensitivity and predictive effects. Although clinical studies consistently report superior outcomes after radiotherapy or chemoradiotherapy, they cannot independently demonstrate intrinsic radiosensitivity. Conversely, converging evidence from cell lines, patient-derived models and in vivo studies supports increased, albeit heterogeneous, intrinsic radiosensitivity, associated with persistent radiation-induced DNA damage and altered DNA repair responses. Retention of wild-type TP53 may contribute to this phenotype, whereas enhanced radiation-induced apoptosis remains insufficiently established. Evidence for reduced tumour hypoxia is conflicting, and increased intrinsic chemosensitivity has not been consistently demonstrated. HPV-associated OPSCCs exhibit an immune-infiltrated microenvironment, often featuring tertiary lymphoid structures and associated with favourable outcomes; however, viral antigen",
+"journal": {
+"iso_abbreviation": "Oral Oncol",
+"title": "Oral oncology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "29"
+},
+"authors": [
+{
+"last_name": "Jung",
+"fore_name": "Alain C",
+"affiliations": [
+"Laboratoire de Biologie Tumorale, Institut Public de Cancérologie Strauss Europe, 67000 Strasbourg, France; Laboratoire de Bioimagerie et Pathologies, UMR 7021 CNRS, Université de Strasbourg-Faculté de Pharmacie, Illkirch, France. Electronic address: a.jung@institut-strauss.fr."
+]
+},
+{
+"last_name": "Lebas",
+"fore_name": "Arthur",
+"affiliations": [
+"Département de Radiothérapie, Institut Public de Cancérologie Strauss Europe, 67000 Strasbourg, France."
+]
+},
+{
+"last_name": "Nicolas",
+"fore_name": "Sylvain",
+"affiliations": [
+"Laboratoire de Biologie Tumorale, Institut Public de Cancérologie Strauss Europe, 67000 Strasbourg, France; Département d'Oncologie Médicale, Institut Public de Cancérologie Strauss Europe, 67000 Strasbourg, France."
+]
+},
+{
+"last_name": "Borel",
+"fore_name": "Christian",
+"affiliations": [
+"Département d'Oncologie Médicale, Institut Public de Cancérologie Strauss Europe, 67000 Strasbourg, France."
+]
+},
+{
+"last_name": "Noël",
+"fore_name": "Georges",
+"affiliations": [
+"Département de Radiothérapie, Institut Public de Cancérologie Strauss Europe, 67000 Strasbourg, France."
+]
+},
+{
+"last_name": "Badoual",
+"fore_name": "Cécile",
+"affiliations": [
+"Département de biologie et pathologie médicale, Gustave Roussy, Villejuif, France; Université Paris Cité, Paris, France."
+]
+},
+{
+"last_name": "Martin",
+"fore_name": "Sophie",
+"affiliations": [
+"Laboratoire de Bioimagerie et Pathologies, UMR 7021 CNRS, Université de Strasbourg-Faculté de Pharmacie, Illkirch, France."
+]
+},
+{
+"last_name": "Brahimi",
+"fore_name": "Youssef",
+"affiliations": [
+"Département de Radiothérapie, Institut Public de Cancérologie Strauss Europe, 67000 Strasbourg, France."
+]
+},
+{
+"last_name": "Burgy",
+"fore_name": "Mickaël",
+"affiliations": [
+"Laboratoire de Biologie Tumorale, Institut Public de Cancérologie Strauss Europe, 67000 Strasbourg, France; Laboratoire de Bioimagerie et Pathologies, UMR 7021 CNRS, Université de Strasbourg-Faculté de Pharmacie, Illkirch, France; Département d'Oncologie Médicale, Institut Public de Cancérologie Strauss Europe, 67000 Strasbourg, France. Electronic address: m.burgy@institut-strauss.fr."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "Analyse critique de la sensibilité thérapeutique dans les cancers oropharyngés associés au papillomavirus humain.",
+"fr_long": "Les carcinomes épidermoïdes de l'oropharynx liés au papillomavirus humain affichent un pronostic favorable après radiothérapie, souvent attribué à une sensibilité accrue. Pourtant, le statut HPV ne prédit pas universellement le bénéfice du traitement. L'examen des données cliniques et expérimentales distingue les résultats cliniques de la sensibilité intrinsèque des tumeurs. Les mécanismes biologiques sous-jacents font l'objet d'une variabilité considérable."
+},
+{
+"identifiers": {
+"pmid": "43251405",
+"doi": "10.1016/j.bulcan.2026.10.005"
+},
+"title": "[Immunotherapy in locally advanced non-small cell lung cancer: Which sequence according to the locoregional treatment strategy?].",
+"abstract": "Immunotherapy has fundamentally changed the management of locally advanced non-small-cell lung cancer. Given the heterogeneity of clinical presentations and tumor characteristics, resectability and operability require multidisciplinary assessment. This review examines how immunotherapy is integrated with locoregional treatment. Phase III trials have demonstrated the benefit of neoadjuvant or perioperative chemoimmunotherapy in patients with initially resectable, operable disease and a performance status of 0-1, encompassing stages IB (≥ 4cm) to IIIA in CheckMate 816 and extending to stage IIIB (N2) in perioperative trials. In France, neoadjuvant nivolumab plus platinum-based chemotherapy is reimbursed for patients at high risk of recurrence whose tumors express PD-L1 (≥ 1%) and harbor neither an EGFR mutation nor an ALK rearrangement. Molecular profiling may also inform adjuvant treatment decisions, as targeted therapies have demonstrated benefit in patients with EGFR-mutated, ALK-rearranged, or RET fusion-positive tumors. When surgery is ultimately not performed after neoadjuvant chemoimmunotherapy, early reassessment is needed to preserve access to curative-intent radiotherapy. In unresectable stage III locally advanced non-small-cell lung cancer, PACIFIC established durvalumab consolidation after chemoradiotherapy, with an overall survival benefit maintained at five years. For tumors harboring an EGFR exon 19 deletion or L858R mutation, LAURA established osimertinib after ",
+"journal": {
+"iso_abbreviation": "Bull Cancer",
+"title": "Bulletin du cancer"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Alatih",
+"fore_name": "Aurélia",
+"affiliations": [
+"Service d'oncologie radiothérapie, hôpital européen Georges-Pompidou, 20, rue Leblanc, 75015 Paris, France; Inserm UMR 1138, centre de recherche des Cordeliers, 15, rue de l'École de médecine, 75006 Paris, France. Electronic address: alatiaurelia@hotmail.fr."
+]
+},
+{
+"last_name": "Durdux",
+"fore_name": "Catherine",
+"affiliations": [
+"Service d'oncologie radiothérapie, hôpital européen Georges-Pompidou, 20, rue Leblanc, 75015 Paris, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "Intégration de l'immunothérapie dans la stratégie de traitement locorégional du cancer du poumon non à petites cellules.",
+"fr_long": "L'immunothérapie a transformé la prise en charge du cancer du poumon non à petites cellules localement avancé. La resectabilité nécessite une évaluation multidisciplinaire en raison de l'hétérogénéité des tumeurs. Les essais cliniques de phase III démontrent le bénéfice d'une chimiothérapie associée à l'immunothérapie en période néoadjuvante ou périopératoire. En France, le nivolumab associé à une chimiothérapie à base de platine est utilisé dans ce contexte."
+},
+{
+"identifiers": {
+"pmid": "43250683",
+"doi": "10.1016/j.stem.2026.11.016"
+},
+"title": "Engineered human colorectal tumor microenvironments capture stromal and immune determinants of immunotherapy response.",
+"abstract": "The development of cancer immunotherapies is hindered by the lack of human-relevant models that accurately translate to patient outcomes. We combine patient-derived colorectal tumor organoids (PDOs) and cancer-associated fibroblasts (CAFs) into floating extracellular matrix (ECM) drops to form miniature colorectal tumors. These shaking organoid co-cultures (SHOCOs) reproducibly capture key tumor microenvironment (TME) features, including physiologically relevant extracellular matrix, hypoxic regions, and a diversified stromal compartment capturing primary CAF states. Compared with traditional PDO-based co-cultures, SHOCOs maintain immune-cell numbers, states, and functional interactions that better reflect the physiological TME. By varying SHOCO composition, we modeled distinct tumor archetypes and examined their responses to therapy. Immune-rich SHOCOs treated with T cell bispecific antibodies exhibited stronger and faster anti-tumor responses than their PDO-based counterparts. Conversely, stroma-rich SHOCOs reduced responses by impeding immune-cell recruitment and antibody penetration. Thus, SHOCOs provide a versatile platform to dissect immune and stromal tumor biology and advance therapeutic discovery.",
+"journal": {
+"iso_abbreviation": "Cell Stem Cell",
+"title": "Cell stem cell"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Filip",
+"fore_name": "Adrian M",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland."
+]
+},
+{
+"last_name": "Lavickova",
+"fore_name": "Barbora",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland."
+]
+},
+{
+"last_name": "Herault",
+"fore_name": "Aurelie",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland."
+]
+},
+{
+"last_name": "Cubela",
+"fore_name": "Irineja",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland."
+]
+},
+{
+"last_name": "Ehret",
+"fore_name": "Benjamin",
+"affiliations": [
+"Navignostics AG, Zürich, Switzerland."
+]
+},
+{
+"last_name": "Danenberg",
+"fore_name": "Esther",
+"affiliations": [
+"Navignostics AG, Zürich, Switzerland."
+]
+},
+{
+"last_name": "Daniel",
+"fore_name": "Michelle",
+"affiliations": [
+"Navignostics AG, Zürich, Switzerland."
+]
+},
+{
+"last_name": "Chevrier",
+"fore_name": "Stéphane",
+"affiliations": [
+"Navignostics AG, Zürich, Switzerland."
+]
+},
+{
+"last_name": "Coto-Llerena",
+"fore_name": "Mairene",
+"affiliations": [
+"360Labs, Roche Pharma Research and Early Development, Roche Innovation Center Basel, Basel, Switzerland."
+]
+},
+{
+"last_name": "Protti",
+"fore_name": "Giulia",
+"affiliations": [
+"Genentech Inc., South San Francisco, CA, USA."
+]
+},
+{
+"last_name": "Muller",
+"fore_name": "Soren",
+"affiliations": [
+"Genentech Inc., South San Francisco, CA, USA."
+]
+},
+{
+"last_name": "Jansen",
+"fore_name": "Sophie",
+"affiliations": [
+"360Labs, Roche Pharma Research and Early Development, Roche Innovation Center Basel, Basel, Switzerland."
+]
+},
+{
+"last_name": "Kromer",
+"fore_name": "Kristina",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland; University of Basel, Basel, Switzerland."
+]
+},
+{
+"last_name": "Harter",
+"fore_name": "Marius F",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland; Gustave Roussy Cancer Campus, University Paris-Saclay, Paris, France."
+]
+},
+{
+"last_name": "Tsiepa",
+"fore_name": "Sofia",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland."
+]
+},
+{
+"last_name": "Lukonin",
+"fore_name": "Ilya",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland."
+]
+},
+{
+"last_name": "Jin",
+"fore_name": "Wenjie",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland."
+]
+},
+{
+"last_name": "Jean-Mairet",
+"fore_name": "Pol",
+"affiliations": [
+"Roche Pharma Research and Early Development, Roche Innovation Center Zurich, Zürich, Switzerland."
+]
+},
+{
+"last_name": "Cremasco",
+"fore_name": "Floriana",
+"affiliations": [
+"Roche Pharma Research and Early Development, Roche Innovation Center Zurich, Zürich, Switzerland."
+]
+},
+{
+"last_name": "Colombetti",
+"fore_name": "Sara",
+"affiliations": [
+"Roche Pharma Research and Early Development, Roche Innovation Center Zurich, Zürich, Switzerland."
+]
+},
+{
+"last_name": "Cabon",
+"fore_name": "Lauriane",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland. Electronic address: lauriane.cabon@roche.com."
+]
+},
+{
+"last_name": "Gjorevski",
+"fore_name": "Nikolche",
+"affiliations": [
+"Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Basel, Switzerland. Electronic address: nikolche.gjorevski@roche.com."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "Développement de microenvironnements tumoraux colorectaux humains modélisant la réponse à l'immunothérapie.",
+"fr_long": "Le développement des immunothérapies contre le cancer manque de modèles humains fidèles aux résultats cliniques. Des organoïdes de tumeurs colorectales et des fibroblastes associés au cancer ont été combinés pour former des micro-tumeurs. Ces co-cultures en agitation reproduisent les caractéristiques clés du microenvironnement tumoral, comme la matrice extracellulaire et l'hypoxie. Elles maintiennent également les interactions fonctionnelles et les populations cellulaires immunitaires."
+},
+{
+"identifiers": {
+"pmid": "43250553",
+"doi": "10.1016/j.ejca.2026.118244"
+},
+"title": "Tislelizumab plus chemotherapy in unresectable locally advanced esophageal squamous cell carcinoma: A post hoc analysis of the RATIONALE-306 randomized trial.",
+"abstract": "Treatment options are limited for patients with locally advanced esophageal squamous cell carcinoma (ESCC) who are not candidates for definitive therapies (surgery or definitive chemoradiation). We aimed to explore the efficacy and safety of tislelizumab plus chemotherapy in the subgroup of patients with unresectable locally advanced (uLA) ESCC from the RATIONALE-306 trial (NCT03783442) who were not candidates for definitive therapies. This is a post hoc analysis of a global, double-blind, placebo-controlled, randomized, phase 3 trial conducted from 11-Dec-2018-22-Aug-2024. Patients with uLA ESCC ineligible for chemoradiotherapy/surgery were retrospectively selected from the overall RATIONALE-306 population; patients had received either the PD-1 inhibitor tislelizumab plus chemotherapy or placebo plus chemotherapy, and efficacy and safety had been evaluated. Subgroup analyses of efficacy were performed according to PD-L1 expression (TAP score ≥1% and ≥5%). A total of 88 patients had uLA ESCC in RATIONALE-306; 49 received tislelizumab and chemotherapy (male, 86%; median age, 65 years [range, 51-76 years]) and 39 received placebo and chemotherapy (male, 85%; median age, 68 years [range, 50-79 years]). Median OS was prolonged in the tislelizumab plus chemotherapy group vs the placebo and chemotherapy group (25.6 vs 12.3 months; HR, 0.49 [95% CI, 0.29-0.84]); ORR was 61% (95% CI, 46%-75%) vs 38% (95% CI, 23%-55%), and median PFS was 9.7 vs 6.9 months (HR, 0.56 [95% CI, 0.31-1.01]",
+"journal": {
+"iso_abbreviation": "Eur J Cancer",
+"title": "European journal of cancer (Oxford, England : 1990)"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "18"
+},
+"authors": [
+{
+"last_name": "Alsina",
+"fore_name": "Maria",
+"affiliations": [
+"Department of Oncology, Hospital Universitario de Navarra, Navarrabiomed-IdiSNA, Pamplona, Spain."
+]
+},
+{
+"last_name": "Xu",
+"fore_name": "Jianming",
+"affiliations": [
+"Department of Gastrointestinal Oncology, Fifth Medical Center, Chinese PLA General Hospital, Beijing, China."
+]
+},
+{
+"last_name": "Raymond",
+"fore_name": "Eric",
+"affiliations": [
+"Department of Medical Oncology, Centre Hospitalier Paris Saint-Joseph, Paris, France."
+]
+},
+{
+"last_name": "Hubner",
+"fore_name": "Richard A",
+"affiliations": [
+"Department of Medical Oncology, The Christie NHS Foundation Trust, Manchester, UK."
+]
+},
+{
+"last_name": "Yoon",
+"fore_name": "Harry H",
+"affiliations": [
+"Department of Oncology, Mayo Clinic, Rochester, MN, USA."
+]
+},
+{
+"last_name": "Kim",
+"fore_name": "Sunnie",
+"affiliations": [
+"UCHealth Cancer Care, University of Colorado, Anschutz Medical Campus, Aurora, CO, USA."
+]
+},
+{
+"last_name": "Ajani",
+"fore_name": "Jaffer A",
+"affiliations": [
+"Department of Gastrointestinal Medical Oncology, University of Texas MD Anderson Cancer Center, Houston, TX, USA."
+]
+},
+{
+"last_name": "Wyrwicz",
+"fore_name": "Lucjan",
+"affiliations": [
+"Department of Oncology and Radiotherapy, Maria Sklodowska-Curie National Cancer Research Institute, Warsaw, Poland."
+]
+},
+{
+"last_name": "Kato",
+"fore_name": "Ken",
+"affiliations": [
+"Department of Head and Neck, Esophageal Medical Oncology, National Cancer Center Hospital, Tokyo, Japan."
+]
+},
+{
+"last_name": "Tougeron",
+"fore_name": "David",
+"affiliations": [
+"Department of Hepato-Gastroenterology, CHU de Poitiers, Poitiers, France."
+]
+},
+{
+"last_name": "Park",
+"fore_name": "Sook Ryun",
+"affiliations": [
+"Department of Oncology, Asan Medical Center, University of Ulsan College of Medicine, Seoul, Republic of Korea."
+]
+},
+{
+"last_name": "Jimenez-Fonseca",
+"fore_name": "Paula",
+"affiliations": [
+"Section of Digestive and Endocrine Tumors, Hospital Universitario Central de Asturias, Oviedo, Spain."
+]
+},
+{
+"last_name": "Kojima",
+"fore_name": "Takashi",
+"affiliations": [
+"Department of Gastrointestinal Oncology, National Cancer Center Hospital East, Chiba, Japan."
+]
+},
+{
+"last_name": "Ishihara",
+"fore_name": "Ryu",
+"affiliations": [
+"Department of Gastrointestinal Oncology, Osaka International Cancer Institute, Osaka, Japan."
+]
+},
+{
+"last_name": "Avallone",
+"fore_name": "Antonio",
+"affiliations": [
+"Department of Medical Oncology, Istituto Nazionale Tumori-IRCCS Fondazione G. Pascale, Naples, Italy."
+]
+},
+{
+"last_name": "Zhao",
+"fore_name": "Na",
+"affiliations": [
+"BeOne Medicines, Ltd, San Carlos, CA, USA."
+]
+},
+{
+"last_name": "Wei",
+"fore_name": "Bo",
+"affiliations": [
+"BeOne Medicines, Ltd, San Carlos, CA, USA."
+]
+},
+{
+"last_name": "Yan",
+"fore_name": "Shican",
+"affiliations": [
+"BeOne Medicines, Ltd, Beijing, China."
+]
+},
+{
+"last_name": "Shi",
+"fore_name": "Jingwen",
+"affiliations": [
+"BeOne Medicines, Ltd, Beijing, China."
+]
+},
+{
+"last_name": "Kong",
+"fore_name": "Xuan",
+"affiliations": [
+"BeOne Medicines, Ltd, Shanghai, China."
+]
+},
+{
+"last_name": "Lordick",
+"fore_name": "Florian",
+"affiliations": [
+"Department of Oncology, Gastroenterology, Hepatology and Pneumology, University Cancer Center Leipzig (UCCL), Leipzig University Medical Center, Leipzig, Germany."
+]
+},
+{
+"last_name": "Van Cutsem",
+"fore_name": "Eric",
+"affiliations": [
+"Digestive Oncology Division, University Hospitals Gasthuisberg, Leuven, and KU Leuven, Leuven, Belgium. Electronic address: eric.vancutsem@uzleuven.be."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "Analyse post-hoc de l'association tislelizumab et chimiothérapie dans le carcinome épidermoïde de l'œsophage localement avancé.",
+"fr_long": "Les options thérapeutiques restent limitées pour le carcinome épidermoïde de l'œsophage localement avancé non éligible à la chirurgie. Cette étude analyse l'efficacité et la sécurité du tislelizumab associé à la chimiothérapie à partir des données de l'essai RATIONALE-306. Les patients non candidats aux thérapies définitives ont été sélectionnés rétrospectivement. L'essai international de phase 3 en double aveugle s'est déroulé entre 2018 et 2024."
+},
+{
+"identifiers": {
+"pmid": "43251769",
+"doi": "10.1002/cam4.72549",
+"openalex": "W7255057239"
+},
+"title": "The Intratumoural Bacterial Signature of Gastric Adenocarcinoma",
+"abstract": "Gastric adenocarcinoma is a multifactorial disease and the tumour microenvironment plays a crucial role in cancer progression. Intratumoural bacteria may influence carcinogenesis and disease outcome. This longitudinal observational exploratory study aimed to characterise the intratumoural microbiota of gastric cancer. Using 16S rDNA sequencing, the microbiota of 24 gastric tumour samples and 16 adjacent non-tumoural tissues (ANTTs) from European patients were analysed. The results revealed that gastric tumours exhibited a distinct bacterial composition compared to ANTTs; predominant genera included Helicobacter, Lactobacillus, Streptococcus, and Prevotella, consistent with previous studies. Alpha diversity analysis demonstrated a significant reduction in microbial richness in tumour tissues compared with ANTTs. Significant differences in bacterial composition were observed between tumour tissues and ANTTs. Notably, Bacteroides was significantly more abundant in tumour tissues than in ANTTs, whereas Lactobacillales exhibited the opposite trend. Functional metagenomic predictions indicated that bacterial metabolism slightly differed between tumours and ANTTs. Furthermore, the sex, the histological classification and the preoperative chemotherapy protocol used were associated with differences in the intratumoural microbiota, suggesting that bacterial signatures could serve as both diagnostic and prognostic biomarkers. The intratumoural microbiota composition, the Chao1 indices a",
+"journal": {
+"iso_abbreviation": "Cancer Medicine",
+"title": "Cancer Medicine"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Jauvain",
+"fore_name": "Marine",
+"affiliations": [
+"BRIC U1312 Bordeaux Institute of Oncology, INSERM, University of Bordeaux  Bordeaux France",
+"Bacteriology Department University Hospital of Bordeaux  Bordeaux France"
+]
+},
+{
+"last_name": "Aurillac",
+"fore_name": "Valérie",
+"affiliations": [
+"Esophagogastric Surgery Department University Hospital of Bordeaux  Bordeaux France"
+]
+},
+{
+"last_name": "Marty",
+"fore_name": "Marion",
+"affiliations": [
+"Anathomopathology Department University Hospital of Bordeaux  Bordeaux France"
+]
+},
+{
+"last_name": "Varon",
+"fore_name": "Christine",
+"affiliations": [
+"BRIC U1312 Bordeaux Institute of Oncology, INSERM, University of Bordeaux  Bordeaux France"
+]
+},
+{
+"last_name": "Gronnier",
+"fore_name": "Caroline",
+"affiliations": [
+"BRIC U1312 Bordeaux Institute of Oncology, INSERM, University of Bordeaux  Bordeaux France",
+"Esophagogastric Surgery Department University Hospital of Bordeaux  Bordeaux France"
+]
+},
+{
+"last_name": "Bessède",
+"fore_name": "Emilie",
+"affiliations": [
+"BRIC U1312 Bordeaux Institute of Oncology, INSERM, University of Bordeaux  Bordeaux France",
+"Bacteriology Department University Hospital of Bordeaux  Bordeaux France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"immuno",
+"onco",
+"bio"
+],
+"got": "2026-12-30",
+"sources": [
+"OpenAlex"
+],
+"fr": "Caractérisation du microbiote intratumoral dans l'adénocarcinome gastrique.",
+"fr_long": "L'adénocarcinome gastrique est une maladie multifactorielle où le microenvironnement tumoral joue un rôle crucial dans la progression. Les bactéries intratumorales peuvent influencer la carcinogenèse et l'issue de la pathologie. Vingt-quatre échantillons de tumeurs gastriques et seize tissus non tumoraux adjacents ont été analysés par séquençage. Les résultats révèlent une composition bactérienne distincte dans les tumeurs, dominée par Helicobacter, Lactobacillus, Streptococcus et Prevotella."
+},
+{
+"identifiers": {
+"pmid": "43250862",
+"doi": "10.1016/j.modpat.2026.101139"
+},
+"title": "Breast Mucinous Cystadenocarcinoma: Morphological and Molecular Resemblance to Salivary Mucinous Adenocarcinoma With PI3K-AKT Pathway Alterations.",
+"abstract": "Mucinous cystadenocarcinoma (MCA) of the breast is a rare carcinoma with only 67 cases described in the literature and was introduced as a distinct entity in the fifth edition of the WHO classification of breast tumours. From the previous studies, most of the MCA exhibit a triple negative phenotype and appear to be associated with a relatively favorable prognosis. However, their molecular features remain poorly characterized, with genomic data available for only 24 isolated cases. We conducted a retrospective multi-institutional study of 11 additional breast MCA, representing the largest series reported to date, with comprehensive clinico-pathological, outcome and molecular information. We identified a high prevalence of TP53 and PI3K-AKT1 pathway alterations, that are also frequently observed in salivary mucinous adenocarcinoma, a tumor with a similar morphology for which we additionally report one case in our series. Overall, our findings further support the recent reclassification of breast MCA within the category of salivary gland-type tumours in the sixth edition of the WHO classification of breast tumours.",
+"journal": {
+"iso_abbreviation": "Mod Pathol",
+"title": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Gessain",
+"fore_name": "Grégoire",
+"affiliations": [
+"Gustave Roussy, Department of Biology and Pathology, Villejuif, France; Université Paris-Saclay, Gustave Roussy, IHU PRISM National PRecISion Medicine Center in Oncology, Villejuif, France; Université Paris-Saclay, Gustave Roussy, U1356 Next Generation Immuno-Oncology Research and Therapy in Pediatric and Adult Cancers, Villejuif, France."
+]
+},
+{
+"last_name": "El-Khoury",
+"fore_name": "Léa",
+"affiliations": [
+"Gustave Roussy, Department of Biology and Pathology, Villejuif, France."
+]
+},
+{
+"last_name": "Tran",
+"fore_name": "Vinh-Hoang-Lan Julie",
+"affiliations": [
+"Gustave Roussy, Department of Biology and Pathology, Villejuif, France; Paris-Saclay University, Faculty of Pharmacy, Pharmacokinetics Department, France."
+]
+},
+{
+"last_name": "Joyon",
+"fore_name": "Natacha",
+"affiliations": [
+"Gustave Roussy, Department of Biology and Pathology, Villejuif, France."
+]
+},
+{
+"last_name": "Valent",
+"fore_name": "Alexander",
+"affiliations": [
+"Gustave Roussy, Department of Biology and Pathology, Villejuif, France."
+]
+},
+{
+"last_name": "Bernigole",
+"fore_name": "Flavie",
+"affiliations": [
+"Université Paris-Saclay, Gustave Roussy, U1356 Next Generation Immuno-Oncology Research and Therapy in Pediatric and Adult Cancers, Villejuif, France."
+]
+},
+{
+"last_name": "Franchet",
+"fore_name": "Camille",
+"affiliations": [
+"Institut Universitaire du Cancer-Oncopole, Pathology Department, Toulouse, France; Université Toulouse III-Paul Sabatier, Toulouse, France."
+]
+},
+{
+"last_name": "Alemany",
+"fore_name": "Pierre",
+"affiliations": [
+"Ouest Pathologie Brest, Brest, France."
+]
+},
+{
+"last_name": "Clair",
+"fore_name": "Guillaume",
+"affiliations": [
+"Gustave Roussy, Department of Biology and Pathology, Villejuif, France."
+]
+},
+{
+"last_name": "Kanaan",
+"fore_name": "Christina",
+"affiliations": [
+"Gustave Roussy, Department of Biology and Pathology, Villejuif, France."
+]
+},
+{
+"last_name": "Wijegunarathna",
+"fore_name": "K V C",
+"affiliations": [
+"Department of Histopathology, National Hospital of Sri Lanka."
+]
+},
+{
+"last_name": "Punchihewa",
+"fore_name": "R",
+"affiliations": [
+"Department of Histopathology, National Hospital of Sri Lanka."
+]
+},
+{
+"last_name": "Tesson",
+"fore_name": "Jean-René",
+"affiliations": [
+"Service d'Anatomie et Cytologie Pathologiques, CHU Amiens-Picardie, Site Sud, Amiens, France."
+]
+},
+{
+"last_name": "Ginhoux",
+"fore_name": "Florent",
+"affiliations": [
+"Université Paris-Saclay, Gustave Roussy, U1356 Next Generation Immuno-Oncology Research and Therapy in Pediatric and Adult Cancers, Villejuif, France."
+]
+},
+{
+"last_name": "Beltjens",
+"fore_name": "Françoise",
+"affiliations": [
+"Université Bourgogne Europe, Department of Pathology and Tumor Biology, Georges-François Leclerc Center, Dijon, France."
+]
+},
+{
+"last_name": "Arnould",
+"fore_name": "Laurent",
+"affiliations": [
+"Université Bourgogne Europe, Department of Pathology and Tumor Biology, Georges-François Leclerc Center, Dijon, France."
+]
+},
+{
+"last_name": "Lacroix-Triki",
+"fore_name": "Magali",
+"affiliations": [
+"Gustave Roussy, Department of Biology and Pathology, Villejuif, France. Electronic address: Magali.LACROIX-TRIKI@gustaveroussy.fr."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"onco"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "Étude morphologique et moléculaire du cystadénocarcinome mucineux du sein et ses ressemblances avec les tumeurs salivaires.",
+"fr_long": "Le cystadénocarcinome mucineux du sein est un carcinome rare récemment intégré dans la classification de l'OMS. La plupart des cas présentent un phénotype triple négatif associé à un pronostic relativement favorable. Leurs caractéristiques moléculaires restent mal connues en raison du peu de données génomiques disponibles. Une étude rétrospective multicentrique portant sur onze nouveaux cas a permis d'analyser en détail les profils cliniques et moléculaires."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1093/narmme/ugag056",
+"openalex": "W7255043471"
+},
+"title": "Mitochondrial diseases and their prospective therapeutical tools",
+"abstract": "Mitochondrial dysfunction may have either nuclear or organellar origin and cause an important number of human pathologies, which still await efficient therapy. So far, significant efforts have been made during last years to find adequate tool to address these diseases. Few are at the level of clinical assays; while others are still in ex vivo development or preclinical assays in cellular or animal models. In the current review, we try to compare different strategies to address mitochondrial dysfunctions, including physiological, biochemical and genetic tools. Physiological and biochemical approaches are discussed in a non-exhaustive way, to permit better comparison to molecular genetics approaches. mtDNA - addressing tools, such as TALEN, Zn-finger or CRSPR-based ones, are compared for their potential to eliminate or to edit mutant mtDNA. Reported RNA-based therapeutic tools are analyzed for their potential for anti-genomic, compensative or editing strategies. If nowadays the efficiency of the latter appears as relatively low in comparison with non-RNA genetic tools, we argue that their potential might be important in the future, taking into account the high degree of flexibility of RNA-related therapeutics.",
+"journal": {
+"iso_abbreviation": "NAR Molecular Medicine",
+"title": "NAR Molecular Medicine"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "29"
+},
+"authors": [
+{
+"last_name": "Daial",
+"fore_name": "Aleksandr",
+"affiliations": [
+"UMR 7156 – Molecular Genetics, Genomics, Microbiology, University of Strasbourg - CNRS , Strasbourg 67000, France"
+]
+},
+{
+"last_name": "Tarassov",
+"fore_name": "Ivan A.",
+"affiliations": [
+"UMR 7156 – Molecular Genetics, Genomics, Microbiology, University of Strasbourg - CNRS , Strasbourg 67000, France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-30",
+"sources": [
+"OpenAlex"
+],
+"fr": "Cette revue compare différentes stratégies thérapeutiques pour traiter les dysfonctionnements mitochondriaux à l'origine de nombreuses pathologies humaines.",
+"fr_long": "Les dysfonctionnements mitochondriaux provoquent de nombreuses pathologies humaines qui manquent encore de traitements efficaces. Les auteurs ont passé en revue les efforts récents pour trouver des outils thérapeutiques adaptés, qu'ils soient au stade des essais cliniques ou précliniques. Ils comparent différentes approches pures, incluant des outils physiologiques, biochimiques et de génétique moléculaire. L'analyse permet de mieux évaluer les perspectives thérapeutiques face à ces maladies."
+},
+{
+"identifiers": {
+"pmid": "",
+"doi": "10.1002/adom.72245",
+"openalex": "W7255070421"
+},
+"title": "Laser‐Synthesized LaB 6 Nanoparticles for Efficient NIR Photothermal Therapy and Photoacoustic Imaging Applications",
+"abstract": "Plasmonic nanomaterials operating within the near‐infrared (NIR) biological transparency window are promising for photothermal therapy (PTT) and photoacoustic imaging (PAI), yet existing nanoscale agents often suffer from suboptimal optical performance, structural instability, or synthesis‐derived surface contamination. Here, we introduce laser‐synthesized lanthanum hexaboride nanoparticles (LaB 6 NPs) as a biodegradable plasmonic platform for cancer theranostics. Femtosecond laser ablation of bulk LaB 6 in water produces spherical, surfactant‐free nanoparticles (10–15 nm) with a strong localized surface plasmon resonance at 770 nm, photothermal conversion efficiency of 85%, and mass‐extinction coefficient of 22.5 L g − 1 cm − 1 at 808 nm. Their strong plasmonic response enables sensitive PAI, detecting nanoparticle‐to‐hemoglobin mass ratios as low as 0.2%. Importantly, LaB 6 NPs exhibit intrinsic biodegradability, with plasmonic absorption decaying through oxidative dissolution in water (half‐life: 26 h), accelerated by phosphate and retarded by serum proteins. In vitro studies reveal low‐to‐moderate, cell‐line‐dependent cytotoxicity and potent phototherapeutic effects, significantly reducing SKOV‐3, A549, and CHO cell viability under 808 nm irradiation at 0.3 mg mL − 1. These findings establish laser‐synthesized LaB 6 NPs as efficient, biodegradable, multifunctional agents for combined PTT and PAI, with strong potential for cancer theranostics.",
+"journal": {
+"iso_abbreviation": "Advanced Optical Materials",
+"title": "Advanced Optical Materials"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "29"
+},
+"authors": [
+{
+"last_name": "Tikhonowski",
+"fore_name": "Gleb V.",
+"affiliations": [
+"Emerging Technologies Research Center XPANCEO  Dubai UAE",
+"Institute of Engineering Physics for Biomedicine (Physbio) National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)  Moscow Russia"
+]
+},
+{
+"last_name": "Popov",
+"fore_name": "Anton A.",
+"affiliations": [
+"Institute of Engineering Physics for Biomedicine (Physbio) National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)  Moscow Russia"
+]
+},
+{
+"last_name": "Iliasov",
+"fore_name": "Artem R.",
+"affiliations": [
+"Institute of Engineering Physics for Biomedicine (Physbio) National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)  Moscow Russia",
+"Shemyakin‐Ovchinnikov Institute of Bioorganic Chemistry of the Russian Academy of Sciences  Moscow Russia"
+]
+},
+{
+"last_name": "Baranova",
+"fore_name": "Arina",
+"affiliations": [
+"Institute of Engineering Physics for Biomedicine (Physbio) National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)  Moscow Russia",
+"Shemyakin‐Ovchinnikov Institute of Bioorganic Chemistry of the Russian Academy of Sciences  Moscow Russia"
+]
+},
+{
+"last_name": "Pastukhov",
+"fore_name": "Andrei I.",
+"affiliations": [
+"Aix Marseille Univ CNRS, LP3  Marseille France"
+]
+},
+{
+"last_name": "Griaznova",
+"fore_name": "Olga Yu.",
+"affiliations": [
+"Institute of Engineering Physics for Biomedicine (Physbio) National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)  Moscow Russia",
+"Shemyakin‐Ovchinnikov Institute of Bioorganic Chemistry of the Russian Academy of Sciences  Moscow Russia"
+]
+},
+{
+"last_name": "Laktionov",
+"fore_name": "А. А.",
+"affiliations": [
+"Institute of Engineering Physics for Biomedicine (Physbio) National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)  Moscow Russia"
+]
+},
+{
+"last_name": "Babkova",
+"fore_name": "Julia S.",
+"affiliations": [
+"Shemyakin‐Ovchinnikov Institute of Bioorganic Chemistry of the Russian Academy of Sciences  Moscow Russia"
+]
+},
+{
+"last_name": "Zelepukin",
+"fore_name": "Ivan V.",
+"affiliations": [
+"Department of Immunology Genetics and Pathology Uppsala University  Uppsala Sweden"
+]
+},
+{
+"last_name": "Savinov",
+"fore_name": "Maxim S.",
+"affiliations": [
+"Institute of Engineering Physics for Biomedicine (Physbio) National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)  Moscow Russia"
+]
+},
+{
+"last_name": "Tselikov",
+"fore_name": "Gleb",
+"affiliations": [
+"Emerging Technologies Research Center XPANCEO  Dubai UAE"
+]
+},
+{
+"last_name": "Klimentov",
+"fore_name": "Sergey M.",
+"affiliations": [
+"Institute of Engineering Physics for Biomedicine (Physbio) National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)  Moscow Russia",
+"P. N. Lebedev Physical Institute of the Russian Academy of Sciences  Moscow Russia"
+]
+},
+{
+"last_name": "Deyev",
+"fore_name": "Sergey Mikhailovich",
+"affiliations": [
+"Institute of Engineering Physics for Biomedicine (Physbio) National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)  Moscow Russia",
+"Shemyakin‐Ovchinnikov Institute of Bioorganic Chemistry of the Russian Academy of Sciences  Moscow Russia"
+]
+},
+{
+"last_name": "Kabashin",
+"fore_name": "Andrei V.",
+"affiliations": [
+"Aix Marseille Univ CNRS, LP3  Marseille France"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-30",
+"sources": [
+"OpenAlex"
+],
+"fr": "Des nanoparticules d'hexaborure de lanthane synthétisées par laser sont évaluées pour la thérapie photothermique et l'imagerie photoacoustique.",
+"fr_long": "Les nanomatériaux plasmoniques existants souffrent souvent de performances optiques sous-optimales ou d'une instabilité structurelle pour la thérapie. Les chercheurs ont introduit des nanoparticules d'hexaborure de lanthane synthétisées par laser comme plateforme biodégradable pour le théranostic du cancer. L'ablation laser produit des nanoparticules sphériques sans surfactant dotées d'une forte résonance plasmonique et d'un bon rendement de conversion. Ces propriétés démontrent leur efficacité pour les applications photothermiques et l'imagerie."
+},
+{
+"identifiers": {
+"pmid": "43241849",
+"doi": "10.1016/j.phrs.2026.109865",
+"openalex": "W7254555078"
+},
+"title": "A ManNAc-6-phosphate prodrug bypasses GNE deficiency in preclinical models of GNE myopathy",
+"abstract": "GNE myopathy (GNEM) is a progressive, debilitating muscle disease caused by pathogenic variants in the bifunctional epimerase/kinase GNE that catalyzes key steps in sialic acid (SA) biosynthesis. Impaired GNE activity causes hyposialylation and progressive skeletal muscle degeneration. Supplementation therapies with N-acetylmannosamine (ManNAc) or SA have failed to demonstrate sufficient efficacy in multinational trials. Here, we developed ManNAc-6phosphate (ManNAc-6-P) phosphoramidate prodrugs, to bypass the defective GNE activity and restore sialylation. The lead candidate PGNE5 restored α2,3-, α2,6-and α2,8-linked sialylation and polysialylation in HEK293 GNE KO cells with more than 10-fold greater efficacy than ManNAc, while reducing elevated major-histocompatibility complex class I (MHC-I) levels in this cellular model. Furthermore, PGNE5 partially improved hyposialylation in fibroblasts derived from two GNEM patients, although the extent of this effect varied between patient cell lines. In vivo, PGNE5 significantly increased SA levels in murine skeletal muscle, supporting target engagement in a clinically relevant tissue. PGNE5 improved survival and locomotor performance in two distinct gne-deficient zebrafish models. Preliminary tolerability assessments showed no significant reduction in metabolic activity in HepG2 or HEK293 GNE KO cells, as assessed by the resazurin assay. Additionally, no overt signs of toxicity or treatment-associated abnormalities were observed in ",
+"journal": {
+"iso_abbreviation": "Pharmacological Research",
+"title": "Pharmacological Research"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "25"
+},
+"authors": [
+{
+"last_name": "Barbosa",
+"fore_name": "Mariana",
+"affiliations": [
+"UCIBIO - Applied Molecular Biosciences Unit, Department of Life Sciences, NOVA School of Science and Technology, Universidade NOVA de Lisboa; Caparica, Portugal, 2829-516; Associate Laboratory i4HB - Institute for Health and Bioeconomy, NOVA School of Science and Technology, Universidade NOVA de Lisboa; Caparica, Portugal, 2829-516"
+]
+},
+{
+"last_name": "Morewood",
+"fore_name": "James",
+"affiliations": [
+"Cardiff University School of Pharmacy and Pharmaceutical Sciences, Redwood Building, Cardiff CF10 3NB, UK"
+]
+},
+{
+"last_name": "Lau",
+"fore_name": "Jarred",
+"affiliations": [
+"Children's Hospital of Eastern Ontario Research Institute (CHEO RI), Ottawa, Ontario, Canada"
+]
+},
+{
+"last_name": "Weilepp",
+"fore_name": "Linus",
+"affiliations": [
+"Institute for Physiological Chemistry, Medical Faculty, Martin-Luther-University Halle-Wittenberg, 06114 Halle (Saale), Germany"
+]
+},
+{
+"last_name": "Pereira",
+"fore_name": "Beatriz Luís",
+"affiliations": [
+"UCIBIO - Applied Molecular Biosciences Unit, Department of Life Sciences, NOVA School of Science and Technology, Universidade NOVA de Lisboa; Caparica, Portugal, 2829-516; Associate Laboratory i4HB - Institute for Health and Bioeconomy, NOVA School of Science and Technology, Universidade NOVA de Lisboa; Caparica, Portugal, 2829-516"
+]
+},
+{
+"last_name": "Tomás",
+"fore_name": "Daniela Filipa",
+"affiliations": [
+"UCIBIO - Applied Molecular Biosciences Unit, Department of Life Sciences, NOVA School of Science and Technology, Universidade NOVA de Lisboa; Caparica, Portugal, 2829-516; Associate Laboratory i4HB - Institute for Health and Bioeconomy, NOVA School of Science and Technology, Universidade NOVA de Lisboa; Caparica, Portugal, 2829-516"
+]
+},
+{
+"last_name": "Pereira",
+"fore_name": "Florbela",
+"affiliations": [
+"LAQV/REQUIMTE, Department of Chemistry, NOVA School of Science and Technology, Universidade NOVA de Lisboa; Caparica, Portugal, 2829-516"
+]
+},
+{
+"last_name": "Derksen",
+"fore_name": "Alexa",
+"affiliations": [
+"Children's Hospital of Eastern Ontario Research Institute (CHEO RI), Ottawa, Ontario, Canada"
+]
+},
+{
+"last_name": "Gesper",
+"fore_name": "Astrid",
+"affiliations": [
+"Institute for Physiological Chemistry, Medical Faculty, Martin-Luther-University Halle-Wittenberg, 06114 Halle (Saale), Germany"
+]
+},
+{
+"last_name": "Selke",
+"fore_name": "Philipp",
+"affiliations": [
+"Institute for Physiological Chemistry, Medical Faculty, Martin-Luther-University Halle-Wittenberg, 06114 Halle (Saale), Germany"
+]
+},
+{
+"last_name": "Manis",
+"fore_name": "Cristina",
+"affiliations": [
+"University of Cagliari (UNICA), Department of Life and Environmental Sciences, Campus Universitario di Monserrato, 09042, Italy"
+]
+},
+{
+"last_name": "Roos",
+"fore_name": "Andreas",
+"affiliations": [
+"Children's Hospital of Eastern Ontario Research Institute (CHEO RI), Ottawa, Ontario, Canada; Department of Pediatric Neurology, Center for Neuromuscular Disorders, Center for Translational Neuro- and Behavioral Sciences (C TNBS), University Hospital Essen, 45147 Essen, Germany"
+]
+},
+{
+"last_name": "Evangelista",
+"fore_name": "Teresinha",
+"affiliations": [
+"Unité de Morphologie Neuromusculaire, Association Institut de Myologie - Pavillon RISLER, Groupe Hospitalier Pitié-Salpêtrière, 75651 Paris cedex 13, France"
+]
+},
+{
+"last_name": "Caboni",
+"fore_name": "Pierluigi",
+"affiliations": [
+"University of Cagliari (UNICA), Department of Life and Environmental Sciences, Campus Universitario di Monserrato, 09042, Italy"
+]
+},
+{
+"last_name": "Spendiff",
+"fore_name": "Sally",
+"affiliations": [
+"Children's Hospital of Eastern Ontario Research Institute (CHEO RI), Ottawa, Ontario, Canada"
+]
+},
+{
+"last_name": "Horstkorte",
+"fore_name": "Rüdiger",
+"affiliations": [
+"Institute for Physiological Chemistry, Medical Faculty, Martin-Luther-University Halle-Wittenberg, 06114 Halle (Saale), Germany. Electronic address: ruediger.horstkorte@medizin.uni-halle.de"
+]
+},
+{
+"last_name": "Lochmüller",
+"fore_name": "Hanns",
+"affiliations": [
+"Children's Hospital of Eastern Ontario Research Institute (CHEO RI), Ottawa, Ontario, Canada; Division of Neurology, Department of Medicine, The Ottawa Hospital, Ottawa, Canada; Brain and Mind Research Institute, University of Ottawa, Ottawa, Canada. Electronic address: hlochmuller@toh.ca"
+]
+},
+{
+"last_name": "Onali",
+"fore_name": "Michela",
+"affiliations": [
+"Gli Equilibristi HIBM, GNE Myopathy Patient Organization, Italy. Electronic address: michela.onali@gmail.com"
+]
+},
+{
+"last_name": "Pertusati",
+"fore_name": "Fabrizio",
+"affiliations": [
+"Cardiff University School of Pharmacy and Pharmaceutical Sciences, Redwood Building, Cardiff CF10 3NB, UK. Electronic address: PertusatiF1@cardiff.ac.uk"
+]
+},
+{
+"last_name": "Videira",
+"fore_name": "Paula A.",
+"affiliations": [
+"UCIBIO - Applied Molecular Biosciences Unit, Department of Life Sciences, NOVA School of Science and Technology, Universidade NOVA de Lisboa; Caparica, Portugal, 2829-516; Associate Laboratory i4HB - Institute for Health and Bioeconomy, NOVA School of Science and Technology, Universidade NOVA de Lisboa; Caparica, Portugal, 2829-516. Electronic address: p.videira@fct.unl.pt"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"onco"
+],
+"got": "2026-12-30",
+"sources": [
+"OpenAlex"
+],
+"fr": "Un promédicament de ManNAc-6-phosphate contourne la déficience en GNE pour restaurer la sialylation dans des modèles de myopathie à GNE.",
+"fr_long": "La myopathie à GNE est une maladie musculaire progressive causée par des variants du gène GNE altérant la biosynthèse de l'acide sialique. Les suppléments classiques comme le ManNAc n'ont pas démontré une efficacité suffisante lors d'essais cliniques. Les scientifiques ont développé des promédicaments phosphoramidates de ManNAc-6-phosphate pour contourner l'activité enzymatique défectueuse de la GNE. Le candidat principal a restauré avec succès la sialylation dans des cellules humaines mutées, offrant une nouvelle piste thérapeutique."
+},
+{
+"identifiers": {
+"pmid": "43251420",
+"doi": "10.1111/all.70586"
+},
+"title": "Patient Education in Chronic Rhinosinusitis With Nasal Polyps (CRSwNP)-An EAACI Position Paper. Part 1: Shared Decision-Making for Biological Therapy.",
+"abstract": "Chronic rhinosinusitis with nasal polyps (CRSwNP) is a multifactorial inflammatory disease affecting approximately 0.5%-3% of the European population. Biological drugs intervene with the underlying inflammatory mechanisms and provide a novel therapeutic option. According to current knowledge, this effective therapy often requires lifelong regular injections, posing challenges for patient education and adherence to therapy. A scoping review of the current literature on patient concerns and preferences as well as efficacy of educational interventions regarding biological treatment was conducted. On the basis of these results, an expert panel composed of physicians experienced in the field and the EAACI Patient Organization Representative formed an EAACI Task Force to propose uniform recommendations on patient education in the context of biological therapy in CRSwNP. Expert consensus statements were developed to help shape future perspectives for the improvement of patient education. Review of the literature revealed a lack of data on current practices, patient's and health-care professional's needs and efficacy of different interventions in educating patients on biological therapy in CRSwNP. This EAACI Position Paper contains an overview of the relevance of different aspects of patient education in chronic diseases and general implications on their integration into the treatment of patients with CRSwNP. Further research on the efficacy of educational interventions for biologica",
+"journal": {
+"iso_abbreviation": "Allergy",
+"title": "Allergy"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Bärhold",
+"fore_name": "Friederike",
+"affiliations": [
+"Center for Allergy and Rhinology, Wiesbaden, Germany."
+]
+},
+{
+"last_name": "Klimek",
+"fore_name": "Ludger",
+"affiliations": [
+"Center for Allergy and Rhinology, Wiesbaden, Germany."
+]
+},
+{
+"last_name": "Arasi",
+"fore_name": "Stefania",
+"affiliations": [
+"Translational Research in Pediatric Specialties Area, Division of Allergy, Bambino Gesù Children's Hospital, IRCCS, Rome, Italy."
+]
+},
+{
+"last_name": "Hox",
+"fore_name": "Valerie",
+"affiliations": [
+"Department of Otorhinolaryngology, Cliniques Universitaires Saint-Luc, Brussels, Belgium."
+]
+},
+{
+"last_name": "Toppila-Salmi",
+"fore_name": "Sanna",
+"affiliations": [
+"Department of Otorhinolaryngology, University of Eastern Finland, Joensuu and Kuopio, Finland.",
+"Finland and Wellbeing Services County of Pohjois-Savo, Kuopio, Finland.",
+"Department of Allergology, Inflammation Center, Helsinki University Hospital and University of Helsinki, Helsinki, Finland."
+]
+},
+{
+"last_name": "Palomares",
+"fore_name": "Oscar",
+"affiliations": [
+"Department of Biochemistry and Molecular Biology, School of Chemistry, Complutense University, Madrid, Spain."
+]
+},
+{
+"last_name": "Chaker",
+"fore_name": "Adam",
+"affiliations": [
+"TUM School of Medicine, Klinikum Rechts der Isar, Technical University of Munich, Munich, Germany."
+]
+},
+{
+"last_name": "Cuevas",
+"fore_name": "Mandy",
+"affiliations": [
+"Faculty of Medicine and University Hospital Carl Gustav Carus, Department of Otorhinolaryngology, Head and Neck Surgery, TUD Dresden University of Technology, Dresden, Germany."
+]
+},
+{
+"last_name": "Laudien",
+"fore_name": "Martin",
+"affiliations": [
+"Department of Otorhinolaryngology, Head-Neck Surgery, University Hospital Schleswig-Holstein, Campus Kiel, Christian-Albrechts-University Kiel, Kiel, Germany."
+]
+},
+{
+"last_name": "Hackenberg",
+"fore_name": "Stephan",
+"affiliations": [
+"Department of Oto-Rhino-Laryngology, Head and Neck Surgery, University Hospital Würzburg, Würzburg, Germany."
+]
+},
+{
+"last_name": "Reitsma",
+"fore_name": "Sietze",
+"affiliations": [
+"Department of Otorhinolaryngology/Head-Neck Surgery, Amsterdam University Medical Center, University of Amsterdam, Amsterdam, the Netherlands."
+]
+},
+{
+"last_name": "Eguiluz-Gracia",
+"fore_name": "Ibon",
+"affiliations": [
+"Allergy Unit, Hospital Regional Universitario de Malága, Malaga, Spain.",
+"Allergy Group, Biomedical Research Institute of Malaga (IBIMA)-BIONAND Platform, RICORS Inflammatory Diseases, Malaga, Spain."
+]
+},
+{
+"last_name": "van Drunen",
+"fore_name": "Cornelis",
+"affiliations": [
+"Department of Otorhinolaryngology/Head and Neck Surgery, Amsterdam UMC Location Vrije Universiteit Amsterdam, Amsterdam, the Netherlands."
+]
+},
+{
+"last_name": "Gevaert",
+"fore_name": "Philippe",
+"affiliations": [
+"Upper Airways Research Laboratory, Department of Otorhinolaryngology, Ghent University, Ghent, Belgium."
+]
+},
+{
+"last_name": "De Corso",
+"fore_name": "Eugenio",
+"affiliations": [
+"Department of Medicine and Surgery, Section of Otorhinolaryngology Ospedale Santa Maria Della Misericordia, University of Perugia, Perugia, Italy."
+]
+},
+{
+"last_name": "Maza-Solano",
+"fore_name": "Juan",
+"affiliations": [
+"Rhinology Unit, Department of Otolaryngology, Head and Neck Surgery, Virgen del Rocío University Hospital, Sevilla, Spain.",
+"Department of Surgery, University of Sevilla, Seville, Spain.",
+"QUIRONSALUD Sagrado Corazón Hospital, Sevilla, Spain."
+]
+},
+{
+"last_name": "Huber",
+"fore_name": "Patrick",
+"affiliations": [
+"Department of Otorhinolaryngology, Grosshadern Medical Center of the University of Munich, Munich, Germany."
+]
+},
+{
+"last_name": "Ziegelmayer",
+"fore_name": "Petra",
+"affiliations": [
+"Competence Center for Allergology and Immunology, Karl Landsteiner University, Krems, Austria."
+]
+},
+{
+"last_name": "Mullol",
+"fore_name": "Joaquim",
+"affiliations": [
+"Rhinology Unit and Smell Clinic, Department of Otorhinolaryngology, Hospital Clínic Barcelona, FRCB-IDIBAPS, CIBERES, University of Barcelona, Barcelona, Catalonia, Spain."
+]
+},
+{
+"last_name": "Hagemann",
+"fore_name": "Jan",
+"affiliations": [
+"Center for Allergy and Rhinology, Wiesbaden, Germany."
+]
+},
+{
+"last_name": "Gröger",
+"fore_name": "Moritz",
+"affiliations": [
+"Department of Otorhinolaryngology, Grosshadern Medical Center of the University of Munich, Munich, Germany."
+]
+},
+{
+"last_name": "Ollert",
+"fore_name": "Markus",
+"affiliations": [
+"Department of Infection and Immunity, Luxembourg Institute of Health (LIH), Esch-sur-Alzette, Luxembourg."
+]
+},
+{
+"last_name": "Shamji",
+"fore_name": "Mohamed",
+"affiliations": [
+"National Heart and Lung Institute, Imperial College London, London, UK.",
+"NIHR Imperial Biomedical Research Centre, London, UK."
+]
+},
+{
+"last_name": "Soyka",
+"fore_name": "Michael B",
+"affiliations": [
+"Department of Otorhinolaryngology-HNS, University Hospital of Zurich, University of Zurich, Zurich, Switzerland."
+]
+},
+{
+"last_name": "Ernst",
+"fore_name": "Benjamin P",
+"affiliations": [
+"Department of Otolaryngology, University Medical Center Frankfurt Am Main, Frankfurt am Main, Germany."
+]
+},
+{
+"last_name": "Sokolowska",
+"fore_name": "Milena",
+"affiliations": [
+"Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Davos, Switzerland."
+]
+},
+{
+"last_name": "Lundberg",
+"fore_name": "Marie",
+"affiliations": [
+"Department of Otorhinolaryngology-Head and Neck Surgery, Helsinki University Hospital, Helsinki, Finland."
+]
+},
+{
+"last_name": "Ryser",
+"fore_name": "Fabio S",
+"affiliations": [
+"Department of Rheumatology and Immunology, Inselspital Bern, University Hospital Bern, University of Bern, Bern, Switzerland.",
+"Graduate School for Health Sciences, University of Bern, Bern, Switzerland."
+]
+},
+{
+"last_name": "Akdis",
+"fore_name": "Mübeccel",
+"affiliations": [
+"Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Davos, Switzerland."
+]
+},
+{
+"last_name": "Hoffmann",
+"fore_name": "Thomas K",
+"affiliations": [
+"Department of Otorhinolaryngology and Head and Neck Surgery, Head and Neck Cancer Center of the Comprehensive Cancer Center Ulm, University Medical Center Ulm, Ulm, Germany."
+]
+},
+{
+"last_name": "Beutner",
+"fore_name": "Caroline",
+"affiliations": [
+"Department of Dermatology, Venereology and Allergology, University Medical Center Göttingen, Göttingen, Germany."
+]
+},
+{
+"last_name": "Ceylan",
+"fore_name": "Ozlem",
+"affiliations": [
+"Living With Allergy Association, Istanbul, Turkey."
+]
+},
+{
+"last_name": "Albrecht",
+"fore_name": "Tobias",
+"affiliations": [
+"Department of Otorhinolaryngology, Head and Neck Surgery, University of Tübingen Medical Center, Tübingen, Germany."
+]
+},
+{
+"last_name": "Baumann",
+"fore_name": "Ingo",
+"affiliations": [
+"Department of Otorhinolaryngology, University Hospital Heidelberg, Heidelberg, Germany."
+]
+},
+{
+"last_name": "Lee",
+"fore_name": "Stella E",
+"affiliations": [
+"Division of Otolaryngology-Head and Neck Surgery, Brigham and Women's Hospital, Boston, Massachusetts, USA."
+]
+},
+{
+"last_name": "Karavelia",
+"fore_name": "Aspasia",
+"affiliations": [
+"ENT Department, General Hospital of Kalamata, Kalamata, Greece."
+]
+},
+{
+"last_name": "Moreira",
+"fore_name": "André",
+"affiliations": [
+"EPIUnit-Institute of Public Health, Laboratory for Integrative and Translational Research in Population Health (ITR), University of Porto, Porto, Portugal.",
+"Serviço de Imunoalergologia, Centro Hospitalar Universitário São João, Porto, Portugal.",
+"Basic and Clinical Immunology Unit, Department of Pathology, Faculty of Medicine, University of Porto, Porto, Portugal."
+]
+},
+{
+"last_name": "Feleszko",
+"fore_name": "Wojciech",
+"affiliations": [
+"Department of Pediatric Pneumonology and Allergy, Medical University of Warsaw, Warsaw, Poland."
+]
+},
+{
+"last_name": "Wang",
+"fore_name": "De Yun",
+"affiliations": [
+"Department of Otolaryngology, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Republic of Singapore."
+]
+},
+{
+"last_name": "Hoffmann",
+"fore_name": "Anna S",
+"affiliations": [
+"Department of Otolaryngology, University Medical Center Hamburg Eppendorf, Hamburg, Germany."
+]
+},
+{
+"last_name": "Betz",
+"fore_name": "Christian S",
+"affiliations": [
+"Ear, Nose and Throat Department, Guys and St. Thomas Hospital, London, UK."
+]
+},
+{
+"last_name": "Hopkins",
+"fore_name": "Claire",
+"affiliations": [
+"Department of Otorhinolaryngology, Head and Neck Surgery, Section of Rhinology and Allergy, University Hospital Marburg, Philipps-Universität Marburg, Marburg, Germany."
+]
+},
+{
+"last_name": "Pfaar",
+"fore_name": "Oliver",
+"affiliations": [
+"Department of Otorhinolaryngology, Head and Neck Surgery, Section of Rhinology and Allergy, University Hospital Marburg, Philipps-Universität Marburg, Marburg, Germany."
+]
+},
+{
+"last_name": "Peters",
+"fore_name": "Anju Tripathi",
+"affiliations": [
+"Feinberg School of Medicine, Northwestern University, Chicago, Illinois, USA."
+]
+},
+{
+"last_name": "Becker",
+"fore_name": "Sven",
+"affiliations": [
+"Department of Otorhinolaryngology, Head and Neck Surgery, University of Tübingen Medical Center, Tübingen, Germany."
+]
+},
+{
+"last_name": "Van Gerven",
+"fore_name": "Laura",
+"affiliations": [
+"Department of Otorhinolaryngology, Head and Neck Surgery, University Hospitals Leuven, Leuven, Belgium.",
+"Department of Microbiology, Immunology and Transplantation, Allergy and Clinical Immunology Research Unit, KU Leuven, Leuven, Belgium."
+]
+},
+{
+"last_name": "Schiappoli",
+"fore_name": "Michele",
+"affiliations": [
+"Allergy Unit and Asthma Center, Integrated University Hospital of Verona, Verona, Italy."
+]
+},
+{
+"last_name": "Gane",
+"fore_name": "Simon",
+"affiliations": [
+"Royal National Ear, Nose and Throat and Eastman Dental Hospital, University College London Hospitals NHS Trust, London, UK."
+]
+},
+{
+"last_name": "Fokkens",
+"fore_name": "Wytske",
+"affiliations": [
+"Department of Otorhinolaryngology/Head and Neck Surgery, Amsterdam UMC Location Vrije Universiteit Amsterdam, Amsterdam, the Netherlands."
+]
+},
+{
+"last_name": "Smolinska",
+"fore_name": "Sylwia",
+"affiliations": [
+"Department of Clinical Immunology, Faculty of Medicine, Wroclaw Medical University, Wroclaw, Poland."
+]
+},
+{
+"last_name": "Del Giacco",
+"fore_name": "Stefano",
+"affiliations": [
+"Department of Medical Sciences and Public Health, University of Cagliari, Monserrato, Italy."
+]
+},
+{
+"last_name": "Bonadonna",
+"fore_name": "Patrizia",
+"affiliations": [
+"Allergy Unit, University Hospital of Verona, Verona, Italy."
+]
+},
+{
+"last_name": "Gelincik",
+"fore_name": "Asli",
+"affiliations": [
+"Division of Immunology and Allergic Diseases, Department of Internal Medicine, Istanbul Faculty of Medicine, Istanbul University, Istanbul, Turkey."
+]
+},
+{
+"last_name": "Bousquet",
+"fore_name": "Jean",
+"affiliations": [
+"Institute of Allergology, Charité-Universitätsmedizin Berlin, Corporate Member of Freie Universität Berlin and Humboldt-Universität Zu Berlin, Berlin, Germany.",
+"Fraunhofer Institute for Translational Medicine and Pharmacology ITMP, Immunology and Allergology, Berlin, Germany.",
+"ARIA (Allergic Rhinitis and Its Impact on Asthma), Montpellier, France."
+]
+},
+{
+"last_name": "Akdis",
+"fore_name": "Cezmi A",
+"affiliations": [
+"Swiss Institute of Allergy and Asthma Research (SIAF), University of Zurich, Davos, Switzerland.",
+"Christine Kühne-Center for Allergy Research and Education, Davos, Switzerland."
+]
+},
+{
+"last_name": "Torres Jaén",
+"fore_name": "Maria J",
+"affiliations": [
+"Allergy Unit, Hospital Regional Universitario de Malága, Malaga, Spain.",
+"Allergy Group, Biomedical Research Institute of Malaga (IBIMA)-BIONAND Platform, RICORS Inflammatory Diseases, Malaga, Spain.",
+"Departamento de Medicina, University of Malaga (UMA), Malaga, Spain."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"bio"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "Un groupe d'experts propose des recommandations sur l'éducation thérapeutique et la prise de décision partagée pour les biothérapies de la polypose nasosinusienne.",
+"fr_long": "La rhinosinusite chronique avec polypose nasosinusienne est une maladie inflammatoire fréquente touchant une part significative de la population européenne. Les médicaments biologiques constituent une option thérapeutique nouvelle mais nécessitent souvent des injections régulières à vie, posant des défis d'observance. Une revue de la littérature a été menée pour analyser les préoccupations des patients et l'efficacité des interventions éducatives. Sur cette base, un panel d'experts a rédigé des recommandations pour améliorer la prise de décision partagée concernant ces traitements."
+},
+{
+"identifiers": {
+"pmid": "43250828",
+"doi": "10.1016/j.bbi.2026.107350"
+},
+"title": "Maternal immune activation imprints postnatal Treg insufficiency driving meningeal neuroinflammation and reversible autistic behaviors in mice and humans.",
+"abstract": "Maternal immune activation (MIA) during pregnancy induces autism spectrum disorder (ASD)-like phenotypes in offspring. While maternal IL-17 signaling has been implicated in prenatal brain alterations, the postnatal mechanisms sustaining this phenotype remain unknown. Here, we show that MIA in mice imprints a persistent postnatal insufficiency of regulatory T cells (Tregs) in offspring, characterized by altered DNA methylation, transcriptional dysregulation, and impaired in vivo suppressive function. This Treg insufficiency drives sustained meningeal inflammation marked by infiltration of neutrophils and IL-17-producing immune cells, resulting in region-specific alterations in brain structure and functional connectivity. Functional MRI revealed hypoconnectivity in sensory networks together with hyperconnectivity in regions involved in emotional regulation, reward processing, and interhemispheric cognitive and motor integration. Postnatal stimulation of endogenous Tregs with low-dose interleukin-2 (IL-2) in MIA offspring expanded meningeal Tregs, eliminated IL-17-producing cells, resolved meningeal inflammation, improved brain connectivity, and mitigated most MIA-induced ASD-like behaviors in adulthood. Extending these findings to humans, two children with ASD associated with documented maternal immune activation, and who had no significant clinical improvements despite several years of standard care, received treatment with low-dose IL-2 for six months. Treatment expanded circ",
+"journal": {
+"iso_abbreviation": "Brain Behav Immun",
+"title": "Brain, behavior, and immunity"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Ellul",
+"fore_name": "Pierre",
+"affiliations": [
+"Sorbonne Université, INSERM, Immunology-Immunopathology-Immunotherapy (i3), F-75005, Paris, France; Université Paris-Cite, Child and Adolescent Psychiatry Department and Child Brain Institute, Robert Debré Hospital; AP-HP, F-75019, Paris, France."
+]
+},
+{
+"last_name": "Fourcade",
+"fore_name": "Gwladys",
+"affiliations": [
+"Sorbonne Université, INSERM, Immunology-Immunopathology-Immunotherapy (i3), F-75005, Paris, France."
+]
+},
+{
+"last_name": "Klatzmann",
+"fore_name": "Ulysse",
+"affiliations": [
+"Université Paris Cité, INCC UMR 8002, 75006, Paris, France; Bristol Computational Neuroscience Unit, School of Engineering Mathematics and Technology, University of Bristol, Bristol BS8 1UB, UK."
+]
+},
+{
+"last_name": "Mhanna",
+"fore_name": "Vanessa",
+"affiliations": [
+"Sorbonne Université, INSERM, Immunology-Immunopathology-Immunotherapy (i3), F-75005, Paris, France; AP-HP, Clinical Investigation Center for Biotherapy and Immunology (CIC-BTi), Pitié-Salpêtrière University Hospital, F-75013, Paris, France."
+]
+},
+{
+"last_name": "Coatnoan",
+"fore_name": "Nicolas",
+"affiliations": [
+"AP-HP, Clinical Investigation Center for Biotherapy and Immunology (CIC-BTi), Pitié-Salpêtrière University Hospital, F-75013, Paris, France."
+]
+},
+{
+"last_name": "Bodula",
+"fore_name": "Susana",
+"affiliations": [
+"Department of Neuropathology Raymond Escourolle, AP-HP, Pitié-Salpêtrière University Hospital, F-75013, Paris, France."
+]
+},
+{
+"last_name": "Seilhean",
+"fore_name": "Danielle",
+"affiliations": [
+"Department of Neuropathology Raymond Escourolle, AP-HP, Pitié-Salpêtrière University Hospital, F-75013, Paris, France."
+]
+},
+{
+"last_name": "Maruani",
+"fore_name": "Anna",
+"affiliations": [
+"Université Paris-Cite, Child and Adolescent Psychiatry Department and Child Brain Institute, Robert Debré Hospital; AP-HP, F-75019, Paris, France."
+]
+},
+{
+"last_name": "Marot",
+"fore_name": "Marion",
+"affiliations": [
+"Université Paris-Cite, Child and Adolescent Psychiatry Department and Child Brain Institute, Robert Debré Hospital; AP-HP, F-75019, Paris, France."
+]
+},
+{
+"last_name": "Kerebel",
+"fore_name": "Sophie",
+"affiliations": [
+"Université Paris-Cite, Child and Adolescent Psychiatry Department and Child Brain Institute, Robert Debré Hospital; AP-HP, F-75019, Paris, France."
+]
+},
+{
+"last_name": "Mouton",
+"fore_name": "Laura",
+"affiliations": [
+"Institut du cerveau et de la Moelle Epinière (ICM), Pitié-Salpêtrière University Hospital, F-75013, Paris, France."
+]
+},
+{
+"last_name": "Marguerit",
+"fore_name": "Gwendolyn",
+"affiliations": [
+"Sorbonne Université, INSERM, Immunology-Immunopathology-Immunotherapy (i3), F-75005, Paris, France."
+]
+},
+{
+"last_name": "Delorme",
+"fore_name": "Richard",
+"affiliations": [
+"Université Paris-Cite, Child and Adolescent Psychiatry Department and Child Brain Institute, Robert Debré Hospital; AP-HP, F-75019, Paris, France."
+]
+},
+{
+"last_name": "Mi",
+"fore_name": "Tian",
+"affiliations": [
+"Immunology, MS 351, St. Jude Children's Research Hospital, Memphis, USA."
+]
+},
+{
+"last_name": "Youngblood",
+"fore_name": "Ben",
+"affiliations": [
+"Immunology, MS 351, St. Jude Children's Research Hospital, Memphis, USA."
+]
+},
+{
+"last_name": "Rosenzwajg",
+"fore_name": "Michelle",
+"affiliations": [
+"Sorbonne Université, INSERM, Immunology-Immunopathology-Immunotherapy (i3), F-75005, Paris, France; AP-HP, Clinical Investigation Center for Biotherapy and Immunology (CIC-BTi), Pitié-Salpêtrière University Hospital, F-75013, Paris, France."
+]
+},
+{
+"last_name": "Tchitchek",
+"fore_name": "Nicolas",
+"affiliations": [
+"Sorbonne Université, INSERM, Immunology-Immunopathology-Immunotherapy (i3), F-75005, Paris, France."
+]
+},
+{
+"last_name": "Klatzmann",
+"fore_name": "David",
+"affiliations": [
+"Sorbonne Université, INSERM, Immunology-Immunopathology-Immunotherapy (i3), F-75005, Paris, France; AP-HP, Clinical Investigation Center for Biotherapy and Immunology (CIC-BTi), Pitié-Salpêtrière University Hospital, F-75013, Paris, France. Electronic address: david.klatzmann@sorbonne-universite.fr."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"bio"
+],
+"got": "2026-12-30",
+"sources": [
+"PubMed"
+],
+"fr": "L'activation immunitaire maternelle induit une insuffisance postnatale en lymphocytes T régulateurs, provoquant une neuroinflammation méningée et des comportements autistiques.",
+"fr_long": "L'activation immunitaire maternelle pendant la grossesse induit des phénotypes s'apparentant aux troubles du spectre autistique chez la progéniture. Les mécanismes postnatales soutenant ce phénotype restant inconnus, les chercheurs ont analysé l'impact de l'activation immunitaire chez la souris. Ils ont découvert qu'elle imprime une insuffisance persistante des lymphocytes T régulateurs caractérisée par une fonction suppressive altérée. Cette insuffisance entraîne une inflammation méningée soutenue et des altérations structurelles cérébrales réversibles chez les modèles étudiés."
+},
+{
+"identifiers": {
+"pmid": "43251035",
+"doi": "10.1111/vox.70447",
+"openalex": "W7254151018"
+},
+"title": "Pathways to plasma‐derived medicinal products: A report synthesised from the 4th Biennial IPFA / EBA Symposium on Plasma Collection and Supply, Leuven, Belgium, 11–12 February 2026",
+"abstract": "This paper reports on the 4th Biennial Symposium on Plasma Collection and Supply, organised jointly by the International Plasma and Fractionation Association (IPFA) and the European Blood Alliance (EBA) during 11-12 February 2026 in Leuven, Belgium. The Symposium addressed issues around the demand, supply and strategic contributions of plasma-derived medicinal products (PDMPs) as essential contributors to public health, through covering plasma and product chain practices and public sector strategies. Extensive discussions focused on the plasma collection efforts of different European countries and their positioning in the collective effort towards strategic independence from PDMPs generated from the commercial free market. The continuing focus on the supply and demand of immunoglobulin (Ig) was analysed and related to emerging alternative technologies as well as to innovations in plasma fractionation, some of which promise a better yield of Ig. The particular aspects of accessing hyperimmune Igs, including the need to enhance the generation of anti-D Ig, were also examined. A number of key principles were extracted from the presentations and the resulting discussions, which are presented as options for the future direction of Europe's public plasma economy. The overall objective was to ensure patient access to plasma medicines and to strengthen strategic independence for the entire supply chain.",
+"journal": {
+"iso_abbreviation": "Vox Sanguinis",
+"title": "Vox Sanguinis"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "28"
+},
+"authors": [
+{
+"last_name": "Farrugia",
+"fore_name": "Albert",
+"affiliations": [
+"International Plasma and Fractionation Association  Amsterdam The Netherlands",
+"School of Biomedical Sciences The University of Western Australia  Crawley, Perth Western Australia Australia"
+]
+},
+{
+"last_name": "Bonsdorff",
+"fore_name": "Leni von",
+"affiliations": [
+"International Plasma and Fractionation Association  Amsterdam The Netherlands"
+]
+},
+{
+"last_name": "O'Leary",
+"fore_name": "Peter",
+"affiliations": [
+"European Blood Alliance  Brussels Belgium"
+]
+},
+{
+"last_name": "Rossi",
+"fore_name": "Francoise",
+"affiliations": [
+"International Plasma and Fractionation Association  Amsterdam The Netherlands"
+]
+},
+{
+"last_name": "Soerensen",
+"fore_name": "Betina S.",
+"affiliations": [
+"Department of Clinical Immunology Aalborg University Hospital  Aalborg Denmark"
+]
+},
+{
+"last_name": "Burnouf",
+"fore_name": "Thierry",
+"affiliations": [
+"Graduate Institute of Biomedical Materials and Tissue Engineering, College of Biomedical Engineering Taipei Medical University  New Taipei City Taiwan",
+"International PhD Program in Biomedical Engineering, College of Biomedical Engineering Taipei Medical University  New Taipei City Taiwan"
+]
+},
+{
+"last_name": "Pinachyan",
+"fore_name": "Karen",
+"affiliations": [
+"Medical and Regulatory Affairs, LFB  Puteaux France"
+]
+},
+{
+"last_name": "Patrassi",
+"fore_name": "Maria Gabriella",
+"affiliations": [
+"Public and Private Partnerships, CSL  Milan Italy"
+]
+},
+{
+"last_name": "Walsemann",
+"fore_name": "Stephan",
+"affiliations": [
+"Scinomed Ltd  Harrogate UK"
+]
+},
+{
+"last_name": "Candura",
+"fore_name": "Fabio",
+"affiliations": [
+"National Blood Centre  Rome Italy"
+]
+},
+{
+"last_name": "Salaverri",
+"fore_name": "Iñigo",
+"affiliations": [
+"Basque Centre for Blood and Tissues  Puteaux France"
+]
+},
+{
+"last_name": "Mörk",
+"fore_name": "Lisa-Mari",
+"affiliations": [
+"National Donation Centre, The National Board of Health and Welfare  Stockholm Sweden"
+]
+},
+{
+"last_name": "Tiberghien",
+"fore_name": "Pierre",
+"affiliations": [
+"Etablissement Français du Sang  La Plaine St Denis France",
+"Université Marie et Louis Pasteur, UMR RIGHT  Besançon France"
+]
+},
+{
+"last_name": "Hurk",
+"fore_name": "Katja van den",
+"affiliations": [
+"Amsterdam Public Health Research Institute, Amsterdam UMC  Amsterdam The Netherlands",
+"Department of Public and Occupational Health Amsterdam UMC  Amsterdam The Netherlands",
+"Donor Health, Department of Research Sanquin Blood Supply Foundation  Amsterdam The Netherlands"
+]
+},
+{
+"last_name": "Detmers",
+"fore_name": "Frank",
+"affiliations": [
+"Thermo Fisher Scientific  Waltham Massachusetts USA"
+]
+},
+{
+"last_name": "Vandekerckhove",
+"fore_name": "Philippe G.",
+"affiliations": [
+"Belgian Red Cross Flanders  Mechelen Belgium",
+"Blood Transfusion Service, Belgian Red Cross Flemish Region  Mechelen Belgium"
+]
+},
+{
+"last_name": "López-Santos",
+"fore_name": "Diego",
+"affiliations": [
+"International Federation of Blood Donor Organisations  Monaco Monaco"
+]
+},
+{
+"last_name": "Steffan",
+"fore_name": "Alexander",
+"affiliations": [
+"Plasma Business Unit, Haemonetics  Boston Massachusetts USA"
+]
+},
+{
+"last_name": "Seifert",
+"fore_name": "Alexander",
+"affiliations": [
+"Analytical Development, LFB  Puteaux France"
+]
+},
+{
+"last_name": "Forde",
+"fore_name": "Richard",
+"affiliations": [
+"European Directorate for the Quality of Medicines & Healthcare Strasbourg France"
+]
+},
+{
+"last_name": "Hotchko",
+"fore_name": "Matthew",
+"affiliations": [
+"Marketing Research Bureau  Hartford Connecticut USA"
+]
+},
+{
+"last_name": "Curling",
+"fore_name": "John M.",
+"affiliations": [
+"John Curling Consulting AB  Uppsala Sweden"
+]
+},
+{
+"last_name": "Bocquet",
+"fore_name": "Thibaut",
+"affiliations": [
+"EFS Headquarters, La Plaine Saint‐Denis Cedex  Saint‐Denis France"
+]
+},
+{
+"last_name": "Reimers",
+"fore_name": "Mirjam",
+"affiliations": [
+"Sanquin Blood Supply Foundation  Amsterdam The Netherlands"
+]
+},
+{
+"last_name": "White",
+"fore_name": "Jenny",
+"affiliations": [
+"International Society for Blood Transfusion  Amsterdam The Netherlands"
+]
+},
+{
+"last_name": "Najdovski",
+"fore_name": "Tomé",
+"affiliations": [
+"Blood Transfusion Service, Belgian Red Cross, French Speaking Community  Namur Belgium"
+]
+},
+{
+"last_name": "Ooghe",
+"fore_name": "Erwin",
+"affiliations": [
+"KU Leuven  Leuven Belgium"
+]
+},
+{
+"last_name": "Tonn",
+"fore_name": "Torsten",
+"affiliations": [
+"German Red Cross Blood Donation Service Baden‐Württemberg‐Hessen gGmbH, Institute for Transfusion Medicine Frankfurt/M  Frankfurt Germany"
+]
+}
+],
+"source": "OpenAlex",
+"themes": [
+"bio"
+],
+"got": "2026-12-30",
+"sources": [
+"OpenAlex"
+],
+"fr": "Un rapport de symposium examine les pratiques de collecte du plasma et les stratégies pour assurer l'approvisionnement en médicaments dérivés du plasma en Europe.",
+"fr_long": "Cet article rapporte les échanges du quatrième symposium bisannuel organisé par l'IPFA et l'EBA concernant la collecte et l'approvisionnement en plasma. L'événement a examiné la demande, l'offre et les contributions stratégiques des médicaments dérivés du plasma essentiels pour la santé publique. Les discussions ont porté sur les pratiques de la chaîne de produits et les stratégies du secteur public. Des efforts particuliers ont été partagés pour progresser vers l'indépendance stratégique européenne en matière de produits sanguins."
+},
+{
+"identifiers": {
+"pmid": "43250726",
+"doi": "10.1055/a-3037-6921"
+},
+"title": "Are Soluble Platelet Biomarkers Valid Surrogates for Platelet Function Tests? A Systematic Review and Individual Patient Data Meta-analysis.",
+"abstract": "Soluble platelet-derived biomarkers are widely used as surrogates for platelet reactivity, but whether they reflect the reactivity captured by platelet function tests (PFT) has not been systematically assessed. To determine the strength of the association between soluble platelet-derived biomarkers and platelet reactivity measured by PFT in cardiovascular patients. We conducted a systematic review and individual patient data meta-analysis. Embase, Web of Science and PubMed were searched for studies reporting both a soluble platelet biomarker and a PFT in patients with cardiovascular disease. Corresponding authors were invited to contribute individual patient data. Associations were quantified by Spearman correlation. Nine studies provided data, yielding six cohorts and 1,415 patients. Three biomarkers were analyzable: soluble P-selectin (sCD62P), soluble CD40 ligand (sCD40L) and platelet factor 4 (PF4). Across 13 estimable biomarker-PFT pairs, correlations were consistently weak (rho -0.07 to 0.20). Only sCD62P with arachidonic acid-induced Multiplate aggregation remained significant after correction (rho 0.19, 95% CI 0.13-0.26, n=886), corresponding to less than 5% of shared variance. Pooled correlation within the thromboxane-pathway PFT was 0.09 (95% CI 0.05-0.14), and null for the ADP pathway (-0.02, 95% CI -0.12 to 0.09). Neither sCD40L nor PF4 correlated with any PFT. No effect modification by sex, age, antiplatelet therapy, C-reactive protein, sample matrix, current smo",
+"journal": {
+"iso_abbreviation": "Thromb Haemost",
+"title": "Thrombosis and haemostasis"
 },
 "publication_date": {
 "year": "2026",
@@ -26,84 +3541,85 @@
 "last_name": "Fontana",
 "fore_name": "Pierre",
 "affiliations": [
-"Hopitaux Universitaires Geneve, GE, Switzerland, Geneva"
+"Hopitaux Universitaires Geneve, GE, Switzerland, Geneva."
 ]
 },
 {
 "last_name": "Combescure",
 "fore_name": "Christophe",
 "affiliations": [
-"University of Geneva, Clinical Research Centre, Geneva University Hospitals, GE, Switzerland"
+"University of Geneva, Clinical Research Centre, Geneva University Hospitals, Department of Community Health and Medicine, GE, Switzerland, Geneva."
 ]
 },
 {
 "last_name": "Grove",
 "fore_name": "Erik Lerkevang",
 "affiliations": [
-"Aarhus University Hospital, DK, Denmark"
+"Aarhus University Hospital, Department of Cardiology and Department of Clinical Medicine, DK, Denmark, Aarhus."
 ]
 },
 {
 "last_name": "Brunner",
 "fore_name": "Stefan",
 "affiliations": [
-"LMU University Hospital, Ludwig-Maximilians-University Munich, Germany"
+"LMU University Hospital, Ludwig-Maximilians-University Munich, Department of Medicine I, Germany, Munich."
 ]
 },
 {
 "last_name": "Dikshit",
 "fore_name": "Madhu",
 "affiliations": [
-"CSIR - Central Drug Research Institute, Uttar Pradesh, India, Lucknow"
+"CSIR - Central Drug Research Institute, National Science Chair (ANRF), Uttar Pradesh, India, Lucknow."
 ]
 },
 {
 "last_name": "Lee",
-"fore_name": "Craig R.",
+"fore_name": "Craig Richard",
 "affiliations": [
-"University of North Carolina at Chapel Hill, North Carolina, United States"
+"University of North Carolina at Chapel Hill, Eshelman School of Pharmacy, North Carolina, United States, Chapel Hill."
 ]
 },
 {
 "last_name": "Ramotowski",
-"fore_name": "Bogumił",
+"fore_name": "Bogumil",
 "affiliations": [
-"Centre of Postgraduate Medical Education, Grochowski Hospital, Masovian Voivodeship, Poland, Warsaw"
+"Centre of Postgraduate Medical Education, Grochowski Hospital, Department of Cardiology, Masovian Voivodeship, Poland, Warsaw."
 ]
 },
 {
 "last_name": "Yamazaki",
 "fore_name": "Masako",
 "affiliations": [
-"Chiba University, Chiba, Japan"
+"Chiba University, Department of Artificial Intelligence Medicine, Graduate School of Medicine, Chiba, Japan, Chiba."
 ]
 },
 {
 "last_name": "Christiansen",
 "fore_name": "Morten Krogh",
 "affiliations": [
-"Aarhus Universitet, Viborg Regional Hospital, Central Denmark Region, Denmark"
+"Aarhus Universitet, Viborg Regional Hospital, Department of Cardiology and Department of Clinical Medicine, Central Denmark Region, Denmark, Aarhus."
 ]
 },
 {
 "last_name": "Jourdi",
 "fore_name": "Georges",
 "affiliations": [
-"Hopital Lariboisiere, France, Paris",
-"Université Paris Descartes, Ile de France, France"
+"Université Paris Descartes, Inserm UMR_S 1144, Ile de France, France, Paris.",
+"Hopital Lariboisiere, Service d'Hématologie Biologique, France, Paris."
 ]
 }
 ],
-"source": "OpenAlex",
+"source": "PubMed",
 "themes": [
 "hemo"
 ],
+"fr": "Une méta-analyse évaluant si les biomarqueurs plaquettaires solubles remplacent valablement les tests de fonction plaquettaire chez les patients cardiovasculaires.",
 "got": "2026-12-29",
 "sources": [
+"PubMed",
 "OpenAlex"
 ],
-"fr": "Méta-analyse visant à déterminer si les biomarqueurs plaquettaires solubles remplacent valablement les tests de fonction plaquettaire.",
-"fr_long": "Les biomarqueurs solubles dérivés des plaquettes sont fréquemment utilisés comme substituts de la réactivité plaquettaire chez les patients cardiovasculaires. Les auteurs ont réalisé une revue systématique et une méta-analyse sur données individuelles pour évaluer la validité de cette substitution. Ils ont interrogé plusieurs bases de données bibliographiques pour corréler les dosages solubles aux tests fonctionnels classiques. L'analyse précise la pertinence réelle de ces biomarqueurs en pratique clinique."
+"fr_long": "Les biomarqueurs plaquettaires solubles sont fréquemment utilisés pour estimer la réactivité plaquettaire, mais leur équivalence avec les tests fonctionnels reste incertaine. Les auteurs ont mené une revue systématique et une méta-analyse de données individuelles pour quantifier cette association chez des patients atteints de maladies cardiovasculaires. Les recherches ont inclus plusieurs bases de données bibliographiques pour identifier les études pertinentes. L'objectif final est de déterminer la pertinence de l'utilisation de ces biomarqueurs en pratique clinique."
 },
 {
 "identifiers": {
@@ -837,15 +4353,14 @@
 },
 {
 "identifiers": {
-"pmid": "",
-"doi": "10.1136/bcr-2026-277120",
-"openalex": "W7254887555"
+"pmid": "43251183",
+"doi": "10.1136/bcr-2026-277120"
 },
-"title": "Recurrent abdominal pain and melaena after small bowel volvulus detorsion: consider superior mesenteric venous thrombosis",
-"abstract": "A previously healthy boy in middle childhood presented with acute abdominal pain, vomiting and failure to pass stool or flatus. The initial contrast-enhanced CT demonstrated small bowel obstruction with absent enhancement of the ileum and distal jejunum, prompting emergency laparotomy.",
+"title": "Recurrent abdominal pain and melaena after small bowel volvulus detorsion: consider superior mesenteric venous thrombosis.",
+"abstract": "",
 "journal": {
-"iso_abbreviation": "BMJ Case Reports",
-"title": "BMJ Case Reports"
+"iso_abbreviation": "BMJ Case Rep",
+"title": "BMJ case reports"
 },
 "publication_date": {
 "year": "2026",
@@ -857,56 +4372,57 @@
 "last_name": "Montazeaud",
 "fore_name": "Adrien",
 "affiliations": [
-"Pediatric Surgery, CHRU de Nancy, Nancy, France"
+"Pediatric Surgery, CHRU de Nancy, Nancy, France a.montazeaud@chru-nancy.fr."
 ]
 },
 {
 "last_name": "Pierson",
 "fore_name": "Ludovic",
 "affiliations": [
-"Vascular Medicine, CHRU de Nancy, Nancy, France"
+"Vascular Medicine, CHRU de Nancy, Nancy, France."
 ]
 },
 {
 "last_name": "Cherubin",
 "fore_name": "Tanguy",
 "affiliations": [
-"Pediatric Radiology, CHRU de Nancy, Nancy, France"
+"Pediatric Radiology, CHRU de Nancy, Nancy, France."
 ]
 },
 {
 "last_name": "Lemelle",
-"fore_name": "Jean‐Louis",
+"fore_name": "Jean-Louis",
 "affiliations": [
-"Pediatric Surgery, CHRU de Nancy, Nancy, France",
-"Regional Hospital Centre Metz-Thionville, Metz, France"
+"Pediatric Surgery, CHRU de Nancy, Nancy, France.",
+"Regional Hospital Centre Metz-Thionville, Metz, France."
 ]
 },
 {
 "last_name": "Lienard",
 "fore_name": "Julie",
 "affiliations": [
-"Pediatric Surgery, CHRU de Nancy, Nancy, France"
+"Pediatric Surgery, CHRU de Nancy, Nancy, France."
 ]
 },
 {
 "last_name": "Berte",
 "fore_name": "N",
 "affiliations": [
-"Pediatric Surgery, CHRU de Nancy, Nancy, France"
+"Pediatric Surgery, CHRU de Nancy, Nancy, France."
 ]
 }
 ],
-"source": "OpenAlex",
+"source": "PubMed",
 "themes": [
 "hemo"
 ],
+"fr": "Un cas clinique soulignant la thrombose veineuse mésentérique supérieure après une torsion du grêle.",
 "got": "2026-12-29",
 "sources": [
+"PubMed",
 "OpenAlex"
 ],
-"fr": "Rapport de cas soulignant la nécessité de suspecter une thrombose veineuse mésentérique supérieure après une torsion du grêle.",
-"fr_long": "Un garçon sans antécédents médicaux s'est présenté avec des douleurs abdominales aiguës et des vomissements nécessitant une laparotomie d'urgence. Le scanner initial a révélé une occlusion de l'intestin grêle associée à une absence de rehaussement de l'iléon et du jéjunum distal. Le suivi a mis en avant l'importance d'envisager une thrombose veineuse mésentérique supérieure devant des douleurs récurrentes après la détorsion. Cette complication vasculaire rare doit être repérée précocement pour éviter l'ischémie intestinale."
+"fr_long": "Un patient a présenté des douleurs abdominales récurrentes et un méléna après la détorsion d'un volvulus du grêle. Le diagnostic clinique met en avant la nécessité de suspecter une thrombose veineuse mésentérique supérieure devant ces symptômes. La prise en charge rapide de cette complication vasculaire est essentielle pour le pronostic du patient."
 },
 {
 "identifiers": {
@@ -995,7 +4511,8 @@
 ],
 "source": "OpenAlex",
 "themes": [
-"hemo"
+"hemo",
+"onco"
 ],
 "got": "2026-12-29",
 "sources": [
@@ -1329,7 +4846,8 @@
 ],
 "source": "OpenAlex",
 "themes": [
-"immuno"
+"immuno",
+"onco"
 ],
 "got": "2026-12-29",
 "sources": [

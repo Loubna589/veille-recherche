@@ -1,7 +1,679 @@
 {
-"generated": "2026-12-31",
-"erreurs": [],
+"generated": "2027-01-01",
+"erreurs": [
+"OpenAlex hemo : HTTP Error 429: Too Many Requests",
+"OpenAlex athero : HTTP Error 429: Too Many Requests",
+"OpenAlex immuno : HTTP Error 429: Too Many Requests",
+"OpenAlex onco : HTTP Error 429: Too Many Requests",
+"OpenAlex bio : HTTP Error 429: Too Many Requests"
+],
 "articles": [
+{
+"identifiers": {
+"pmid": "43261121",
+"doi": "10.1016/j.jpra.2026.11.024"
+},
+"title": "Kinesio Taping as an adjunct for resorption of a stable postoperative hematoma following prepectoral breast reconstruction: a case report.",
+"abstract": "Postoperative hematoma is a recognized complication following mastectomy with immediate breast reconstruction (IBR). Management is crucial to prevent infection, tissue necrosis, implant exposure, and compromised aesthetic outcomes. Conventional compression can be uncomfortable and may impair microcirculation. Kinesio Taping (KT) has emerged as a physiotherapy adjunct for edema and lymphatic drainage, but its role in early postoperative hematoma management remains unexplored. We report the case of a 42-year-old woman carrying a PALB2 mutation. She performed a bilateral risk-reducing mastectomy (RRM) associated with IBR by prepectoral implants. On postoperative day 1, she developed a left breast hematoma with hemodynamic stability. Initial non-invasive management included compressive dressing and temporary cessation of preventive anticoagulation. Despite transient improvement, a persistent hematoma remained at the left upper quadrant on postoperative day 15. KT was applied in a specific configuration by a specialized physiotherapist to facilitate hematoma drainage. Serial monitoring demonstrated progressive resorption of the collection without surgical intervention. At three-month follow-up, complete hematoma resolution was achieved, with excellent aesthetic outcomes and no compromise of the nipple-areolar complex. This case demonstrates KT as an adjunct to non-invasive management for stable, early postoperative hematomas after mastectomy with IBR. KT may promote dermal decompr",
+"journal": {
+"iso_abbreviation": "JPRAS Open",
+"title": "JPRAS open"
+},
+"publication_date": {
+"year": "2026",
+"month": "11",
+"day": "27"
+},
+"authors": [
+{
+"last_name": "Rousseau",
+"fore_name": "Raphaëlle",
+"affiliations": [
+"Département de Chirurgie Oncologique, CHU de Toulouse, Institut Universitaire du Cancer de Toulouse-Oncopole, Toulouse, France."
+]
+},
+{
+"last_name": "Marc",
+"fore_name": "Soule-Tholy",
+"affiliations": [
+"Département de Chirurgie Oncologique, CHU de Toulouse, Institut Universitaire du Cancer de Toulouse-Oncopole, Toulouse, France."
+]
+},
+{
+"last_name": "Eva",
+"fore_name": "Jouve",
+"affiliations": [
+"Département de Chirurgie Oncologique, Oncopole-Claudius Regaud, Institut Universitaire du Cancer de Toulouse-Oncopole, Toulouse, France."
+]
+},
+{
+"last_name": "Viey",
+"fore_name": "Aurore",
+"affiliations": [
+"Département de Chirurgie Oncologique, Oncopole-Claudius Regaud, Institut Universitaire du Cancer de Toulouse-Oncopole, Toulouse, France."
+]
+},
+{
+"last_name": "Gabrielle",
+"fore_name": "Selmes",
+"affiliations": [
+"Département de Chirurgie Oncologique, Oncopole-Claudius Regaud, Institut Universitaire du Cancer de Toulouse-Oncopole, Toulouse, France."
+]
+},
+{
+"last_name": "Vaysse",
+"fore_name": "Charlotte",
+"affiliations": [
+"University of Toulouse, CHU de Toulouse, Institut Universitaire du Cancer de Toulouse-Oncopole, Toulouse, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"hemo"
+],
+"got": "2027-01-01",
+"sources": [
+"PubMed"
+],
+"fr": "L'utilisation du Kinesio Taping pour résorber un hématome postopératoire après une reconstruction mammaire.",
+"fr_long": "L'hématome postopératoire est une complication fréquente après une mastectomie avec reconstruction mammaire immédiate. Une patiente de 42 ans a développé un hématome mammaire gauche après une chirurgie bilatérale de réduction de risque. Du Kinesio Taping a été appliqué pour favoriser le drainage lymphatique et réduire l'œdème sans nuire à la microcirculation. Cette approche physiothérapeutique offre une alternative confortable aux compressions classiques."
+},
+{
+"identifiers": {
+"pmid": "43262974",
+"doi": "10.1016/j.esmoop.2026.108657"
+},
+"title": "Optimizing systemic and multimodal approaches for the management of metastatic renal cell carcinoma: a European Delphi study.",
+"abstract": "Despite advances in renal cell carcinoma (RCC) management with immune checkpoint inhibitors (ICIs), areas such as optimal use of cytoreductive nephrectomy (CN), focal therapies, imaging, and treatment of rare histologies remain unclear. This study aimed to develop expert consensus on some areas of uncertainty in metastatic RCC management. A two-round online Delphi study was conducted from May 2025 to February 2026, using a 55-item questionnaire administered to 19 European oncology specialists from 13 countries. Consensus was set at ≥75% agreement; fair consensus at 60%-74%; none at <60%. Consensus statements addressed patient selection for CN, integration of focal therapies, histology-specific systemic treatment, and evidence-based imaging practices. Of 55 items, 42 (76.4%) achieved consensus, including 35 (63.6%) in the first round. Upfront CN was recommended in patients with a single International Metastatic RCC Database Consortium risk factor (79% agreement), a single metastasis (84%), or oligometastatic disease (100%). Deferred CN reached consensus in patients achieving complete or near-complete response to ICI therapy (84%). Focal therapy was recommended in oligoprogressive (100%) and oligometastatic disease (79%), with systemic therapy continued during focal interventions (79%-84%). Biopsy was recommended before focal treatment for metachronous metastases occurring >2 years after diagnosis (84%). First-line systemic therapy can be guided by metastatic site (95%), diseas",
+"journal": {
+"iso_abbreviation": "ESMO Open",
+"title": "ESMO open"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "31"
+},
+"authors": [
+{
+"last_name": "Bex",
+"fore_name": "A",
+"affiliations": [
+"Department of Urology, Division of Surgical Oncology, Netherlands Cancer Institute, Amsterdam, The Netherlands."
+]
+},
+{
+"last_name": "Grünwald",
+"fore_name": "V",
+"affiliations": [
+"Department of Medical Oncology and Urology, Carolus Institute for Urologic Oncology, University Hospital Essen, Essen, Germany."
+]
+},
+{
+"last_name": "de Velasco",
+"fore_name": "G",
+"affiliations": [
+"Department of Medical Oncology, University Hospital 12 de Octubre, Instituto de Investigación (imas12), Madrid, Spain."
+]
+},
+{
+"last_name": "Bamias",
+"fore_name": "A",
+"affiliations": [
+"Second Propaedeutic Department of Internal Medicine, Attikon University Hospital, National and Kapodistrian University of Athens, Athens, Greece."
+]
+},
+{
+"last_name": "Barthélémy",
+"fore_name": "P",
+"affiliations": [
+"Department of Medical Oncology, University Hospital Strasbourg, Strasbourg, France."
+]
+},
+{
+"last_name": "Bedke",
+"fore_name": "J",
+"affiliations": [
+"Department of Urology and Transplantation Surgery, Eva Mayr-Stihl Cancer Center, Stuttgart Klinikum Stuttgart, Stuttgart, Germany."
+]
+},
+{
+"last_name": "Fontes-Sousa",
+"fore_name": "M",
+"affiliations": [
+"Department of Medical Oncology, Hospital CUF Tejo, Lisbon, Portugal; Department of Medical Oncology, Hospital de São Francisco Xavier, Lisbon, Portugal."
+]
+},
+{
+"last_name": "Gross-Goupil",
+"fore_name": "M",
+"affiliations": [
+"Department of Medical Oncology, University Hospital of Bordeaux, Bordeaux, France."
+]
+},
+{
+"last_name": "Heinrich",
+"fore_name": "D",
+"affiliations": [
+"Department of Radiotherapy and Oncology and Centre for Palliative Care, Innlandet Hospital Trust HF, Gjøvik, Norway."
+]
+},
+{
+"last_name": "Melichar",
+"fore_name": "B",
+"affiliations": [
+"Department of Oncology, Faculty of Medicine and Dentistry, Palacký University Olomouc, Olomouc, Czech Republic."
+]
+},
+{
+"last_name": "Pickering",
+"fore_name": "L",
+"affiliations": [
+"Department of Medical Oncology, The Royal Marsden Hospital NHS Foundation Trust, London, UK."
+]
+},
+{
+"last_name": "Porta",
+"fore_name": "C",
+"affiliations": [
+"Interdisciplinary Department of Medicine, University of Bari \"A. Moro\" and Division of Medical Oncology, Azienda Ospedaliero-Universitaria Consorziale Policlinico di Bari, Bari, Italy."
+]
+},
+{
+"last_name": "Procopio",
+"fore_name": "G",
+"affiliations": [
+"Department of Medical Oncology, Fondazione IRCCS Istituto Nazionale dei Tumori of Milan, Milan, Italy."
+]
+},
+{
+"last_name": "Rottey",
+"fore_name": "S",
+"affiliations": [
+"Department of Medical Oncology, University Hospital Ghent, Ghent, Belgium."
+]
+},
+{
+"last_name": "Schmidinger",
+"fore_name": "M",
+"affiliations": [
+"Department of Urology, Comprehensive Cancer Center Medical University of Vienna, Vienna, Austria."
+]
+},
+{
+"last_name": "Suárez",
+"fore_name": "C",
+"affiliations": [
+"Department of Medical Oncology, Vall d'Hebron Institute of Oncology (VHIO), Hospital Universitari Vall d'Hebron, Vall d'Hebron Barcelona Campus, Barcelona, Spain."
+]
+},
+{
+"last_name": "Escudier",
+"fore_name": "B",
+"affiliations": [
+"Department of Oncology, Institute Gustave Roussy, Villejuif, France. Electronic address: escudier@gustaveroussy.fr."
+]
+},
+{
+"last_name": "Albiges",
+"fore_name": "L",
+"affiliations": [
+"Department of Oncology, Institute Gustave Roussy, Villejuif, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2027-01-01",
+"sources": [
+"PubMed"
+],
+"fr": "Un consensus européen Delphi sur la prise en charge multimodale du carcinome rénal métastatique.",
+"fr_long": "Malgré les progrès des inhibiteurs de points de contrôle immunitaire, certaines stratégies thérapeutiques pour le cancer du rein restent incertaines. Une méthode Delphi a permis de recueillir l'avis de dix-neuf experts européens en oncologie. L'objectif était d'établir des accords sur la néphrectomie cytoréductrice et l'utilisation de thérapies focales. Les recommandations obtenues visent à guider les cliniciens face à ces zones d'ombre."
+},
+{
+"identifiers": {
+"pmid": "43261547",
+"doi": "10.21037/tlcr-2026-1303"
+},
+"title": "Advanced pulmonary sarcomatoid carcinoma: from chemotherapy resistance to immunotherapy-based combinations.",
+"abstract": "",
+"journal": {
+"iso_abbreviation": "Transl Lung Cancer Res",
+"title": "Translational lung cancer research"
+},
+"publication_date": {
+"year": "2026",
+"month": "11",
+"day": "27"
+},
+"authors": [
+{
+"last_name": "Amrane",
+"fore_name": "Karim",
+"affiliations": [
+"Département d'Innovation Thérapeutique et des Essais Précoces (DITEP), Gustave Roussy, Université Paris Saclay, Villejuif, France.",
+"Laboratoire d'Imagerie Biomedicale Multimodale Paris-Saclay (BioMAPS), Université Paris-Saclay, Inserm, Centre National de la Recherche Scientifique, Commissariat à l'Energie Atomique, Villejuif, France."
+]
+},
+{
+"last_name": "Italiano",
+"fore_name": "Antoine",
+"affiliations": [
+"Département d'Innovation Thérapeutique et des Essais Précoces (DITEP), Gustave Roussy, Université Paris Saclay, Villejuif, France."
+]
+},
+{
+"last_name": "Lassau",
+"fore_name": "Nathalie",
+"affiliations": [
+"Laboratoire d'Imagerie Biomedicale Multimodale Paris-Saclay (BioMAPS), Université Paris-Saclay, Inserm, Centre National de la Recherche Scientifique, Commissariat à l'Energie Atomique, Villejuif, France.",
+"Department de Radiologie Diagnostique, Gustave Roussy, Université Paris-Saclay, Villejuif, France."
+]
+},
+{
+"last_name": "Massard",
+"fore_name": "Christophe",
+"affiliations": [
+"Département d'Innovation Thérapeutique et des Essais Précoces (DITEP), Gustave Roussy, Université Paris Saclay, Villejuif, France."
+]
+},
+{
+"last_name": "Marabelle",
+"fore_name": "Aurélien",
+"affiliations": [
+"Département d'Innovation Thérapeutique et des Essais Précoces (DITEP), Gustave Roussy, Université Paris Saclay, Villejuif, France.",
+"BIOTHERIS, Centre d'Investigation Clinique INSERM U1428, Villejuif, F-94805, France."
+]
+},
+{
+"last_name": "Chouaïd",
+"fore_name": "Christos",
+"affiliations": [
+"Department of Pulmonology, Centre Hospitalier Intercommunal de Créteil, Créteil, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2027-01-01",
+"sources": [
+"PubMed"
+],
+"fr": "Les stratégies thérapeutiques pour le carcinome sarcomatoïde pulmonaire avancé face à la résistance.",
+"fr_long": "Le document présente le titre et les mots-clés relatifs au carcinome sarcomatoïde pulmonaire avancé et à sa résistance aux chimiothérapies. Le résumé initial fourni ne contient aucun texte exploitable. Aucune information supplémentaire n'est disponible pour décrire la méthodologie ou les résultats. Le sujet porte sur les combinaisons basées sur l'immunothérapie."
+},
+{
+"identifiers": {
+"pmid": "43262815",
+"doi": "10.1016/j.ejca.2026.118274"
+},
+"title": "Holistic evaluation of cancer patients beyond tumour assessment: Clinical relevance of body composition and metabolism on routine CT and PET/CT - Report from the 2026 EORTC-ESR joint session.",
+"abstract": "Modern oncological management increasingly demands a holistic paradigm that integrates patient-specific physiological reserves alongside tumor-specific pathology. Host factors such as frailty, sarcopenia and myosteatosis, together with treatment-related toxicities, profoundly govern treatment tolerance, quality of life, and overall survival. This review synthesizes key clinical evidence, imaging methodologies, and multi-system biomarkers detailed during the 2026 EORTC-ESR Joint Session, focusing on the opportunistic use of routine computed tomography (CT) and 2-[18F]fluoro-2-deoxy-D-glucose ([18F]FDG) positron emission tomography/computed tomography (PET/CT). Comprehensive geriatric assessment (CGA) remains the gold standard for frailty stratification. Concurrently, opportunistic cross-sectional imaging at the third lumbar vertebra (L3) enables precise, high-throughput quantification of skeletal muscle, myosteatosis, and adipose tissue distribution, which serve as independent prognostic indices across gastrointestinal, thoracic, and hepatic malignancies. Furthermore, whole-body [18F]FDG PET/CT serves as an early radar system for subclinical cardiotoxicity, neurotoxicity, metabolic cachexia, and immune-related adverse events (irAEs) secondary to immune checkpoint inhibitors (ICIs) and chimeric antigen receptor (CAR) T-cell therapies. Transitioning from static single-timepoint assessments to automated, artificial intelligence (AI)-driven longitudinal monitoring of host-related ",
+"journal": {
+"iso_abbreviation": "Eur J Cancer",
+"title": "European journal of cancer (Oxford, England : 1990)"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "29"
+},
+"authors": [
+{
+"last_name": "Rizzo",
+"fore_name": "Stefania",
+"affiliations": [
+"Clinic of Radiology, Institute of Integrated Diagnostics (IDISI), Ente Ospedaliero Cantonale (EOC), Lugano, Switzerland; Faculty of Biomedical Sciences, Università della Svizzera italiana, Lugano, Switzerland. Electronic address: Stefania.rizzo@eoc.ch."
+]
+},
+{
+"last_name": "Ghosn",
+"fore_name": "Mario",
+"affiliations": [
+"Department of diagnostic and interventional radiology, Centre Hospitalier Universitaire Henri Mondor, Créteil, France."
+]
+},
+{
+"last_name": "Battisti",
+"fore_name": "Nicolò Matteo Luca",
+"affiliations": [
+"Breast Unit and Senior Adult Oncology Programme, Department of Medicine, The Royal Marsden NHS Foundation Trust, London, UK; Breast Cancer Research Division, The Institute of Cancer Research, London, UK."
+]
+},
+{
+"last_name": "de Geus-Oei",
+"fore_name": "Lioe-Fee",
+"affiliations": [
+"Department of Radiology, section of nuclear medicine, Leiden University Medical Center, Leiden, the Netherlands; Biomedical Photonic Imaging Group, University of Twente, Enschede, the Netherlands; Department of Radiation Science & Technology, Delft University of Technology, Delft, the Netherlands."
+]
+},
+{
+"last_name": "Lecouvet",
+"fore_name": "Frederic",
+"affiliations": [
+"Department of Radiology, Cliniques universitaires Saint-Luc, UCLouvain, Brussels, Belgium; Institut du Cancer Roi Albert II, Cliniques universitaires Saint-Luc, UCLouvain, Brussels, Belgium."
+]
+},
+{
+"last_name": "Lopci",
+"fore_name": "Egesta",
+"affiliations": [
+"Nuclear Medicine Unit, IRCCS - Humanitas Research Hospital, Rozzano, MI, Italy."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"immuno"
+],
+"got": "2027-01-01",
+"sources": [
+"PubMed"
+],
+"fr": "L'évaluation holistique de la composition corporelle et du métabolisme des patients cancéreux par imagerie.",
+"fr_long": "La prise en charge oncologique intègre de plus en plus les réserves physiologiques des patients et les facteurs liés à l'hôte. La fragilité, la sarcopénie et les toxicités influencent directement la tolérance aux traitements et la survie globale. Une session conjointe EORTC-ESR a synthétisé l'utilisation opportuniste du scanner et du TEP-scan pour analyser ces paramètres corporels. L'évaluation gériatrique globale complète ainsi l'examen tumoral classique."
+},
+{
+"identifiers": {
+"pmid": "43260449",
+"doi": "10.1177/20406207261519517"
+},
+"title": "Inflammation biomarkers and risk-models in patients with acute myeloid leukemia treated non intensively with azacitidine and venetoclax: A retrospective GOAL study.",
+"abstract": "The combination of azacitidine and venetoclax (AZA-VEN) has become the standard of care for patients with acute myeloid leukemia (AML) ineligible for intensive chemotherapy. The association between inflammation markers, prognostic models at diagnosis, and outcomes for patients receiving this regimen remains ill-defined. To assess the prognostic impact of inflammation markers at diagnosis and to compare established AML prognostic models in patients treated with frontline AZA-VEN. Multicenter retrospective study. Five acute-phase proteins (albumin, C-reactive protein [CRP], ferritin, haptoglobin, fibrinogen), the CRP/albumin (CAR) ratio, CRP×fibrinogen/albumin (CFA) ratio, Glasgow prognostic score (GPS), and modified GPS were evaluated in 217 patients with AML treated with AZA-VEN as frontline therapy. Three prognostic models (ELN-2022, ELN-2024, and 4-gene 2024) were concomitantly considered. The median age was 73 years, and most patients had secondary AML (80%). Patients received a median of four AZA-VEN cycles, and 61.3% achieved complete response or CR with incomplete hematologic recovery. With 23 months of median follow-up, median overall, event-free, and relapse-free survivals (OS, EFS, and RFS) were 13.1, 7.1, and 12 months, respectively. Among inflammation markers, a CFA ratio cut-off of 3.06 was significantly associated with lower OS (HR: 2.09; 95%CI: 1.17-3.75, p=0.01) and EFS (HR: 1.68; 95%CI: 1.03-2.76, p=0.03) in multivariate analysis. ELN-2024 and 4-gene risk scor",
+"journal": {
+"iso_abbreviation": "Ther Adv Hematol",
+"title": "Therapeutic advances in hematology"
+},
+"publication_date": {
+"year": "2026",
+"month": "12",
+"day": "17"
+},
+"authors": [
+{
+"last_name": "Bastien",
+"fore_name": "Mathilde",
+"affiliations": [
+"Hematology Clinic, Nantes University Hospital, Nantes, France."
+]
+},
+{
+"last_name": "Jullien",
+"fore_name": "Maxime",
+"affiliations": [
+"Hematology Clinic, Nantes University Hospital, Nantes, France.",
+"CRCI2NA UMR INSERM 1307 CNRS 6075, Nantes Université - Université d'Angers, France."
+]
+},
+{
+"last_name": "Guillerm",
+"fore_name": "Gaëlle",
+"affiliations": [
+"Hematology Clinic, Brest University Hospital, Brest, France."
+]
+},
+{
+"last_name": "Vallet",
+"fore_name": "Nicolas",
+"affiliations": [
+"Hematology and Cell Therapy Department, Tours University Hospital, Tours, France."
+]
+},
+{
+"last_name": "Nait-Kaci",
+"fore_name": "Julien",
+"affiliations": [
+"Hematology and Cell Therapy Department, Tours University Hospital, Tours, France."
+]
+},
+{
+"last_name": "Marchand",
+"fore_name": "Tony",
+"affiliations": [
+"Hematology Clinic, Rennes University Hospital, Rennes, France."
+]
+},
+{
+"last_name": "Schmidt",
+"fore_name": "Aline",
+"affiliations": [
+"Hematology Clinic, Angers University Hospital, Angers, France.",
+"Inserm UMR 1307, CNRS UMR 6075, Université d'Angers, Nantes Université, CRCI2NA, Angers, France."
+]
+},
+{
+"last_name": "Lefevre",
+"fore_name": "Lucas",
+"affiliations": [
+"Hematology Clinic, Angers University Hospital, Angers, France."
+]
+},
+{
+"last_name": "Sortais",
+"fore_name": "Clara",
+"affiliations": [
+"Hematology Clinic, Saint-Nazaire Hospital, Saint-Nazaire, France."
+]
+},
+{
+"last_name": "Villemagne",
+"fore_name": "Bruno",
+"affiliations": [
+"Hematology Clinic, La Roche sur Yon Hospital, La Roche sur Yon, France."
+]
+},
+{
+"last_name": "Godmer",
+"fore_name": "Pascal",
+"affiliations": [
+"Hematology Clinic, Vannes Hospital, Vannes, France."
+]
+},
+{
+"last_name": "Le Bourgeois",
+"fore_name": "Amandine",
+"affiliations": [
+"Hematology Clinic, Nantes University Hospital, Nantes, France."
+]
+},
+{
+"last_name": "Garnier",
+"fore_name": "Alice",
+"affiliations": [
+"Hematology Clinic, Nantes University Hospital, Nantes, France."
+]
+},
+{
+"last_name": "Vantyghem",
+"fore_name": "Sophie",
+"affiliations": [
+"Hematology Clinic, Nantes University Hospital, Nantes, France."
+]
+},
+{
+"last_name": "Fourmont",
+"fore_name": "Aude-Marie",
+"affiliations": [
+"Hematology Clinic, Nantes University Hospital, Nantes, France."
+]
+},
+{
+"last_name": "Orvain",
+"fore_name": "Corentin",
+"affiliations": [
+"Hematology Clinic, Angers University Hospital, Angers, France.",
+"Inserm UMR 1307, CNRS UMR 6075, Université d'Angers, Nantes Université, CRCI2NA, Angers, France."
+]
+},
+{
+"last_name": "Bernard",
+"fore_name": "Marc",
+"affiliations": [
+"Hematology Clinic, Rennes University Hospital, Rennes, France."
+]
+},
+{
+"last_name": "Guillaume",
+"fore_name": "Thierry",
+"affiliations": [
+"Hematology Clinic, Nantes University Hospital, Nantes, France."
+]
+},
+{
+"last_name": "Allangba",
+"fore_name": "Olivier",
+"affiliations": [
+"Hematology Clinic, Saint-Brieuc Hospital, Saint-Brieuc, France."
+]
+},
+{
+"last_name": "Botoc",
+"fore_name": "Ileana",
+"affiliations": [
+"Hematology Clinic, Saint-Malo Hospital, Saint-Malo, France."
+]
+},
+{
+"last_name": "Djoko",
+"fore_name": "Stella",
+"affiliations": [
+"Hematology Clinic, Laval Hospital, Laval, France."
+]
+},
+{
+"last_name": "Mear",
+"fore_name": "Jean-Baptiste",
+"affiliations": [
+"Hematology Clinic, Rennes University Hospital, Rennes, France."
+]
+},
+{
+"last_name": "Pastoret",
+"fore_name": "Cedric",
+"affiliations": [
+"Hematology Biology, Rennes University Hospital, Rennes, France."
+]
+},
+{
+"last_name": "Moreau",
+"fore_name": "Caroline",
+"affiliations": [
+"Biochemistry Laboratory, Rennes University Hospital, Rennes, France."
+]
+},
+{
+"last_name": "Charbonnel",
+"fore_name": "Tifenn",
+"affiliations": [
+"Biochemistry Laboratory, Tours University Hospital, Tours, France."
+]
+},
+{
+"last_name": "Foucault",
+"fore_name": "Amélie",
+"affiliations": [
+"Hematology Biology, Tours University Hospital, Tours, France.",
+"INSERM UMR1069, N2COx, Tours University, Tours, France."
+]
+},
+{
+"last_name": "Bouvier",
+"fore_name": "Anne",
+"affiliations": [
+"Hematology Biology, Angers University Hospital, Angers, France."
+]
+},
+{
+"last_name": "Tessier",
+"fore_name": "Anne",
+"affiliations": [
+"Biochemistry Laboratory, Angers University Hospital, Angers, France."
+]
+},
+{
+"last_name": "Capaldo",
+"fore_name": "Clément",
+"affiliations": [
+"Biochemistry Laboratory, Brest University Hospital, Brest, France."
+]
+},
+{
+"last_name": "Bouzy",
+"fore_name": "Simon",
+"affiliations": [
+"Hematology Biology, Nantes University Hospital, Nantes, France."
+]
+},
+{
+"last_name": "Lambert",
+"fore_name": "Wayne-Corentin",
+"affiliations": [
+"Hematology Biology, Nantes University Hospital, Nantes, France."
+]
+},
+{
+"last_name": "Caillon",
+"fore_name": "Helene",
+"affiliations": [
+"Biochemistry Laboratory, Hospital of Nantes, Nantes, France."
+]
+},
+{
+"last_name": "Hunault",
+"fore_name": "Mathilde",
+"affiliations": [
+"Hematology Clinic, Angers University Hospital, Angers, France.",
+"Inserm UMR 1307, CNRS UMR 6075, Université d'Angers, Nantes Université, CRCI2NA, Angers, France."
+]
+},
+{
+"last_name": "Gyan",
+"fore_name": "Emmanuel",
+"affiliations": [
+"Hematology and Cell Therapy Department, Tours University Hospital, Tours, France."
+]
+},
+{
+"last_name": "Le Bris",
+"fore_name": "Yannick",
+"affiliations": [
+"Biochemistry Laboratory, Angers University Hospital, Angers, France."
+]
+},
+{
+"last_name": "Peterlin",
+"fore_name": "Pierre",
+"affiliations": [
+"Hematology Clinic, Nantes University Hospital, Nantes, France.",
+"INSERM UMR1232, CRCINA IRS-UN, Nantes Université, Nantes, France."
+]
+},
+{
+"last_name": "Chevallier",
+"fore_name": "Patrice",
+"affiliations": [
+"Hematology Clinic, Nantes University Hospital, Nantes, France.",
+"INSERM UMR1232, CRCINA IRS-UN, Nantes Université, Nantes, France."
+]
+}
+],
+"source": "PubMed",
+"themes": [
+"bio"
+],
+"got": "2027-01-01",
+"sources": [
+"PubMed"
+],
+"fr": "L'impact des biomarqueurs inflammatoires chez les patients atteints de leucémie myéloïde aiguë traités par azacitidine et vénétoclax.",
+"fr_long": "L'association azacitidine et vénétoclax est devenue le traitement standard des patients atteints de leucémie myéloïde aiguë non éligibles à la chimiothérapie intensive. Une étude rétrospective multicentrique a évalué la valeur pronostique de plusieurs marqueurs inflammatoires mesurés au moment du diagnostic. Les chercheurs ont analysé cinq protéines de la phase aiguë ainsi que différents ratios inflammatoires. L'objectif était de comparer ces marqueurs aux modèles pronostiques habituels de la pathologie."
+},
 {
 "identifiers": {
 "pmid": "43259354",
@@ -1968,7 +2640,9 @@
 "got": "2026-12-31",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "L'effet des suppléments d'oméga-3 sur l'arthrite inflammatoire et les mécanismes cellulaires articulaires.",
+"fr_long": "Des souris ont reçu un régime enrichi en oméga-3 pour observer son impact sur l'arthrite. Le traitement a réduit l'œdème et modifié les populations cellulaires dans les articulations. Les chercheurs ont observé une baisse des monocytes et des fibroblastes, ainsi qu'une hausse des macrophages protecteurs. Les analyses ont aussi montré une augmentation de résolvines spécifiques luttant contre l'inflammation."
 },
 {
 "identifiers": {
@@ -4567,7 +5241,9 @@
 "got": "2026-12-31",
 "sources": [
 "OpenAlex"
-]
+],
+"fr": "Les avancées de la recherche sur la schizophrénie présentées lors du congrès de la SIRS 2026.",
+"fr_long": "Le congrès annuel de la Schizophrenia International Research Society s'est concentré sur l'intelligence artificielle et les nouvelles technologies. Les discussions ont abordé l'analyse vocale, l'imagerie rétinienne et la modélisation informatique pour prédire la psychose. Ces innovations visent à offrir des cibles pharmacologiques inédites et une psychiatrie plus mécaniste. Les participants ont insisté sur la nécessité d'une validation externe rigoureuse et d'une mise en œuvre équitable."
 },
 {
 "identifiers": {
@@ -35786,15 +36462,14 @@
 },
 {
 "identifiers": {
-"pmid": "",
-"doi": "10.3389/fonc.2026.2055818",
-"openalex": "W7252701129"
+"pmid": "43264006",
+"doi": "10.3389/fonc.2026.2055818"
 },
-"title": "Reassessing first-line therapy for high-risk non–muscle-invasive bladder cancer: is BCG still the benchmark?",
-"abstract": "Since its introduction in the 1970s, bacillus Calmette-Guérin (BCG) has remained the standard of care for patients with high-risk non–muscle-invasive bladder cancer (HR-NMIBC). However, the substantial risk of disease recurrence despite adequate BCG therapy, together with recurrent BCG shortages, has driven the development of strategies to improve BCG efficacy or provide effective alternatives. The addition of immune checkpoint inhibitors to BCG has been investigated as a strategy to enhance antitumor activity, whereas intravesical gemcitabine and docetaxel (Gem/Doce) and novel drug-delivery systems such as TAR-200 are being evaluated as potential alternatives to BCG. These developments raise a fundamental clinical question: what level of evidence should be required before replacing BCG as the first-line standard of care? Recent randomized trials of BCG plus immune checkpoint inhibition have demonstrated improvements in recurrence-based endpoints, but without clear benefits in progression, bladder preservation, or survival and with increased toxicity. Similarly, although Gem/Doce has demonstrated encouraging disease control and tolerability, available evidence in HR-NMIBC remains limited to retrospective studies and small prospective evaluations. Prospective phase III results from the BRIDGE and SunRISe-3 trials, comparing BCG with Gem/Doce and TAR-200 with or without the systemic immune checkpoint inhibitor cetrelimab, respectively, are awaited and will determine whether the",
+"title": "Reassessing first-line therapy for high-risk non-muscle-invasive bladder cancer: is BCG still the benchmark?",
+"abstract": "Since its introduction in the 1970s, bacillus Calmette-Guérin (BCG) has remained the standard of care for patients with high-risk non-muscle-invasive bladder cancer (HR-NMIBC). However, the substantial risk of disease recurrence despite adequate BCG therapy, together with recurrent BCG shortages, has driven the development of strategies to improve BCG efficacy or provide effective alternatives. The addition of immune checkpoint inhibitors to BCG has been investigated as a strategy to enhance antitumor activity, whereas intravesical gemcitabine and docetaxel (Gem/Doce) and novel drug-delivery systems such as TAR-200 are being evaluated as potential alternatives to BCG. These developments raise a fundamental clinical question: what level of evidence should be required before replacing BCG as the first-line standard of care? Recent randomized trials of BCG plus immune checkpoint inhibition have demonstrated improvements in recurrence-based endpoints, but without clear benefits in progression, bladder preservation, or survival and with increased toxicity. Similarly, although Gem/Doce has demonstrated encouraging disease control and tolerability, available evidence in HR-NMIBC remains limited to retrospective studies and small prospective evaluations. Prospective phase III results from the BRIDGE and SunRISe-3 trials, comparing BCG with Gem/Doce and TAR-200 with or without the systemic immune checkpoint inhibitor cetrelimab, respectively, are awaited and will determine whether the",
 "journal": {
-"iso_abbreviation": "Frontiers in Oncology",
-"title": "Frontiers in Oncology"
+"iso_abbreviation": "Front Oncol",
+"title": "Frontiers in oncology"
 },
 "publication_date": {
 "year": "2026",
@@ -35804,61 +36479,62 @@
 "authors": [
 {
 "last_name": "Gabriel",
-"fore_name": "Pierre‐Etienne",
+"fore_name": "Pierre-Etienne",
 "affiliations": [
-"Department of Oncological Sciences, Tisch Cancer Institute, Icahn School of Medicine at Mount Sinai, New York, NY, United States",
-"Department of Urology, Bichat Claude-Bernard Hospital, Assistance Publique -Hôpitaux de Paris Nord, University Paris Cité, Paris, France",
-"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States"
+"Department of Urology, Bichat Claude-Bernard Hospital, Assistance Publique -Hôpitaux de Paris Nord, University Paris Cité, Paris, France.",
+"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States.",
+"Department of Oncological Sciences, Tisch Cancer Institute, Icahn School of Medicine at Mount Sinai, New York, NY, United States."
 ]
 },
 {
 "last_name": "Simard",
 "fore_name": "Francis",
 "affiliations": [
-"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States"
+"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States."
 ]
 },
 {
-"last_name": "Inglés",
-"fore_name": "Julia",
+"last_name": "Ingles",
+"fore_name": "John Cris",
 "affiliations": [
-"Department of Oncological Sciences, Tisch Cancer Institute, Icahn School of Medicine at Mount Sinai, New York, NY, United States",
-"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States"
+"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States.",
+"Department of Oncological Sciences, Tisch Cancer Institute, Icahn School of Medicine at Mount Sinai, New York, NY, United States."
 ]
 },
 {
-"last_name": "O’Boyle",
+"last_name": "O'Boyle",
 "fore_name": "Jack",
 "affiliations": [
-"Department of Oncological Sciences, Tisch Cancer Institute, Icahn School of Medicine at Mount Sinai, New York, NY, United States",
-"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States"
+"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States.",
+"Department of Oncological Sciences, Tisch Cancer Institute, Icahn School of Medicine at Mount Sinai, New York, NY, United States."
 ]
 },
 {
 "last_name": "Zhu",
 "fore_name": "Alec",
 "affiliations": [
-"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States"
+"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States."
 ]
 },
 {
 "last_name": "Sfakianos",
-"fore_name": "John P.",
+"fore_name": "John P",
 "affiliations": [
-"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States"
+"Department of Urology, Icahn School of Medicine at Mount Sinai, New York, NY, United States."
 ]
 }
 ],
-"source": "OpenAlex",
+"source": "PubMed",
 "themes": [
 "immuno"
 ],
+"fr": "La réévaluation du BCG comme traitement de première ligne du cancer de la vessie non musculo-invasif.",
 "got": "2026-12-18",
 "sources": [
+"PubMed",
 "OpenAlex"
 ],
-"fr": "Réévaluation du bacille de Calmette-Guérin comme traitement de première ligne dans le cancer de la vessie à haut risque.",
-"fr_long": "Le bacille de Calmette-Guérin demeure la référence thérapeutique historique pour les patients atteints d'un cancer de la vessie non musculo-invasif à haut risque. Toutefois, les risques de récidive et les pénuries récurrentes poussent à développer de nouvelles stratégies alternatives ou combinées. L'association d'inhibiteurs de points de contrôle immunitaire, l'utilisation de gemcitabine et docetaxel intravésicaux, ainsi que de nouveaux systèmes de délivrance sont actuellement évalués. Ces innovations remettent en question la place centrale du traitement historique."
+"fr_long": "Le bacille de Calmette-Guérin reste la référence thérapeutique pour le cancer de la vessie à haut risque. Toutefois, les risques de récidive et les pénuries récurrentes ont poussé à chercher de nouvelles alternatives. Des combinaisons avec des inhibiteurs de points de contrôle immunitaire sont testées pour stimuler l'activité antitumorale. D'autres options comme la chimiothérapie intravésicale ou de nouveaux dispositifs d'administration sont également évaluées."
 },
 {
 "identifiers": {
